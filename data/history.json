@@ -1643,5 +1643,52 @@
       "topic": "habit‑tracker CLI in Python",
       "do": "Write a Python script that reads a JSON file of habits and lets you mark today’s completion via the command line."
     }
+  },
+  {
+    "date": "2026-11-29",
+    "weekday": "Sunday",
+    "longDate": "29 November",
+    "model": "openai/gpt-oss-120b",
+    "articles": [
+      {
+        "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+        "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "why": "It explains the current political deadlock in Israel and its regional implications."
+      },
+      {
+        "title": "Nothing offers a full look at its AI earbuds and charging case",
+        "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
+        "source": "The Verge",
+        "why": "Shows how AI is being built into everyday earbuds, raising privacy and convenience questions."
+      },
+      {
+        "title": "What's going on with the Riemann hypothesis?",
+        "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
+        "source": "Ars Technica",
+        "why": "Discusses an AI‑assisted proof of the Riemann hypothesis, illustrating AI’s role in pure math."
+      }
+    ],
+    "book": {
+      "title": "Artificial Intelligence: A Guide for Thinking Humans",
+      "author": "Melanie Mitchell",
+      "year": 2019,
+      "url": "https://openlibrary.org/works/OL20666330W",
+      "cover": "https://covers.openlibrary.org/b/id/9333846-M.jpg",
+      "why": "Clear overview of how current AI works and its limits, good for a curious mind.",
+      "since": "2026-11-29",
+      "sinceLabel": "29 November",
+      "isNew": true
+    },
+    "hobby": {
+      "name": "origami crane folding",
+      "try": "Buy a pack of 6‑cm colored square paper and follow a video to fold five cranes this week.",
+      "time": "1 hour"
+    },
+    "learn": {
+      "kind": "coding",
+      "topic": "static personal webpage",
+      "do": "Create a folder, add an index.html with a heading, a short paragraph about yourself, and open it in a browser."
+    }
   }
 ]
