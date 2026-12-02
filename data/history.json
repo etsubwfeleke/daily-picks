@@ -1737,5 +1737,52 @@
       "topic": "command‑line todo list in Python",
       "do": "Create a small script that adds, lists, and removes tasks stored in a local JSON file."
     }
+  },
+  {
+    "date": "2026-12-02",
+    "weekday": "Wednesday",
+    "longDate": "2 December",
+    "model": "openai/gpt-oss-120b",
+    "articles": [
+      {
+        "title": "China tested a new space-based weapon, Pentagon says",
+        "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "why": "China’s space‑weapon test shows how AI is entering military domains and raises security concerns"
+      },
+      {
+        "title": "Building the next cognitive network",
+        "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+        "source": "MIT Technology Review",
+        "why": "The piece explains the shift from binary computing to cognitive networks, a key trend for future AI systems"
+      },
+      {
+        "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+        "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+        "source": "The Guardian",
+        "why": "La Scala dropping blackface reflects how cultural institutions are reassessing historic practices"
+      }
+    ],
+    "book": {
+      "title": "Artificial Intelligence: A Guide for Thinking Humans",
+      "author": "Melanie Mitchell",
+      "year": 2019,
+      "url": "https://openlibrary.org/works/OL20666330W",
+      "cover": "https://covers.openlibrary.org/b/id/9333846-M.jpg",
+      "why": "Clear overview of how current AI works and its limits, good for a curious mind.",
+      "since": "2026-11-29",
+      "sinceLabel": "29 November",
+      "isNew": false
+    },
+    "hobby": {
+      "name": "paper‑pressed leaf bookmarks",
+      "try": "Collect fallen leaves, press them between heavy books for a day, then glue them onto cardstock and cover with clear tape to make a bookmark",
+      "time": "1 hour"
+    },
+    "learn": {
+      "kind": "coding",
+      "topic": "basic HTTP server in Go",
+      "do": "Create a Go file that imports net/http, sets up http.HandleFunc to return \"Hello, world!\", and runs http.ListenAndServe on port 8080"
+    }
   }
 ]
