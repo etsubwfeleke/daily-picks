@@ -1831,5 +1831,52 @@
       "topic": "Flask hello endpoint",
       "do": "Set up a virtualenv, write a minimal Flask app that returns ‘Hello’ at /hello, and run it locally"
     }
+  },
+  {
+    "date": "2026-12-04",
+    "weekday": "Friday",
+    "longDate": "4 December",
+    "model": "openai/gpt-oss-120b",
+    "articles": [
+      {
+        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "why": "Shows how AI concerns are affecting broader markets and investor sentiment"
+      },
+      {
+        "title": "Rethinking governance for AI at scale",
+        "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+        "source": "MIT Technology Review",
+        "why": "Explores practical ideas for governing increasingly powerful AI systems"
+      },
+      {
+        "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+        "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+        "source": "The Verge",
+        "why": "Illustrates recent advances that let AI alter video perspective in realistic ways"
+      }
+    ],
+    "book": {
+      "title": "Artificial Intelligence: A Guide for Thinking Humans",
+      "author": "Melanie Mitchell",
+      "year": 2019,
+      "url": "https://openlibrary.org/works/OL20666330W",
+      "cover": "https://covers.openlibrary.org/b/id/9333846-M.jpg",
+      "why": "Clear overview of how current AI works and its limits, good for a curious mind.",
+      "since": "2026-11-29",
+      "sinceLabel": "29 November",
+      "isNew": false
+    },
+    "hobby": {
+      "name": "DIY pinecone fire starters",
+      "try": "Gather dry pinecones, melt leftover candle wax, dip each pinecone and let them cool on parchment",
+      "time": "1 hour"
+    },
+    "learn": {
+      "kind": "coding",
+      "topic": "Simple URL shortener in Python",
+      "do": "Follow a short Flask tutorial to create an endpoint that maps short codes to full URLs using an in‑memory dictionary"
+    }
   }
 ]
