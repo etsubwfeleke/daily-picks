@@ -1878,5 +1878,52 @@
       "topic": "Simple URL shortener in Python",
       "do": "Follow a short Flask tutorial to create an endpoint that maps short codes to full URLs using an in‑memory dictionary"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "weekday": "Saturday",
+    "longDate": "5 December",
+    "model": "openai/gpt-oss-120b",
+    "articles": [
+      {
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "why": "It shows how the US military is handling a rare execution method and its legal background."
+      },
+      {
+        "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+        "source": "NPR",
+        "why": "It discusses AI‑generated writing accusations and bias, linking tech to broader societal questions."
+      },
+      {
+        "title": "Building for two complementary modes of AI work",
+        "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+        "source": "MIT Technology Review",
+        "why": "It explains how to decide human‑in‑the‑loop authority for AI systems, a practical design concern."
+      }
+    ],
+    "book": {
+      "title": "Artificial Intelligence: A Guide for Thinking Humans",
+      "author": "Melanie Mitchell",
+      "year": 2019,
+      "url": "https://openlibrary.org/works/OL20666330W",
+      "cover": "https://covers.openlibrary.org/b/id/9333846-M.jpg",
+      "why": "Clear overview of how current AI works and its limits, good for a curious mind.",
+      "since": "2026-11-29",
+      "sinceLabel": "29 November",
+      "isNew": false
+    },
+    "hobby": {
+      "name": "concrete planter",
+      "try": "Mix quick‑set concrete, pour into a disposable cup, press a small plastic pot in the center, let it cure.",
+      "time": "1 hour"
+    },
+    "learn": {
+      "kind": "coding",
+      "topic": "tiny URL shortener in Python",
+      "do": "Create a Flask app with a /shorten endpoint that stores the long URL in an in‑memory dict and returns a short code."
+    }
   }
 ]
