@@ -1925,5 +1925,52 @@
       "topic": "tiny URL shortener in Python",
       "do": "Create a Flask app with a /shorten endpoint that stores the long URL in an in‑memory dict and returns a short code."
     }
+  },
+  {
+    "date": "2026-12-06",
+    "weekday": "Sunday",
+    "longDate": "6 December",
+    "model": "openai/gpt-oss-120b",
+    "articles": [
+      {
+        "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+        "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "why": "Shows how gender policies shift in Iran and the cultural impact of allowing women to ride motorcycles"
+      },
+      {
+        "title": "Raising the stakes for enterprise networks with AI modernization",
+        "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+        "source": "MIT Technology Review",
+        "why": "Explains pressure AI puts on enterprise networks and why engineers need to plan capacity"
+      },
+      {
+        "title": "YouTube is demonetizing AI music",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+        "source": "The Verge",
+        "why": "Discusses the consequences of platforms cutting revenue from AI‑generated music"
+      }
+    ],
+    "book": {
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "year": 2016,
+      "url": "https://openlibrary.org/works/OL17713267W",
+      "cover": "https://covers.openlibrary.org/b/id/7988607-M.jpg",
+      "why": "Helps you focus intensely, a skill that pays off in a new software role",
+      "since": "2026-12-06",
+      "sinceLabel": "6 December",
+      "isNew": true
+    },
+    "hobby": {
+      "name": "paper marbling",
+      "try": "Gather a shallow tray, mix water with carrageenan, drop food‑color inks, then lay a strip of paper to capture the pattern",
+      "time": "2 hours"
+    },
+    "learn": {
+      "kind": "coding",
+      "topic": "weather CLI in Python",
+      "do": "Create a Python script that calls the OpenWeatherMap API, parses the JSON, and prints the current temperature for a city you choose"
+    }
   }
 ]
