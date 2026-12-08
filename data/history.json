@@ -2019,5 +2019,52 @@
       "topic": "weather CLI tool",
       "do": "Create a Python script that fetches current weather from a public API and prints the temperature for a city you choose."
     }
+  },
+  {
+    "date": "2026-12-08",
+    "weekday": "Tuesday",
+    "longDate": "8 December",
+    "model": "openai/gpt-oss-120b",
+    "articles": [
+      {
+        "title": "World on borrowed time with AI safety, Microsoft warns",
+        "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "why": "It explains why AI safety can’t wait and the risks Microsoft sees for society."
+      },
+      {
+        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+        "source": "MIT Technology Review",
+        "why": "Shows a new AI model that builds 3D maps from photos, a concrete step toward real‑world AI applications."
+      },
+      {
+        "title": "A far-right party will lead a German state for the first time since the Nazi era",
+        "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+        "source": "NPR",
+        "why": "Highlights the historic rise of a far‑right party in a German state and its democratic implications."
+      }
+    ],
+    "book": {
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "year": 2016,
+      "url": "https://openlibrary.org/works/OL17713267W",
+      "cover": "https://covers.openlibrary.org/b/id/7988607-M.jpg",
+      "why": "Helps you focus intensely, a skill that pays off in a new software role",
+      "since": "2026-12-06",
+      "sinceLabel": "6 December",
+      "isNew": false
+    },
+    "hobby": {
+      "name": "cardboard loom weaving",
+      "try": "Cut a few cardboard strips, tape them into a simple frame, then weave yarn back‑and‑forth to make a short scarf.",
+      "time": "1 hour"
+    },
+    "learn": {
+      "kind": "coding",
+      "topic": "habit‑tracker CLI in Go",
+      "do": "Create a tiny Go program that reads a JSON file of habits, toggles today’s completion flag, and saves the file back."
+    }
   }
 ]
