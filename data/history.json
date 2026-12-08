@@ -1972,5 +1972,52 @@
       "topic": "weather CLI in Python",
       "do": "Create a Python script that calls the OpenWeatherMap API, parses the JSON, and prints the current temperature for a city you choose"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "weekday": "Monday",
+    "longDate": "7 December",
+    "model": "openai/gpt-oss-120b",
+    "articles": [
+      {
+        "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+        "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "why": "It explains the political shift in Israel and its regional impact."
+      },
+      {
+        "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+        "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+        "source": "MIT Technology Review",
+        "why": "It shows a fundamental security challenge in AI systems."
+      },
+      {
+        "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+        "source": "The Verge",
+        "why": "It describes a new effort to make AI agents interoperable across platforms."
+      }
+    ],
+    "book": {
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "year": 2016,
+      "url": "https://openlibrary.org/works/OL17713267W",
+      "cover": "https://covers.openlibrary.org/b/id/7988607-M.jpg",
+      "why": "Helps you focus intensely, a skill that pays off in a new software role",
+      "since": "2026-12-06",
+      "sinceLabel": "6 December",
+      "isNew": false
+    },
+    "hobby": {
+      "name": "felt key holder",
+      "try": "Cut a small rectangle of wool felt, fold it in half, and stitch a simple loop with a needle and thread to hang keys.",
+      "time": "1 hour"
+    },
+    "learn": {
+      "kind": "coding",
+      "topic": "weather CLI tool",
+      "do": "Create a Python script that fetches current weather from a public API and prints the temperature for a city you choose."
+    }
   }
 ]
