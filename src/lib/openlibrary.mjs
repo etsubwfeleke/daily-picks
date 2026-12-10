@@ -22,10 +22,17 @@ function genreFromSubjects(subjects = []) {
   return genre.charAt(0).toUpperCase() + genre.slice(1);
 }
 
+// "The Pragmatic Programmer: 20th Anniversary Edition" by "Andrew Hunt and
+// David Thomas" is searched as "The Pragmatic Programmer" by "Andrew Hunt".
+const bareTitle = (title) => title.replace(/\s*[,:(-]\s*[^,:(]*\bedition\b.*$/i, '').split(/[:(]/)[0].trim();
+const firstAuthor = (author) => author.split(/\s+(?:and|&)\s+|,/i)[0].trim();
+
 /** The real record for a suggested book, or null if no such book exists. */
-export async function findBook({ title, author }) {
+export async function findBook(pick) {
+  const title = bareTitle(pick.title);
+  const author = firstAuthor(pick.author);
   const params = new URLSearchParams({
-    title: title.split(/[:(]/)[0].trim(),
+    title,
     author,
     limit: '5',
     fields: 'key,title,author_name,first_publish_year,cover_i,number_of_pages_median,subject',

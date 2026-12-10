@@ -13,7 +13,7 @@ function prompt({ day, headlines }) {
     headlines
       .map((item, index) => ({ ...item, index }))
       .filter((item) => item.group === group)
-      .map((item) => `${item.index}. [${item.source}] ${item.title}${item.summary ? ` - ${item.summary.slice(0, 200)}` : ''}`)
+      .map((item) => `${item.index}. [${item.source}] ${item.title}${item.summary ? ` - ${item.summary.slice(0, 160)}` : ''}`)
       .join('\n');
 
   return `Write today's news briefing (${day.weekdayName}, ${day.longDate}) from the headlines below. You only know what these headlines and blurbs say: summarize from them, and never add facts, numbers, or names they do not contain.

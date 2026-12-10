@@ -21,7 +21,7 @@ ${config.interests.map((interest) => `- ${interest}`).join('\n')}
 
 Already recommended in earlier months, do not repeat: ${earlier.join('; ') || 'none yet'}
 
-Return only JSON: {"books":[{"title":"exact published title","author":"author's full name","genre":"one or two words, like Literary fiction or Popular science"}]}
+Return only JSON: {"books":[{"title":"the published title, without subtitle or edition","author":"one author's full name","genre":"one or two words, like Literary fiction or Popular science"}]}
 
 Rules:
 - ${count + 3} books in order of preference, so there are backups if some cannot be found. Real books, easy to find in a library.

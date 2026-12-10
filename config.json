@@ -1,6 +1,6 @@
 {
   "timezone": "America/Los_Angeles",
-  "models": ["openai/gpt-oss-120b", "llama-3.3-70b-versatile"],
+  "models": ["openai/gpt-oss-120b", "openai/gpt-oss-20b"],
   "booksPerMonth": 5,
   "headlinesPerFeed": 6,
   "keepDays": 45,
