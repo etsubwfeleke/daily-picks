@@ -1,31 +1,31 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-10T05:03:13.576Z",
+  "generatedAt": "2026-12-10T05:07:25.340Z",
   "model": "openai/gpt-oss-120b",
   "questions": [
     {
-      "question": "Which book in today’s picks is a moral fable about redemption featuring Ebenezer Scrooge?",
+      "question": "Which book in today’s picks explains the Danish concept of cozy contentment?",
       "choices": [
-        "Factfulness",
         "A Christmas Carol",
-        "Klara and the Sun",
-        "Artificial Intelligence: A Guide for Thinking Humans"
+        "The Little Book of Hygge",
+        "Factfulness",
+        "The Overstory"
       ],
       "answer": 1,
       "section": "books",
-      "explanation": "It is Charles Dickens’s A Christmas Carol."
+      "explanation": "The Little Book of Hygge describes hygge and how to create it."
     },
     {
-      "question": "What is the core tool used to roll paper strips evenly in paper quilling?",
+      "question": "Quilling originated in the 16th‑century as a way to reinforce what type of object?",
       "choices": [
-        "Slotted quilling needle",
-        "Paintbrush",
-        "Scissors",
-        "Hot glue gun"
+        "gilded book covers",
+        "metal armor",
+        "stained glass windows",
+        "ceramic tiles"
       ],
       "answer": 0,
       "section": "crafts",
-      "explanation": "The slotted quilling needle rolls the strip into a coil."
+      "explanation": "Quilling was first used to reinforce gilded book covers."
     },
     {
       "question": "Which nation announced a public shutdown because of a flu outbreak and gas shortages?",
@@ -37,31 +37,31 @@
       ],
       "answer": 1,
       "section": "news",
-      "explanation": "Iran issued the shutdown notice."
+      "explanation": "Iran warned of a harsher winter due to flu and gas shortages."
     },
     {
-      "question": "In what year did the World Health Organization declare smallpox eradicated?",
+      "question": "On 9 December 1917, which city’s Ottoman mayor surrendered to British forces?",
       "choices": [
-        "1990",
-        "1979",
-        "1985",
-        "1965"
+        "Damascus",
+        "Jerusalem",
+        "Cairo",
+        "Baghdad"
       ],
       "answer": 1,
       "section": "history",
-      "explanation": "The WHO announced eradication in 1979."
+      "explanation": "Jerusalem’s mayor surrendered to British troops on that date."
     },
     {
-      "question": "Which report warned of an AI apocalypse by 2030?",
+      "question": "Who wrote the popular‑science book that surveys AI history and asks how intelligent current systems really are?",
       "choices": [
-        "AI 2027 report",
-        "OpenAI safety brief",
-        "WHO AI guidelines",
-        "Google Gemini rollout"
+        "Melanie Mitchell",
+        "Hans Rosling",
+        "Meik Wiking",
+        "Richard Powers"
       ],
       "answer": 0,
-      "section": "news",
-      "explanation": "The AI Futures Project’s “AI 2027” report made that claim."
+      "section": "books",
+      "explanation": "Melanie Mitchell is the author of that AI guide."
     }
   ]
 }

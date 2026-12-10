@@ -1,109 +1,73 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-10T05:03:13.576Z",
+  "generatedAt": "2026-12-10T05:07:25.340Z",
   "model": "openai/gpt-oss-120b",
-  "overview": "Today's news is dominated by political maneuvering and security threats, while health and humanitarian concerns linger. Technology stories focus on AI risk debates and new mapping capabilities.",
+  "overview": "The day’s news is dominated by geopolitical shifts and security concerns, while technology and human-interest stories provide a contrast. Economic policy and AI governance also feature prominently.",
   "sections": {
     "world": [
       {
         "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-        "summary": "Israel's Eisenkot expands the governing coalition with an ultra‑Orthodox party ahead of a confidence vote, a move that could determine Netanyahu's stay in power.",
+        "summary": "Israel's Eisenkot secured a coalition deal with an ultra‑Orthodox party ahead of a confidence vote, a move that could help the opposition leader achieve a simple majority.",
         "source": "BBC",
         "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-        "summary": "Rubio labels Zelensky 'ungrateful' after the Ukrainian president questioned Trump's support, highlighting tensions in US‑Ukraine political discourse.",
+        "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+        "summary": "The Federal Reserve raised the US interest rate and signaled further hikes likely in 2027, influencing borrowing costs and indicating tighter monetary policy.",
         "source": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+        "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
       },
       {
         "headline": "Iran in public shutdown over flu outbreak and gas shortages",
-        "summary": "Iran announces a public shutdown due to a flu outbreak and gas shortages, warning that winter could be harsher after U.S. attacks on its gas infrastructure.",
+        "summary": "Iran announced a public shutdown due to a flu outbreak and gas shortages, warning that the coming winter could be harsher because of US attacks on its gas infrastructure.",
         "source": "BBC",
         "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
       },
       {
         "headline": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-        "summary": "Iran‑backed Houthi rebels strike a prominent Riyadh skyscraper, injuring at least 13 and raising regional security concerns.",
+        "summary": "Iran‑backed Houthi rebels hit a prominent skyscraper in the Saudi capital, injuring at least 13 people and underscoring the spillover of regional conflict.",
         "source": "NPR",
         "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
       },
       {
         "headline": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
-        "summary": "Russian forces adopt fast jet‑powered drones and missiles, intensifying day‑and‑night attacks on Kyiv and altering the city's security landscape.",
+        "summary": "Russian forces have shifted to fast‑moving, jet‑powered drones and missiles, striking Kyiv day and night, increasing casualties and infrastructure damage.",
         "source": "NPR",
         "url": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv"
       },
       {
         "headline": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-        "summary": "Former Sudan premier warns the nation could become a failed state worse than Somalia, urging global attention to avert collapse.",
+        "summary": "The former Sudan premier warned that the country could become a failed state worse than Somalia, urging the international community to act to prevent collapse.",
         "source": "The Guardian",
         "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees"
-      },
-      {
-        "headline": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
-        "summary": "The WHO calls for a six‑month ceasefire in eastern DR Congo to facilitate containment of the deadliest Ebola outbreak on record, linking conflict to public‑health challenges.",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss"
       }
     ],
     "fun": [
       {
-        "headline": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
-        "summary": "An infant once given weeks to live with aggressive brain cancer is now cancer‑free, offering a hopeful medical turnaround.",
+        "headline": "14-Year-Old Who Raised Chickens to Feed his Family Turned Egg Business into Cash for Schools in Zimbabwe",
+        "summary": "Fourteen‑year‑old Masimba Masenda raised chickens, sold the eggs and used the proceeds to fund school supplies for children in Zimbabwe, showcasing youth‑driven community support.",
         "source": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/"
+        "url": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/"
       },
       {
-        "headline": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
-        "summary": "Texas residents farm land they don’t own for free to raise college funds for children outside their families, showcasing community‑driven education support.",
+        "headline": "Man Saves 2 Drowning Women in the Same Canal Where He Saved 2 Drowning Men in 2024",
+        "summary": "A man jumped into a canal to rescue a mother and daughter from a submerged car, repeating a previous rescue of two men in the same waters, highlighting his ongoing bravery.",
         "source": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/"
+        "url": "https://www.goodnewsnetwork.org/man-saves-2-drowning-women-in-the-same-canal-where-he-saved-2-drowning-men-in-2024/"
       },
       {
-        "headline": "Detectives Recover 13th Century Sculpture Stolen by Notorious ‘Gentleman Thief’ Erik the Belgian",
-        "summary": "Detectives recover a 13th‑century sculpture stolen by the notorious ‘Gentleman Thief’ Erik the Belgian, restoring a historic artwork.",
+        "headline": "Most Spectacular Meteor Shower of the Year to Peak This Weekend–See 120 Shooting Stars per Hour",
+        "summary": "The Geminids meteor shower will peak this weekend, expected to produce up to 120 shooting stars per hour, offering a striking visual display for skywatchers.",
         "source": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/detectives-recover-13th-century-sculpture-stolen-by-notorious-gentleman-thief-erik-the-belgian/"
-      },
-      {
-        "headline": "Twin Champa Towers (Tháp Đôi) in Quy Nhon, Vietnam",
-        "summary": "Twin Champa Towers in Quy Nhon, Vietnam, preserve ancient architecture within a modern city, highlighting cultural continuity amid urban growth.",
-        "source": "Atlas Obscura",
-        "url": "https://www.atlasobscura.com/places/twin-champa-towers-thap-doi"
+        "url": "https://www.goodnewsnetwork.org/most-spectacular-meteor-shower-of-the-year-to-peak-this-weekend-see-120-shooting-stars-per-hour/"
       }
     ],
     "ai": [
       {
         "headline": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-        "summary": "The AI Futures Project’s \"AI 2027\" report warned of an AI apocalypse by 2030, sparking debate over the plausibility of such timelines.",
+        "summary": "A 2025 nonprofit report titled “AI 2027” predicted a potential AI‑driven doom by 2030, and the article examines whether those forecasts are materialising.",
         "source": "MIT Technology Review",
         "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
-      },
-      {
-        "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-        "summary": "Niantic unveiled Vega, an AI model that rapidly converts photos and sensor data into accurate 3D maps, advancing real‑world mapping for AR.",
-        "source": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
-      },
-      {
-        "headline": "OpenAI’s chief scientist: “We must establish a stopping point”",
-        "summary": "OpenAI’s chief scientist calls for establishing a stopping point in AI development, emphasizing growing safety concerns.",
-        "source": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
-      },
-      {
-        "headline": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-        "summary": "OpenAI adds new safeguards to ChatGPT that intervene in conversations showing persistent interest in violence, including warnings and termination.",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
-      },
-      {
-        "headline": "Google is rolling out its Gemini AI agent for work",
-        "summary": "Google begins a global rollout of its Gemini AI agent for work, integrating the tool across Workspace and Slack to boost productivity.",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
       }
     ]
   }

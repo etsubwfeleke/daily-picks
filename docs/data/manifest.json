@@ -1,22 +1,27 @@
 {
-  "errors": {},
+  "errors": {
+    "history": {
+      "message": "llama-3.3-70b-versatile: HTTP 404 {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n",
+      "at": "2026-12-10T05:07:25.340Z"
+    }
+  },
   "books": {
     "current": "2026-12",
     "archive": [
       "2026-12"
     ],
-    "updatedAt": "2026-12-10T05:03:13.576Z"
+    "updatedAt": "2026-12-10T05:07:25.340Z"
   },
   "crafts": {
     "current": "2026-W50",
     "archive": [
       "2026-W50"
     ],
-    "updatedAt": "2026-12-10T05:03:13.576Z"
+    "updatedAt": "2026-12-10T05:07:25.340Z"
   },
   "news": {
     "current": "2026-12-09",
-    "updatedAt": "2026-12-10T05:03:13.576Z"
+    "updatedAt": "2026-12-10T05:07:25.340Z"
   },
   "history": {
     "current": "2026-12-09",
@@ -25,9 +30,9 @@
   "games": {
     "trivia": {
       "current": "2026-12-09",
-      "updatedAt": "2026-12-10T05:03:13.576Z"
+      "updatedAt": "2026-12-10T05:07:25.340Z"
     }
   },
   "timezone": "America/Los_Angeles",
-  "generatedAt": "2026-12-10T05:03:13.576Z"
+  "generatedAt": "2026-12-10T05:07:25.340Z"
 }

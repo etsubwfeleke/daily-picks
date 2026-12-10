@@ -1,61 +1,62 @@
 {
   "weekId": "2026-W50",
   "weekStart": "2026-12-07",
-  "generatedAt": "2026-12-10T05:03:13.576Z",
+  "generatedAt": "2026-12-10T05:07:25.340Z",
   "model": "openai/gpt-oss-120b",
   "name": "Paper Quilling",
-  "intro": "Paper quilling is the art of rolling narrow strips of paper into coils and shaping them into designs. It feels rewarding to see flat paper become three‑dimensional patterns.",
-  "overview": "You roll strips of paper and glue them together to form decorative motifs. A simple piece can be finished in an hour once you know the basics. Starter kits cost around $20‑$30 and fit in a small drawer. The craft needs only a few tools and patience.",
+  "intro": "Paper quilling is the art of rolling thin strips of paper into shapes and gluing them together. It feels rewarding to see a flat sheet become a three‑dimensional design.",
+  "overview": "You roll, shape and arrange colored paper strips to create decorative motifs. A simple coaster or a small greeting card can be finished in a couple of hours. Starter supplies cost around $30, and you can reuse the paper strips for many projects.",
   "supplies": [
-    "Quilling paper strips (various colors)",
-    "Slotted quilling tool or needle tool",
-    "Craft glue (clear)",
-    "Small tweezers",
+    "Quilling paper strips",
+    "Slotted quilling tool",
+    "Fine‑point tweezers",
+    "Glue bottle",
     "Scissors",
-    "Cutting mat or board"
+    "Bone folder (optional)",
+    "Template or stencil (optional)"
   ],
   "lessons": [
     {
       "day": "Monday",
       "topic": "History and origins",
-      "title": "Monday: History and Origins",
-      "body": "Quilling began in 16th‑century Europe when gilded paper was used to fill empty spaces in book covers. It later spread to China, where it became a decorative art for clothing and fans. The craft was popular among sailors who used leftover paper from rope making. Today it is practiced worldwide as a hobby and design technique."
+      "title": "History and origins",
+      "body": "Quilling began in 16th‑century Europe as a way to reinforce gilded book covers. Artists used leftover gold leaf strips, rolling them into decorative patterns. Over time the practice spread to the decorative arts and became a pastime for hobbyists. Today it is enjoyed worldwide as a portable, low‑cost craft."
     },
     {
       "day": "Tuesday",
       "topic": "Tools and materials",
-      "title": "Tuesday: Tools and Materials",
-      "body": "The core tool is a slotted quilling needle that helps you roll paper evenly. You also need a pair of tweezers to position tiny coils. Clear craft glue holds the shapes together without visible seams. A cutting mat protects surfaces while you trim strips. Optional a ruler and a fine‑point pen help with layout."
+      "title": "Tools and materials",
+      "body": "The core tool is a slotted quilling needle that helps you roll paper strips evenly. Tweezers let you position tiny coils precisely. A small bottle of clear-drying glue secures the shapes. Scissors are needed to trim excess paper, and a bone folder can smooth edges if you wish."
     },
     {
       "day": "Wednesday",
       "topic": "Basic techniques",
-      "title": "Wednesday: Basic Techniques",
-      "body": "Start with a 3‑inch strip of paper. Insert one end into the slotted tool and roll toward the other end, keeping tension even. When the coil reaches the desired size, slide it off the tool. Pinch the coil gently to tighten it if needed. Apply a dab of glue to the end and press to secure. Repeat to create a series of coils of different diameters."
+      "title": "Basic techniques",
+      "body": "Start with a 3‑mm wide strip. Insert the strip into the slotted tool and roll it toward you, applying gentle pressure. When the coil reaches the desired size, pin it with tweezers and let it relax. Use the tip of the tool to shape the coil into a teardrop, square, or scroll. Apply a dab of glue to the end and press the coil onto your layout."
     },
     {
       "day": "Thursday",
       "topic": "Artists and traditions",
-      "title": "Thursday: Artists and Traditions",
-      "body": "Modern quillers like Karen Kunc and Joanie Lemercier blend quilling with illustration. Traditional Asian quilling often appears on lanterns and ceremonial fans. In the West, quilled motifs are common in greeting cards and wedding invitations. Many community centers hold weekly quilling circles where participants share patterns."
+      "title": "Artists and traditions",
+      "body": "Historical quillers in Italy and France created intricate borders for manuscripts and furniture. Modern makers such as Susan B. Smith and Paul Hsu blend quilling with mixed media. Many craft societies host quilling exhibitions that showcase both classic and contemporary work. The craft is often taught in community centers and online classes."
     },
     {
       "day": "Friday",
       "topic": "A beginner project",
-      "title": "Friday: A Beginner Project",
-      "body": "Make a simple quilled heart bookmark. Roll three coils: small, medium, and large. Shape the large coil into a teardrop for the base, glue the medium coil on top, and add the small coil as a decorative accent. Cut a thin strip of paper for a tassel and attach it with glue. Finish by laminating or covering with clear tape for durability."
+      "title": "Beginner project",
+      "body": "Make a simple four‑leaf clover coaster. Cut four green strips, roll each into a tight coil, and shape them into leaf forms. Glue the leaves together at the center and add a tiny yellow coil for the heart. Finish by attaching the design to a round cardstock base. The whole piece can be completed in under two hours."
     },
     {
       "day": "Saturday",
       "topic": "Tips, mistakes, and fun facts",
-      "title": "Saturday: Tips, Mistakes, and Fun Facts",
-      "body": "Work on a non‑sticky surface to prevent coils from sticking prematurely. If a coil loosens, gently re‑tighten it with tweezers before gluing. Too much glue can warp the paper; use a tiny dot. A single strip can produce dozens of coils, so waste is minimal. The longest continuous quilled line recorded measures over 30 meters."
+      "title": "Tips, mistakes, and fun facts",
+      "body": "Work with short strips first; they are easier to control. Avoid over‑gluing, which can make the paper warp. If a coil loosens, gently re‑roll it with the tool. A fun fact: quilling was once used to hide messages in decorative objects."
     },
     {
       "day": "Sunday",
       "topic": "Inspiration and modern trends",
-      "title": "Sunday: Inspiration and Modern Trends",
-      "body": "Designers now combine quilling with digital prints for mixed media art. Instagram feeds showcase quilled 3D lettering for logos and signage. Some artists use metallic foil strips for a reflective effect. Look for community challenges that ask you to quill a daily motif. Let the patterns you create influence home décor or personal stationery."
+      "title": "Inspiration and modern trends",
+      "body": "Designers now combine quilling with laser‑cut backgrounds and digital prints. Social media platforms host daily challenges that spark new patterns. You can experiment with metallic or translucent paper for a fresh look. Keep a sketchbook of coil ideas to guide future projects."
     }
   ]
 }

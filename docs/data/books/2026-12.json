@@ -2,42 +2,9 @@
   "month": "2026-12",
   "label": "December Picks",
   "year": 2026,
-  "generatedAt": "2026-12-10T05:03:13.576Z",
+  "generatedAt": "2026-12-10T05:07:25.340Z",
   "model": "openai/gpt-oss-120b",
   "books": [
-    {
-      "id": "OL32466W",
-      "year": 1843,
-      "pages": 114,
-      "url": "https://openlibrary.org/works/OL32466W",
-      "cover": "https://covers.openlibrary.org/b/id/12875748-M.jpg",
-      "title": "A Christmas Carol",
-      "author": "Charles Dickens",
-      "genre": "Classic fiction",
-      "description": "Dickens’s A Christmas Carol follows the miser Ebenezer Scrooge on a night of supernatural visits. Three spirits show him his past, present, and possible future, forcing him to confront his greed. The story is a moral fable about redemption and the spirit of generosity. It reads as a brisk Victorian novella with vivid illustrations in this edition."
-    },
-    {
-      "id": "OL20883297W",
-      "year": 2019,
-      "pages": 334,
-      "url": "https://openlibrary.org/works/OL20883297W",
-      "cover": "https://covers.openlibrary.org/b/id/10648686-M.jpg",
-      "title": "Klara and the Sun",
-      "author": "Kazuo Ishiguro",
-      "genre": "Literary fiction",
-      "description": "Klara is an Artificial Friend who watches the world from a shop window, hoping to be chosen by a human. She learns about the habits of people and the strange power the Sun seems to hold for her. Through her eyes the novel asks what love means for a being that can only observe. The tone is gentle and reflective, typical of Ishiguro’s quiet style."
-    },
-    {
-      "id": "OL19753385W",
-      "year": 2014,
-      "pages": 208,
-      "url": "https://openlibrary.org/works/OL19753385W",
-      "cover": "https://covers.openlibrary.org/b/id/12946594-M.jpg",
-      "title": "The Big Book of Maker Skills: Tools, Techniques, Projects, and Ideas for the Modern Maker",
-      "author": "Chris Hackett",
-      "genre": "Makers",
-      "description": "The Big Book of Maker Skills is a hands‑on manual for anyone who likes to build things. Chris Hackett covers basics of wood and metal work, then moves to electronics, power tools and 3‑D printing. Each chapter offers practical tips, safety notes and project ideas you can try at home. The book feels like a well‑organized toolbox for modern makers."
-    },
     {
       "id": "OL20666330W",
       "year": 2019,
@@ -47,7 +14,29 @@
       "title": "Artificial Intelligence: A Guide for Thinking Humans",
       "author": "Melanie Mitchell",
       "genre": "Popular science",
-      "description": "Artificial Intelligence: A Guide for Thinking Humans surveys the rise of AI and the hype that surrounds it. Melanie Mitchell explains how current machine‑learning models work, where they succeed and where they fail. She asks how intelligent these systems really are and what limits we should expect. The writing is clear and aimed at readers who want a balanced view without technical jargon."
+      "description": "Melanie Mitchell surveys the history of AI and its recent breakthroughs. She asks how intelligent current systems really are and where they tend to fail. The book mixes technical explanation with cultural context. It reads like a thoughtful nonfiction overview for curious readers."
+    },
+    {
+      "id": "OL19074847W",
+      "year": 2018,
+      "pages": 531,
+      "url": "https://openlibrary.org/works/OL19074847W",
+      "cover": "https://covers.openlibrary.org/b/id/8758252-M.jpg",
+      "title": "The Overstory",
+      "author": "Richard Powers",
+      "genre": "Literary fiction",
+      "description": "Richard Powers weaves together the lives of several strangers who each encounter trees in striking ways. Their stories span from 19th‑century New York to modern timber conflicts. The novel explores how human lives intersect with the hidden world of forests. It is a literary work that balances character study with environmental concern."
+    },
+    {
+      "id": "OL32466W",
+      "year": 1843,
+      "pages": 114,
+      "url": "https://openlibrary.org/works/OL32466W",
+      "cover": "https://covers.openlibrary.org/b/id/12875748-M.jpg",
+      "title": "A Christmas Carol",
+      "author": "Charles Dickens",
+      "genre": "Classic fiction",
+      "description": "Charles Dickens tells the tale of miserly Ebenezer Scrooge and his supernatural visitors. The ghosts of Christmas Past, Present, and Yet to Come confront him with the consequences of his choices. The novella ends with a moral rebirth and a renewed generosity. This edition reproduces the 1843 text with original illustrations and scholarly notes."
     },
     {
       "id": "OL17877260W",
@@ -55,10 +44,21 @@
       "pages": 352,
       "url": "https://openlibrary.org/works/OL17877260W",
       "cover": "https://covers.openlibrary.org/b/id/8186237-M.jpg",
-      "title": "Factfulness: Ten Reasons We're Wrong About the World - and Why Things Are Better Than You Think",
+      "title": "Factfulness: Ten Reasons We're Wrong About the World—and Why Things Are Better Than You Think",
       "author": "Hans Rosling",
       "genre": "Popular science",
-      "description": "Factfulness challenges common assumptions about the state of the world with data‑driven answers. Hans Rosling and his co‑authors identify ten mental shortcuts that skew our perception, from binary thinking to fear‑driven media. They show that many global indicators are improving, even if we rarely notice. The book reads as a calm, fact‑based reminder to question our instincts."
+      "description": "Hans Rosling and his co‑authors identify ten common instincts that skew our view of global trends. They illustrate each bias with data on poverty, education, and population. The book argues that the world is improving in many respects, despite frequent headlines of doom. It reads as a data‑driven guide that encourages more measured optimism."
+    },
+    {
+      "id": "OL19352003W",
+      "year": 2016,
+      "pages": 288,
+      "url": "https://openlibrary.org/works/OL19352003W",
+      "cover": "https://covers.openlibrary.org/b/id/8464293-M.jpg",
+      "title": "The Little Book of Hygge: The Danish Way to Live Well",
+      "author": "Meik Wiking",
+      "genre": "Lifestyle",
+      "description": "Meik Wiking explains the Danish concept of hygge, a sense of cozy contentment. He offers practical suggestions for creating warmth at home, in food, and in social habits. The guide blends cultural insight with simple lifestyle tips. It is a short, friendly read for anyone seeking everyday comfort."
     }
   ]
 }
