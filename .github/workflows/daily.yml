@@ -2,19 +2,19 @@ name: Daily picks
 
 on:
   schedule:
-    # 12:00 UTC is 5 AM in Los Angeles during daylight time, 4 AM in winter.
-    # GitHub can start scheduled runs late, so this leaves room before the day starts at 6.
-    - cron: '0 12 * * *'
+    # GitHub often starts scheduled runs hours late, so there are three tries a
+    # day (UTC; 4 to 5 AM, 7 to 8 AM, and 11 AM to noon in Los Angeles). Each run
+    # only fills in what is missing, so the later ones usually change nothing.
+    - cron: '17 12 * * *'
+    - cron: '17 15 * * *'
+    - cron: '17 19 * * *'
   workflow_dispatch:
     inputs:
-      force:
-        description: 'Redo today even if it was already picked'
-        type: boolean
-        default: false
-      new_book:
-        description: 'New book (finished or dropped the current one)'
-        type: boolean
-        default: false
+      redo:
+        description: 'Redo a section now, even if it is already done'
+        type: choice
+        default: none
+        options: [none, daily, news, history, trivia, crafts, books, all]
 
 permissions:
   contents: write
@@ -24,7 +24,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  pick:
+  update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -33,21 +33,30 @@ jobs:
         with:
           node-version: 22
 
-      - name: Pick today
+      - name: Update content
+        id: build
+        continue-on-error: true
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          FORCE: ${{ inputs.force }}
-          NEW_BOOK: ${{ inputs.new_book }}
+          REDO: ${{ inputs.redo || 'none' }}
         run: node src/build.mjs
 
+      # Saves whatever did update, even if another section failed.
       - name: Save
         run: |
           git config user.name "daily-picks"
           git config user.email "daily-picks@users.noreply.github.com"
-          git add data docs
+          git add docs
           if git diff --cached --quiet; then
             echo "Nothing new."
           else
-            git commit -m "Picks for $(TZ=America/Los_Angeles date +%Y-%m-%d)"
+            git commit -m "Content for $(TZ=America/Los_Angeles date +%Y-%m-%d)"
             git push
           fi
+
+      # Marks the run failed so GitHub emails you; the step above names the section.
+      - name: Report failures
+        if: steps.build.outcome == 'failure'
+        run: |
+          echo "::error::A section failed to update. Open the 'Update content' step to see which."
+          exit 1
