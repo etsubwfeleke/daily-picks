@@ -1,0 +1,64 @@
+{
+  "month": "2026-12",
+  "label": "December Picks",
+  "year": 2026,
+  "generatedAt": "2026-12-10T05:03:13.576Z",
+  "model": "openai/gpt-oss-120b",
+  "books": [
+    {
+      "id": "OL32466W",
+      "year": 1843,
+      "pages": 114,
+      "url": "https://openlibrary.org/works/OL32466W",
+      "cover": "https://covers.openlibrary.org/b/id/12875748-M.jpg",
+      "title": "A Christmas Carol",
+      "author": "Charles Dickens",
+      "genre": "Classic fiction",
+      "description": "Dickens’s A Christmas Carol follows the miser Ebenezer Scrooge on a night of supernatural visits. Three spirits show him his past, present, and possible future, forcing him to confront his greed. The story is a moral fable about redemption and the spirit of generosity. It reads as a brisk Victorian novella with vivid illustrations in this edition."
+    },
+    {
+      "id": "OL20883297W",
+      "year": 2019,
+      "pages": 334,
+      "url": "https://openlibrary.org/works/OL20883297W",
+      "cover": "https://covers.openlibrary.org/b/id/10648686-M.jpg",
+      "title": "Klara and the Sun",
+      "author": "Kazuo Ishiguro",
+      "genre": "Literary fiction",
+      "description": "Klara is an Artificial Friend who watches the world from a shop window, hoping to be chosen by a human. She learns about the habits of people and the strange power the Sun seems to hold for her. Through her eyes the novel asks what love means for a being that can only observe. The tone is gentle and reflective, typical of Ishiguro’s quiet style."
+    },
+    {
+      "id": "OL19753385W",
+      "year": 2014,
+      "pages": 208,
+      "url": "https://openlibrary.org/works/OL19753385W",
+      "cover": "https://covers.openlibrary.org/b/id/12946594-M.jpg",
+      "title": "The Big Book of Maker Skills: Tools, Techniques, Projects, and Ideas for the Modern Maker",
+      "author": "Chris Hackett",
+      "genre": "Makers",
+      "description": "The Big Book of Maker Skills is a hands‑on manual for anyone who likes to build things. Chris Hackett covers basics of wood and metal work, then moves to electronics, power tools and 3‑D printing. Each chapter offers practical tips, safety notes and project ideas you can try at home. The book feels like a well‑organized toolbox for modern makers."
+    },
+    {
+      "id": "OL20666330W",
+      "year": 2019,
+      "pages": 336,
+      "url": "https://openlibrary.org/works/OL20666330W",
+      "cover": "https://covers.openlibrary.org/b/id/9333846-M.jpg",
+      "title": "Artificial Intelligence: A Guide for Thinking Humans",
+      "author": "Melanie Mitchell",
+      "genre": "Popular science",
+      "description": "Artificial Intelligence: A Guide for Thinking Humans surveys the rise of AI and the hype that surrounds it. Melanie Mitchell explains how current machine‑learning models work, where they succeed and where they fail. She asks how intelligent these systems really are and what limits we should expect. The writing is clear and aimed at readers who want a balanced view without technical jargon."
+    },
+    {
+      "id": "OL17877260W",
+      "year": 2018,
+      "pages": 352,
+      "url": "https://openlibrary.org/works/OL17877260W",
+      "cover": "https://covers.openlibrary.org/b/id/8186237-M.jpg",
+      "title": "Factfulness: Ten Reasons We're Wrong About the World - and Why Things Are Better Than You Think",
+      "author": "Hans Rosling",
+      "genre": "Popular science",
+      "description": "Factfulness challenges common assumptions about the state of the world with data‑driven answers. Hans Rosling and his co‑authors identify ten mental shortcuts that skew our perception, from binary thinking to fear‑driven media. They show that many global indicators are improving, even if we rarely notice. The book reads as a calm, fact‑based reminder to question our instincts."
+    }
+  ]
+}

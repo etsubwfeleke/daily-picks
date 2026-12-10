@@ -1,0 +1,33 @@
+{
+  "errors": {},
+  "books": {
+    "current": "2026-12",
+    "archive": [
+      "2026-12"
+    ],
+    "updatedAt": "2026-12-10T05:03:13.576Z"
+  },
+  "crafts": {
+    "current": "2026-W50",
+    "archive": [
+      "2026-W50"
+    ],
+    "updatedAt": "2026-12-10T05:03:13.576Z"
+  },
+  "news": {
+    "current": "2026-12-09",
+    "updatedAt": "2026-12-10T05:03:13.576Z"
+  },
+  "history": {
+    "current": "2026-12-09",
+    "updatedAt": "2026-12-10T05:03:13.576Z"
+  },
+  "games": {
+    "trivia": {
+      "current": "2026-12-09",
+      "updatedAt": "2026-12-10T05:03:13.576Z"
+    }
+  },
+  "timezone": "America/Los_Angeles",
+  "generatedAt": "2026-12-10T05:03:13.576Z"
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-10T05:03:13.576Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "Which book in today’s picks is a moral fable about redemption featuring Ebenezer Scrooge?",
+      "choices": [
+        "Factfulness",
+        "A Christmas Carol",
+        "Klara and the Sun",
+        "Artificial Intelligence: A Guide for Thinking Humans"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "It is Charles Dickens’s A Christmas Carol."
+    },
+    {
+      "question": "What is the core tool used to roll paper strips evenly in paper quilling?",
+      "choices": [
+        "Slotted quilling needle",
+        "Paintbrush",
+        "Scissors",
+        "Hot glue gun"
+      ],
+      "answer": 0,
+      "section": "crafts",
+      "explanation": "The slotted quilling needle rolls the strip into a coil."
+    },
+    {
+      "question": "Which nation announced a public shutdown because of a flu outbreak and gas shortages?",
+      "choices": [
+        "Russia",
+        "Iran",
+        "Israel",
+        "Saudi Arabia"
+      ],
+      "answer": 1,
+      "section": "news",
+      "explanation": "Iran issued the shutdown notice."
+    },
+    {
+      "question": "In what year did the World Health Organization declare smallpox eradicated?",
+      "choices": [
+        "1990",
+        "1979",
+        "1985",
+        "1965"
+      ],
+      "answer": 1,
+      "section": "history",
+      "explanation": "The WHO announced eradication in 1979."
+    },
+    {
+      "question": "Which report warned of an AI apocalypse by 2030?",
+      "choices": [
+        "AI 2027 report",
+        "OpenAI safety brief",
+        "WHO AI guidelines",
+        "Google Gemini rollout"
+      ],
+      "answer": 0,
+      "section": "news",
+      "explanation": "The AI Futures Project’s “AI 2027” report made that claim."
+    }
+  ]
+}

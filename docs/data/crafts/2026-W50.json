@@ -1,0 +1,61 @@
+{
+  "weekId": "2026-W50",
+  "weekStart": "2026-12-07",
+  "generatedAt": "2026-12-10T05:03:13.576Z",
+  "model": "openai/gpt-oss-120b",
+  "name": "Paper Quilling",
+  "intro": "Paper quilling is the art of rolling narrow strips of paper into coils and shaping them into designs. It feels rewarding to see flat paper become three‑dimensional patterns.",
+  "overview": "You roll strips of paper and glue them together to form decorative motifs. A simple piece can be finished in an hour once you know the basics. Starter kits cost around $20‑$30 and fit in a small drawer. The craft needs only a few tools and patience.",
+  "supplies": [
+    "Quilling paper strips (various colors)",
+    "Slotted quilling tool or needle tool",
+    "Craft glue (clear)",
+    "Small tweezers",
+    "Scissors",
+    "Cutting mat or board"
+  ],
+  "lessons": [
+    {
+      "day": "Monday",
+      "topic": "History and origins",
+      "title": "Monday: History and Origins",
+      "body": "Quilling began in 16th‑century Europe when gilded paper was used to fill empty spaces in book covers. It later spread to China, where it became a decorative art for clothing and fans. The craft was popular among sailors who used leftover paper from rope making. Today it is practiced worldwide as a hobby and design technique."
+    },
+    {
+      "day": "Tuesday",
+      "topic": "Tools and materials",
+      "title": "Tuesday: Tools and Materials",
+      "body": "The core tool is a slotted quilling needle that helps you roll paper evenly. You also need a pair of tweezers to position tiny coils. Clear craft glue holds the shapes together without visible seams. A cutting mat protects surfaces while you trim strips. Optional a ruler and a fine‑point pen help with layout."
+    },
+    {
+      "day": "Wednesday",
+      "topic": "Basic techniques",
+      "title": "Wednesday: Basic Techniques",
+      "body": "Start with a 3‑inch strip of paper. Insert one end into the slotted tool and roll toward the other end, keeping tension even. When the coil reaches the desired size, slide it off the tool. Pinch the coil gently to tighten it if needed. Apply a dab of glue to the end and press to secure. Repeat to create a series of coils of different diameters."
+    },
+    {
+      "day": "Thursday",
+      "topic": "Artists and traditions",
+      "title": "Thursday: Artists and Traditions",
+      "body": "Modern quillers like Karen Kunc and Joanie Lemercier blend quilling with illustration. Traditional Asian quilling often appears on lanterns and ceremonial fans. In the West, quilled motifs are common in greeting cards and wedding invitations. Many community centers hold weekly quilling circles where participants share patterns."
+    },
+    {
+      "day": "Friday",
+      "topic": "A beginner project",
+      "title": "Friday: A Beginner Project",
+      "body": "Make a simple quilled heart bookmark. Roll three coils: small, medium, and large. Shape the large coil into a teardrop for the base, glue the medium coil on top, and add the small coil as a decorative accent. Cut a thin strip of paper for a tassel and attach it with glue. Finish by laminating or covering with clear tape for durability."
+    },
+    {
+      "day": "Saturday",
+      "topic": "Tips, mistakes, and fun facts",
+      "title": "Saturday: Tips, Mistakes, and Fun Facts",
+      "body": "Work on a non‑sticky surface to prevent coils from sticking prematurely. If a coil loosens, gently re‑tighten it with tweezers before gluing. Too much glue can warp the paper; use a tiny dot. A single strip can produce dozens of coils, so waste is minimal. The longest continuous quilled line recorded measures over 30 meters."
+    },
+    {
+      "day": "Sunday",
+      "topic": "Inspiration and modern trends",
+      "title": "Sunday: Inspiration and Modern Trends",
+      "body": "Designers now combine quilling with digital prints for mixed media art. Instagram feeds showcase quilled 3D lettering for logos and signage. Some artists use metallic foil strips for a reflective effect. Look for community challenges that ask you to quill a daily motif. Let the patterns you create influence home décor or personal stationery."
+    }
+  ]
+}
