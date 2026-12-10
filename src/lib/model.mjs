@@ -66,7 +66,13 @@ export function createModel({ apiKey, models, mock }) {
             continue;
           }
           if (!response.ok) {
-            throw new Error(`${model}: HTTP ${response.status} ${(await response.text()).slice(0, 300)}`);
+            const body = await response.text();
+            // Malformed JSON is usually a one-off; ask the same model once more.
+            if (body.includes('json_validate_failed') && attempt === 1) {
+              console.warn(`${label}: ${model} returned malformed JSON, asking again.`);
+              continue;
+            }
+            throw new Error(`${model}: HTTP ${response.status} ${body.slice(0, 300)}`);
           }
 
           const body = await response.json();
@@ -74,7 +80,7 @@ export function createModel({ apiKey, models, mock }) {
         } catch (error) {
           console.warn(`${label}: ${error.message}`);
           lastError = error;
-          break; // A bad request or bad JSON will not fix itself: try the next model.
+          break; // Anything else will not fix itself: try the next model.
         }
       }
     }
