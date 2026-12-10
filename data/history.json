@@ -2066,5 +2066,52 @@
       "topic": "habit‑tracker CLI in Go",
       "do": "Create a tiny Go program that reads a JSON file of habits, toggles today’s completion flag, and saves the file back."
     }
+  },
+  {
+    "date": "2026-12-09",
+    "weekday": "Wednesday",
+    "longDate": "9 December",
+    "model": "openai/gpt-oss-120b",
+    "articles": [
+      {
+        "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+        "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "why": "It shows how coalition politics shape Israel’s governance."
+      },
+      {
+        "title": "Syrians celebrate the anniversary of the fall of a dictator",
+        "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+        "source": "NPR",
+        "why": "It offers a view of Syria’s recent history and its people’s resilience."
+      },
+      {
+        "title": "Google is rolling out its Gemini AI agent for work",
+        "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+        "source": "The Verge",
+        "why": "It explains a new AI assistant that can automate work tasks in Google Workspace."
+      }
+    ],
+    "book": {
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "year": 2016,
+      "url": "https://openlibrary.org/works/OL17713267W",
+      "cover": "https://covers.openlibrary.org/b/id/7988607-M.jpg",
+      "why": "Helps you focus intensely, a skill that pays off in a new software role",
+      "since": "2026-12-06",
+      "sinceLabel": "6 December",
+      "isNew": false
+    },
+    "hobby": {
+      "name": "hand‑stitched leather wallet",
+      "try": "Cut a small leather piece, punch a few holes for a simple card slot, and stitch the edges with a running stitch.",
+      "time": "2 hours"
+    },
+    "learn": {
+      "kind": "coding",
+      "topic": "random haiku generator",
+      "do": "Write a short Python script that picks three random words from predefined lists to form a haiku and prints it."
+    }
   }
 ]
