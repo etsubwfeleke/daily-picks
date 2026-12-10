@@ -2,6 +2,7 @@
 // only summarizes; headlines and links always come straight from the feeds.
 
 import { fetchHeadlines } from '../lib/feeds.mjs';
+import { resolvePick } from '../lib/match.mjs';
 import { STYLE } from '../lib/model.mjs';
 
 export const GROUPS = ['world', 'fun', 'ai'];
@@ -20,10 +21,12 @@ function prompt({ day, headlines }) {
 Return only JSON:
 {
   "overview": "two sentences on the shape of today's news",
-  "world": [{"index": 0, "summary": "1 to 2 sentences"}],
-  "fun": [{"index": 0, "summary": "1 to 2 sentences"}],
-  "ai": [{"index": 0, "summary": "1 to 2 sentences"}]
+  "world": [{"index": 0, "headline": "the first six words of that headline, copied exactly", "summary": "1 to 2 sentences"}],
+  "fun": [{"index": 0, "headline": "...", "summary": "1 to 2 sentences"}],
+  "ai": [{"index": 0, "headline": "...", "summary": "1 to 2 sentences"}]
 }
+
+"index" is the number shown before the headline below, not the position in your answer.
 
 Rules:
 - "world": 5 to 7 of the most significant stories, from the World list only, never two about the same event.
@@ -69,19 +72,21 @@ export async function updateNews({ day, config, store, ask, manifest, force }) {
 
   const { model, data } = await ask(prompt({ day, headlines }), { label: 'news', fake: fake(headlines) });
 
+  // Matched on the copied headline words as well as the index, so a summary
+  // can never sit under the wrong story.
   const sections = {};
   for (const group of GROUPS) {
     const used = new Set();
-    sections[group] = (data[group] ?? [])
-      .filter((pick) => {
-        const item = headlines[pick?.index];
-        return item && item.group === group && pick.summary && !used.has(pick.index) && used.add(pick.index);
-      })
-      .slice(0, LIMITS[group][1])
-      .map((pick) => {
-        const item = headlines[pick.index];
-        return { headline: item.title, summary: String(pick.summary).trim(), source: item.source, url: item.url };
-      });
+    sections[group] = [];
+    for (const pick of data[group] ?? []) {
+      if (!pick?.summary || sections[group].length === LIMITS[group][1]) continue;
+      const echo = pick.headline ?? headlines[pick.index]?.title ?? '';
+      const index = resolvePick(headlines, pick, (item) => item.title, `${echo} ${pick.summary}`, 0.2);
+      const item = headlines[index];
+      if (!item || item.group !== group || used.has(index)) continue;
+      used.add(index);
+      sections[group].push({ headline: item.title, summary: String(pick.summary).trim(), source: item.source, url: item.url });
+    }
   }
   if (sections.world.length < LIMITS.world[0]) throw new Error('The briefing came back with too few world stories.');
 

@@ -1,5 +1,6 @@
 // Books: a new list on the first run of each month, kept for the archive.
 
+import { resolvePick } from '../lib/match.mjs';
 import { STYLE } from '../lib/model.mjs';
 import { findBook, findDescription } from '../lib/openlibrary.mjs';
 
@@ -31,11 +32,11 @@ Rules:
 function describePrompt(books) {
   return `Write a short description of each book below for a reading list.
 
-For each: 3 to 5 sentences on what the book is about: the premise, the main character or main argument, and what kind of read it is. No major spoilers, nothing past the setup. Where publisher text is given, base the description on it. Where none is given, use only what you know for certain and stay general rather than invent details.
+For each: 3 to 5 sentences on what the book is about: the premise, the main character or main argument, and what kind of read it is. No major spoilers, nothing past the setup. Describe the book itself, never a particular edition. Where publisher text is given, base the description on it. Where none is given, use only what you know for certain and stay general rather than invent details.
 
 ${books.map((book, i) => `${i}. ${book.title} by ${book.author} (${book.genre}). Publisher text: ${book.blurb || 'none'}`).join('\n')}
 
-Return only JSON: {"descriptions":[{"index":0,"description":"..."}]}
+Return only JSON: {"descriptions":[{"index":0,"title":"the book's title","description":"..."}]}
 
 ${STYLE}`;
 }
@@ -88,7 +89,12 @@ export async function updateBooks({ day, config, store, ask, manifest, force }) 
     label: 'book descriptions',
     fake: () => ({ descriptions: books.map((_, index) => ({ index, description: 'A mock description. It says what the book is about. It has three sentences.' })) }),
   });
-  const byIndex = new Map((written.data.descriptions ?? []).map((item) => [item.index, item.description]));
+  // Matched on the title it names, in case the index is off.
+  const byIndex = new Map();
+  for (const item of written.data.descriptions ?? []) {
+    const index = resolvePick(books, item, (book) => book.title, item.title ?? books[item.index]?.title ?? '', 0.5);
+    if (index !== -1 && !byIndex.has(index)) byIndex.set(index, item.description);
+  }
 
   const list = {
     month: day.month,

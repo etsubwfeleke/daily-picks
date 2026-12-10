@@ -73,7 +73,13 @@ export async function updateCrafts({ day, store, ask, manifest, force }) {
     intro: data.intro ?? '',
     overview: data.overview ?? '',
     supplies: (data.supplies ?? []).filter((item) => typeof item === 'string').slice(0, 10),
-    lessons: lessons.map((lesson, i) => ({ day: WEEKDAYS[i], topic: TOPICS[i], title: lesson.title, body: lesson.body })),
+    // Titles sometimes arrive as "Monday: History"; the page already says the day.
+    lessons: lessons.map((lesson, i) => ({
+      day: WEEKDAYS[i],
+      topic: TOPICS[i],
+      title: String(lesson.title).replace(new RegExp(`^\\s*(${WEEKDAYS[i]}|day ${i + 1})\\s*[:\\-–]\\s*`, 'i'), ''),
+      body: lesson.body,
+    })),
   });
   manifest.crafts = {
     current: day.weekId,
