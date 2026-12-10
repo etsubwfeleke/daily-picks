@@ -1,79 +1,73 @@
 {
   "date": "2026-12-09",
   "longDate": "9 December",
-  "generatedAt": "2026-12-10T05:03:13.576Z",
+  "generatedAt": "2026-12-10T05:09:33.104Z",
   "model": "openai/gpt-oss-120b",
   "events": [
     {
-      "year": 2022,
-      "title": "EU Parliament Corruption Arrests",
-      "story": "In December 2022 members of the European Parliament, including Vice President Eva Kaili, were arrested. The arrests were linked to a corruption scandal involving Qatar. The case highlighted concerns about transparency in EU institutions.",
-      "whyItMatters": "It underscored the need for stricter oversight of EU officials.",
-      "url": "https://en.wikipedia.org/wiki/Member_of_the_European_Parliament"
+      "year": 1979,
+      "title": "Global Eradication of Smallpox Certified",
+      "story": "In 1979, a commission of scientists from the World Health Organization announced that smallpox had been eradicated worldwide. This marked the first time a human infectious disease was completely eliminated.",
+      "whyItMatters": "It showed that coordinated global health efforts can eradicate deadly diseases.",
+      "url": "https://en.wikipedia.org/wiki/World_Health_Organization"
+    },
+    {
+      "year": 1968,
+      "title": "Mother of All Demos Showcases Computer Mouse",
+      "story": "In 1968, Douglas Engelbart presented a live demonstration now called the Mother of All Demos. He introduced the computer mouse, hypertext links, and a bit‑mapped graphical user interface on the NLS system.",
+      "whyItMatters": "It laid the groundwork for modern personal computing.",
+      "url": "https://en.wikipedia.org/wiki/Douglas_Engelbart"
     },
     {
       "year": 2017,
-      "title": "World Declares Smallpox Eradicated",
-      "story": "In 1979 the World Health Organization announced the global eradication of smallpox. This made smallpox the only human infectious disease to be completely eliminated. The achievement marked a milestone in public health cooperation.",
-      "whyItMatters": "It showed that coordinated international effort can eradicate a deadly disease.",
+      "title": "Australia Legalizes Same-Sex Marriage",
+      "story": "On 9 December 2017, the Marriage Amendment (Definition and Religious Freedoms) Act took effect in Australia. The law legalized marriage between same‑sex couples nationwide.",
+      "whyItMatters": "It granted equal marriage rights to LGBTQ+ Australians.",
       "url": "https://en.wikipedia.org/wiki/Same-sex_marriage_in_Australia"
     },
     {
-      "year": 2016,
-      "title": "Engelbart Unveils Computer Mouse",
-      "story": "In 1968 Douglas Engelbart demonstrated a system that included the computer mouse, hypertext, and a graphical interface. The presentation, called the \"Mother of All Demos,\" showcased early personal computing concepts. It foreshadowed modern human‑computer interaction.",
-      "whyItMatters": "It laid the groundwork for the way people interact with computers today.",
-      "url": "https://en.wikipedia.org/wiki/Park_Geun-hye"
-    },
-    {
-      "year": 2008,
-      "title": "UN Formalizes Genocide Ban",
-      "story": "The United Nations General Assembly adopted the Genocide Convention in 1948. The treaty defined genocide in legal terms and obliged signatories to prevent and punish it. It was a response to the atrocities of World War II.",
-      "whyItMatters": "It created an international legal framework to combat mass atrocities.",
-      "url": "https://en.wikipedia.org/wiki/Rod_Blagojevich"
-    },
-    {
       "year": 1990,
-      "title": "Jerusalem Falls to British Forces",
-      "story": "On 9 December 1917 the Ottoman mayor of Jerusalem surrendered the city to British troops. The handover marked a key moment in the Middle Eastern theatre of World War I. British control reshaped the region's political landscape.",
-      "whyItMatters": "It set the stage for the post‑war mandate system in Palestine.",
-      "url": "https://en.wikipedia.org/wiki/1990_Serbian_general_election"
+      "title": "Lech Wałęsa Wins Poland's First Direct Presidential Election",
+      "story": "In 1990, Lech Wałęsa was elected as Poland’s first president by direct popular vote. His election followed the fall of communism in Eastern Europe.",
+      "whyItMatters": "It symbolized Poland’s transition to democratic governance.",
+      "url": "https://en.wikipedia.org/wiki/Lech_Wa%C5%82%C4%99sa"
+    },
+    {
+      "year": 1822,
+      "title": "Fresnel Introduces Polarization Terms in Optics",
+      "story": "In 1822, Augustin‑Jean Fresnel presented a memoir to the French Academy of Sciences. He introduced the terms linear, circular, and elliptical polarization and described an experiment confirming optical rotation as birefringence.",
+      "whyItMatters": "It advanced the scientific understanding of light’s behavior.",
+      "url": "https://en.wikipedia.org/wiki/French_Academy_of_Sciences"
     }
   ],
   "births": [
     {
-      "year": 1993,
-      "name": "Mark McMorris,  Canadian snowboarder",
-      "note": "Fritz Haber (1868) was a German chemist who won the 1918 Nobel Prize for inventing the Haber‑Bosch process to synthesize ammonia.",
-      "url": "https://en.wikipedia.org/wiki/Mark_McMorris"
-    },
-    {
-      "year": 1991,
-      "name": "Choi Min-ho, South Korean singer and actor",
-      "note": "Grace Hopper (1906) was a pioneering American computer scientist and Navy admiral who helped develop early programming languages, including COBOL.",
-      "url": "https://en.wikipedia.org/wiki/Choi_Min-ho"
-    },
-    {
       "year": 1868,
       "name": "Fritz Haber, Polish-German chemist and academic, Nobel Prize laureate (died 1934)",
-      "note": "John Milton (1608) was an English poet best known for the epic \"Paradise Lost,\" a cornerstone of Western literature.",
+      "note": "Polish‑German chemist and Nobel laureate.",
       "url": "https://en.wikipedia.org/wiki/Fritz_Haber"
+    },
+    {
+      "year": 1906,
+      "name": "Grace Hopper, American admiral and computer scientist, designed COBOL (died 1992)",
+      "note": "American admiral and computer scientist who designed COBOL.",
+      "url": "https://en.wikipedia.org/wiki/Grace_Hopper"
+    },
+    {
+      "year": 1973,
+      "name": "Stacey Abrams, American politician and activist",
+      "note": "American politician and activist.",
+      "url": "https://en.wikipedia.org/wiki/Stacey_Abrams"
     },
     {
       "year": 1930,
       "name": "Buck Henry, American actor, director, and screenwriter (died 2020)",
-      "note": "Stacey Abrams (1973) is an American politician and voting‑rights activist who served in the Georgia House and founded Fair Fight.",
+      "note": "American actor, director, and screenwriter.",
       "url": "https://en.wikipedia.org/wiki/Buck_Henry"
-    },
-    {
-      "year": 1969,
-      "name": "Allison Smith, American actress",
-      "note": "Kirk Douglas (1916) was a celebrated American actor whose career spanned five decades, known for films like \"Spartacus.\"",
-      "url": "https://en.wikipedia.org/wiki/Allison_Smith_(actress)"
     }
   ],
   "funFact": {
-    "text": "Smallpox remains the only human disease ever fully eradicated worldwide.",
-    "url": "https://en.wikipedia.org/wiki/Same-sex_marriage_in_Australia"
+    "text": "Smallpox is the only human infectious disease that has been completely eradicated worldwide.",
+    "url": "https://en.wikipedia.org/wiki/World_Health_Organization"
   }
 }

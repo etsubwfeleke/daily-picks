@@ -1,63 +1,69 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-10T05:07:25.340Z",
-  "model": "openai/gpt-oss-120b",
-  "overview": "The day’s news is dominated by geopolitical shifts and security concerns, while technology and human-interest stories provide a contrast. Economic policy and AI governance also feature prominently.",
+  "generatedAt": "2026-12-10T05:09:33.104Z",
+  "model": "openai/gpt-oss-20b",
+  "overview": "Today’s headlines mix geopolitical shifts, economic moves, and tech developments. The focus ranges from Middle East politics to AI policy and humanitarian stories.",
   "sections": {
     "world": [
       {
         "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-        "summary": "Israel's Eisenkot secured a coalition deal with an ultra‑Orthodox party ahead of a confidence vote, a move that could help the opposition leader achieve a simple majority.",
+        "summary": "The opposition leader needs a simple majority in a confidence vote scheduled for Thursday to support Netanyahu.",
         "source": "BBC",
         "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
       },
       {
+        "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+        "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+      },
+      {
         "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-        "summary": "The Federal Reserve raised the US interest rate and signaled further hikes likely in 2027, influencing borrowing costs and indicating tighter monetary policy.",
+        "summary": "It comes after Trump called higher interest rates 'very unfair' and said lower rates would help the government pay down its debt.",
         "source": "BBC",
         "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
       },
       {
         "headline": "Iran in public shutdown over flu outbreak and gas shortages",
-        "summary": "Iran announced a public shutdown due to a flu outbreak and gas shortages, warning that the coming winter could be harsher because of US attacks on its gas infrastructure.",
+        "summary": "Iranian leaders warned this winter would be worse because of US attacks on its gas infrastructure.",
         "source": "BBC",
         "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "headline": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-        "summary": "Iran‑backed Houthi rebels hit a prominent skyscraper in the Saudi capital, injuring at least 13 people and underscoring the spillover of regional conflict.",
-        "source": "NPR",
-        "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
+        "headline": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+        "summary": "The late princess wore the dress after Prince Charles admitted an affair; the auction broke a record.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "headline": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
-        "summary": "Russian forces have shifted to fast‑moving, jet‑powered drones and missiles, striking Kyiv day and night, increasing casualties and infrastructure damage.",
-        "source": "NPR",
-        "url": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv"
-      },
-      {
-        "headline": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-        "summary": "The former Sudan premier warned that the country could become a failed state worse than Somalia, urging the international community to act to prevent collapse.",
-        "source": "The Guardian",
-        "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees"
+        "headline": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+        "summary": "Opponents accused Merz of leadership failure after AfD won a vote to control Saxony-Anhalt.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
       }
     ],
     "fun": [
       {
         "headline": "14-Year-Old Who Raised Chickens to Feed his Family Turned Egg Business into Cash for Schools in Zimbabwe",
-        "summary": "Fourteen‑year‑old Masimba Masenda raised chickens, sold the eggs and used the proceeds to fund school supplies for children in Zimbabwe, showcasing youth‑driven community support.",
+        "summary": "A 14‑year‑old in Zimbabwe raised chickens, sold eggs, and donated the money to buy school supplies for students.",
         "source": "Good News Network",
         "url": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/"
       },
       {
         "headline": "Man Saves 2 Drowning Women in the Same Canal Where He Saved 2 Drowning Men in 2024",
-        "summary": "A man jumped into a canal to rescue a mother and daughter from a submerged car, repeating a previous rescue of two men in the same waters, highlighting his ongoing bravery.",
+        "summary": "A man repeatedly rescued people from a canal, saving a mother and daughter after earlier saving two men.",
         "source": "Good News Network",
         "url": "https://www.goodnewsnetwork.org/man-saves-2-drowning-women-in-the-same-canal-where-he-saved-2-drowning-men-in-2024/"
       },
       {
+        "headline": "Jelly Roll Gives $500,000 to St. Jude in the Name of the Teen Patient Who Inspired Him",
+        "summary": "The musician donated half a million to St. Jude’s, honoring a 17‑year‑old patient who inspired him.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/jelly-roll-st-jude-donation/"
+      },
+      {
         "headline": "Most Spectacular Meteor Shower of the Year to Peak This Weekend–See 120 Shooting Stars per Hour",
-        "summary": "The Geminids meteor shower will peak this weekend, expected to produce up to 120 shooting stars per hour, offering a striking visual display for skywatchers.",
+        "summary": "A spectacular meteor shower, the Geminids, will peak on the nights of December 13 and 14, offering up to 120 shooting stars per hour.",
         "source": "Good News Network",
         "url": "https://www.goodnewsnetwork.org/most-spectacular-meteor-shower-of-the-year-to-peak-this-weekend-see-120-shooting-stars-per-hour/"
       }
@@ -65,9 +71,15 @@
     "ai": [
       {
         "headline": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-        "summary": "A 2025 nonprofit report titled “AI 2027” predicted a potential AI‑driven doom by 2030, and the article examines whether those forecasts are materialising.",
+        "summary": "A nonprofit research group released a report predicting AI risks by 2030, and a recent review assesses whether those predictions hold.",
         "source": "MIT Technology Review",
         "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+      },
+      {
+        "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+        "summary": "Niantic Spatial unveiled Vega, an AI model that turns photos and sensor data into accurate 3D maps faster than before.",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
       }
     ]
   }

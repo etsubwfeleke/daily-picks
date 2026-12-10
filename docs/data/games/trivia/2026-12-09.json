@@ -1,67 +1,67 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-10T05:07:25.340Z",
+  "generatedAt": "2026-12-10T05:09:33.104Z",
   "model": "openai/gpt-oss-120b",
   "questions": [
     {
-      "question": "Which book in today’s picks explains the Danish concept of cozy contentment?",
+      "question": "What does Melanie Mitchell question about AI in her book?",
       "choices": [
-        "A Christmas Carol",
-        "The Little Book of Hygge",
-        "Factfulness",
-        "The Overstory"
+        "Future of quantum computing",
+        "How intelligent current systems really are",
+        "How to build AI hardware",
+        "The history of robotics"
       ],
       "answer": 1,
       "section": "books",
-      "explanation": "The Little Book of Hygge describes hygge and how to create it."
+      "explanation": "She surveys AI history and asks how intelligent current systems really are."
     },
     {
-      "question": "Quilling originated in the 16th‑century as a way to reinforce what type of object?",
+      "question": "In which century did quilling begin as a method to reinforce gilded book covers?",
       "choices": [
-        "gilded book covers",
-        "metal armor",
-        "stained glass windows",
-        "ceramic tiles"
+        "16th century",
+        "19th century",
+        "17th century",
+        "18th century"
       ],
       "answer": 0,
       "section": "crafts",
-      "explanation": "Quilling was first used to reinforce gilded book covers."
+      "explanation": "Quilling started in the 16th‑century Europe for that purpose."
     },
     {
-      "question": "Which nation announced a public shutdown because of a flu outbreak and gas shortages?",
+      "question": "How much did Diana's iconic 'revenge dress' sell for at the New York auction?",
       "choices": [
-        "Russia",
-        "Iran",
-        "Israel",
-        "Saudi Arabia"
+        "$3.9m",
+        "$5.8m",
+        "$4.2m",
+        "$6.5m"
       ],
       "answer": 1,
       "section": "news",
-      "explanation": "Iran warned of a harsher winter due to flu and gas shortages."
+      "explanation": "The dress fetched five point eight million dollars."
     },
     {
-      "question": "On 9 December 1917, which city’s Ottoman mayor surrendered to British forces?",
+      "question": "Which input device was introduced in Douglas Engelbart's 1968 \"Mother of All Demos\"?",
       "choices": [
-        "Damascus",
-        "Jerusalem",
-        "Cairo",
-        "Baghdad"
+        "Joystick",
+        "Computer mouse",
+        "Touchscreen",
+        "Trackball"
       ],
       "answer": 1,
       "section": "history",
-      "explanation": "Jerusalem’s mayor surrendered to British troops on that date."
+      "explanation": "Engelbart demonstrated the computer mouse."
     },
     {
-      "question": "Who wrote the popular‑science book that surveys AI history and asks how intelligent current systems really are?",
+      "question": "Who is the author of the novel \"The Overstory\"?",
       "choices": [
+        "Richard Powers",
         "Melanie Mitchell",
-        "Hans Rosling",
-        "Meik Wiking",
-        "Richard Powers"
+        "Charles Dickens",
+        "Hans Rosling"
       ],
       "answer": 0,
       "section": "books",
-      "explanation": "Melanie Mitchell is the author of that AI guide."
+      "explanation": "Richard Powers wrote the literary fiction \"The Overstory\"."
     }
   ]
 }
