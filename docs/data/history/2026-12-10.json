@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-10",
+  "longDate": "10 December",
+  "generatedAt": "2026-12-11T07:39:50.528Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 1684,
+      "title": "Halley shares Newton's insights",
+      "story": "In 1684 Edmond Halley presented a paper to the Royal Society. The work contained Isaac Newton’s derivation of Kepler’s laws using his theory of gravity. It helped disseminate Newtonian physics across Europe.",
+      "whyItMatters": "It spread the foundations of modern celestial mechanics.",
+      "url": "https://en.wikipedia.org/wiki/Edmond_Halley"
+    },
+    {
+      "year": 1768,
+      "title": "Britannica debuts in Edinburgh",
+      "story": "In 1768 the inaugural edition of the Encyclopædia Britannica was published in three quarto volumes in Edinburgh. It marked the beginning of one of the most enduring reference works. Scholars and the public gained a systematic source of knowledge.",
+      "whyItMatters": "It set a standard for modern encyclopedias.",
+      "url": "https://en.wikipedia.org/wiki/First_edition_of_the_Encyclop%C3%A6dia_Britannica"
+    },
+    {
+      "year": 1848,
+      "title": "Bonaparte elected French president",
+      "story": "In 1848 Louis‑Napoleon Bonaparte won the first presidential election of the French Second Republic. He became the only president before proclaiming himself Emperor three years later. His rise reshaped French politics in the mid‑19th century.",
+      "whyItMatters": "It paved the way for the establishment of the Second French Empire.",
+      "url": "https://en.wikipedia.org/wiki/Napoleon_III"
+    },
+    {
+      "year": 1936,
+      "title": "Edward VIII abdicates the throne",
+      "story": "In 1936 King Edward VIII chose to marry American Wallis Simpson, which faced strong opposition from the British establishment. To resolve the crisis he signed the instrument of abdication, renouncing the crown for his brother George VI. The event altered the line of succession.",
+      "whyItMatters": "It led to a constitutional crisis and changed the future of the British monarchy.",
+      "url": "https://en.wikipedia.org/wiki/Edward_VIII"
+    },
+    {
+      "year": 1993,
+      "title": "Doom launches first-person shooters",
+      "story": "In 1993 id Software released Doom for MS‑DOS. It pioneered fast-paced, 3‑D graphics and networked multiplayer, establishing the first‑person shooter genre. The game’s influence is still felt in modern video games.",
+      "whyItMatters": "It set the template for a dominant video‑game genre.",
+      "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)"
+    }
+  ],
+  "births": [
+    {
+      "year": 1957,
+      "name": "Michael Clarke Duncan, American actor (died 2012)",
+      "note": "He was a towering American actor known for roles like John Coffey in The Green Mile.",
+      "url": "https://en.wikipedia.org/wiki/Michael_Clarke_Duncan"
+    },
+    {
+      "year": 1969,
+      "name": "Rob Blake, Canadian ice hockey player and executive",
+      "note": "He is a Canadian former NHL defenseman and later team executive.",
+      "url": "https://en.wikipedia.org/wiki/Rob_Blake"
+    },
+    {
+      "year": 1878,
+      "name": "C. Rajagopalachari, Indian lawyer and politician, 45th Governor-General of India  (died 1972)",
+      "note": "He was an Indian lawyer, independence leader and the last Governor‑General of India.",
+      "url": "https://en.wikipedia.org/wiki/C._Rajagopalachari"
+    },
+    {
+      "year": 1891,
+      "name": "Nelly Sachs, German-Swedish poet and playwright, Nobel Prize laureate (died 1970)",
+      "note": "She was a German‑Swedish poet and playwright who received the Nobel Prize in Literature.",
+      "url": "https://en.wikipedia.org/wiki/Nelly_Sachs"
+    },
+    {
+      "year": 1851,
+      "name": "Melvil Dewey, American librarian, created the Dewey Decimal System (died 1931)",
+      "note": "He created the Dewey Decimal Classification system used in libraries worldwide.",
+      "url": "https://en.wikipedia.org/wiki/Melvil_Dewey"
+    }
+  ],
+  "funFact": {
+    "text": "In 1932 Australia briefly declared war on emus, sending soldiers armed with machine guns to cull the birds, but the effort was abandoned after the birds outmaneuvered the troops.",
+    "url": null
+  }
+}
