@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T09:47:04.002Z",
+  "model": "openai/gpt-oss-20b",
+  "questions": [
+    {
+      "question": "Which book discusses the common biases that distort our view of global trends?",
+      "choices": [
+        "Factfulness: Ten Reasons We're Wrong About the World—and Why Things Are Better Than You Think",
+        "The Little Book of Hygge: The Danish Way to Live Well",
+        "The Overstory",
+        "Artificial Intelligence: A Guide for Thinking Humans"
+      ],
+      "answer": 0,
+      "section": "books",
+      "explanation": "Factfulness explains how common instincts distort our view of global trends."
+    },
+    {
+      "question": "What tool is primarily used to roll paper strips evenly in quilling?",
+      "choices": [
+        "tweezers",
+        "slotted quilling needle",
+        "bone folder",
+        "scissors"
+      ],
+      "answer": 1,
+      "section": "crafts",
+      "explanation": "A slotted quilling needle is the main tool for rolling paper strips."
+    },
+    {
+      "question": "Which country’s PM chaired the first cabinet meeting after ousting Netanyahu?",
+      "choices": [
+        "Russia",
+        "Maldives",
+        "Israel",
+        "India"
+      ],
+      "answer": 2,
+      "section": "news",
+      "explanation": "Israeli PM Gadi Eisenkot chaired the first cabinet meeting after Netanyahu's ousting."
+    },
+    {
+      "question": "What significant event happened on 11 December 1972?",
+      "choices": [
+        "Root and Branch petition presented",
+        "FDA authorized Pfizer COVID vaccine",
+        "Arsenal played its first match",
+        "Apollo 17 landed on the Moon"
+      ],
+      "answer": 3,
+      "section": "history",
+      "explanation": "On 11 December 1972 Apollo 17 became the last crewed Apollo mission to land on the Moon."
+    },
+    {
+      "question": "Which book explains the Danish concept of hygge?",
+      "choices": [
+        "The Overstory",
+        "Artificial Intelligence: A Guide for Thinking Humans",
+        "The Little Book of Hygge: The Danish Way to Live Well",
+        "Factfulness"
+      ],
+      "answer": 2,
+      "section": "books",
+      "explanation": "The Little Book of Hygge explains the Danish concept of hygge."
+    }
+  ]
+}

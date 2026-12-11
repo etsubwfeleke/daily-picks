@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T09:47:04.002Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Today's news is dominated by political change in Israel and rising regional tensions, while climate threats and tech security concerns also feature. A handful of uplifting human-interest stories provide a hopeful contrast.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+        "summary": "Israeli PM Gadi Eisenkot chairs the first cabinet meeting after ousting Netanyahu and vows to change the country's course, receiving congratulations from Trump. It marks a shift in leadership after three decades of Netanyahu's dominance.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "India-Bangladesh water treaty set to expire with no deal in sight",
+        "summary": "The India‑Bangladesh water‑sharing treaty is set to expire with no renewal deal in sight, and Bangladesh accuses India of stalling negotiations. The lapse threatens water security for both nations.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+        "summary": "Cyclone Kaani hit the Maldives after causing floods in Sri Lanka, prompting the Maldives to declare a national disaster. The event underscores the region's vulnerability to extreme weather.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "summary": "Jensen Huang announced Nvidia will overhaul its chip‑sales model amid concerns that AI chips were smuggled into China, raising national‑security worries. The move signals tighter control over AI hardware exports.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+        "summary": "Putin boasted that Russia holds more battlefield nuclear weapons than NATO and claimed gains in Ukraine during a year‑end news conference. The rhetoric highlights escalating strategic posturing.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+      },
+      {
+        "headline": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+        "summary": "U.S. GOP leaders clash over how to fund the government as a Friday deadline approaches, while Israel prepares to swear in a new administration. The split reveals deep partisan division on budgeting.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel"
+      },
+      {
+        "headline": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+        "summary": "The UK Home Office imposed a blanket ban on Eritreans visiting the UK after Eritrea refused to repatriate criminals and rejected asylum seekers. The unprecedented move strains diplomatic ties.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+      }
+    ],
+    "fun": [
+      {
+        "headline": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
+        "summary": "An infant diagnosed with aggressive brain cancer and given weeks to live at Christmas is now cancer‑free after a hospital intervention. The case offers a hopeful medical outcome.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/"
+      },
+      {
+        "headline": "Detectives Recover 13th Century Sculpture Stolen by Notorious ‘Gentleman Thief’ Erik the Belgian",
+        "summary": "Detectives have recovered a 13th‑century sculpture that was stolen by the notorious art thief Erik the Belgian. The recovery restores a piece of cultural heritage.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/detectives-recover-13th-century-sculpture-stolen-by-notorious-gentleman-thief-erik-the-belgian/"
+      }
+    ],
+    "ai": []
+  }
+}

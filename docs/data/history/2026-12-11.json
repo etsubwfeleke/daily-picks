@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-11",
+  "longDate": "11 December",
+  "generatedAt": "2026-12-11T09:47:04.002Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 1640,
+      "title": "Root and Branch Petition Presented",
+      "story": "On 11 December 1640 a crowd of 1,500 presented the Root and Branch petition to the Long Parliament. The petition demanded the abolition of the episcopacy of the Church of England. It reflected growing parliamentary pressure for religious reform.",
+      "whyItMatters": "It marked a key moment in the struggle over church governance that helped shape English politics.",
+      "url": "https://en.wikipedia.org/wiki/Root_and_Branch_petition"
+    },
+    {
+      "year": 1789,
+      "title": "University of North Carolina Chartered",
+      "story": "The University of North Carolina at Chapel Hill was chartered on 11 December 1789. It became one of the oldest public universities in the United States and the only one to award degrees in the 18th century. The charter laid the foundation for public higher education in the new nation.",
+      "whyItMatters": "Its establishment set a precedent for state‑funded universities across America.",
+      "url": "https://en.wikipedia.org/wiki/University_of_North_Carolina_at_Chapel_Hill"
+    },
+    {
+      "year": 1886,
+      "title": "Arsenal Plays First Match",
+      "story": "In 1886 the London‑based football club Arsenal, then known as Dial Square, played its first match on the Isle of Dogs. The modest beginning was a works team game that later grew into a major professional club.",
+      "whyItMatters": "The match marks the humble origin of one of England’s most successful football teams.",
+      "url": "https://en.wikipedia.org/wiki/Association_football"
+    },
+    {
+      "year": 1972,
+      "title": "Apollo 17 Lands on Moon",
+      "story": "Apollo 17 landed on the Moon in December 1972, becoming the eleventh and final crewed Apollo mission. Astronauts Eugene Cernan and Harrison Schmitt spent three days exploring the lunar surface with the Lunar Roving Vehicle. It was the last time humans set foot on the Moon.",
+      "whyItMatters": "The mission concluded the United States’ era of crewed lunar exploration.",
+      "url": "https://en.wikipedia.org/wiki/Apollo_17"
+    },
+    {
+      "year": 2020,
+      "title": "FDA Authorizes Pfizer COVID Vaccine",
+      "story": "In December 2020 the Food and Drug Administration issued an emergency use authorization for the Pfizer–BioNTech COVID‑19 vaccine. It was the first COVID‑19 vaccine approved in the United States, paving the way for nationwide immunisation programmes.",
+      "whyItMatters": "The approval accelerated the global fight against the pandemic.",
+      "url": "https://en.wikipedia.org/wiki/Food_and_Drug_Administration"
+    }
+  ],
+  "births": [
+    {
+      "year": 1725,
+      "name": "George Mason, American lawyer and politician (died 1792)",
+      "note": "American lawyer and politician, a Founding Father of the United States.",
+      "url": "https://en.wikipedia.org/wiki/George_Mason"
+    },
+    {
+      "year": 1882,
+      "name": "Fiorello H. La Guardia, American lawyer and politician, 99th Mayor of New York City (died 1947)",
+      "note": "Mayor of New York City known for his reformist agenda.",
+      "url": "https://en.wikipedia.org/wiki/Fiorello_La_Guardia"
+    },
+    {
+      "year": 1931,
+      "name": "Rita Moreno, Puerto Rican actress, singer, and dancer",
+      "note": "Puerto Rican actress, singer, and dancer.",
+      "url": "https://en.wikipedia.org/wiki/Rita_Moreno"
+    },
+    {
+      "year": 1958,
+      "name": "Nikki Sixx, American bass player, songwriter, and producer",
+      "note": "American bass player, songwriter and co‑founder of Mötley Crüe.",
+      "url": "https://en.wikipedia.org/wiki/Nikki_Sixx"
+    },
+    {
+      "year": 1916,
+      "name": "Elena Garro, Mexican author and playwright (died 1998)",
+      "note": "Mexican author and playwright.",
+      "url": "https://en.wikipedia.org/wiki/Elena_Garro"
+    }
+  ],
+  "funFact": null
+}
