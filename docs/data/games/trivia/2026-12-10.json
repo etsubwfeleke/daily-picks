@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-11T05:50:02.851Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "Which book explains the Danish concept of hygge?",
+      "choices": [
+        "Factfulness",
+        "The Overstory",
+        "The Little Book of Hygge",
+        "A Christmas Carol"
+      ],
+      "answer": 2,
+      "section": "books",
+      "explanation": "The Little Book of Hygge is about hygge."
+    },
+    {
+      "question": "Quilling originally began as a method to reinforce what?",
+      "choices": [
+        "stained glass windows",
+        "wooden furniture",
+        "gilded book covers",
+        "metal jewelry"
+      ],
+      "answer": 2,
+      "section": "crafts",
+      "explanation": "It started in the 16th‑century to reinforce gilded book covers."
+    },
+    {
+      "question": "Who chaired the first cabinet meeting after ousting Netanyahu?",
+      "choices": [
+        "Yair Lapid",
+        "Benjamin Netanyahu",
+        "Gadi Eisenkot",
+        "Naftali Bennett"
+      ],
+      "answer": 2,
+      "section": "news",
+      "explanation": "Gadi Eisenkot chaired the meeting."
+    },
+    {
+      "question": "In which year was smallpox declared eradicated worldwide?",
+      "choices": [
+        "1968",
+        "1990",
+        "1979",
+        "2017"
+      ],
+      "answer": 2,
+      "section": "history",
+      "explanation": "The WHO announced eradication in 1979."
+    },
+    {
+      "question": "Which book surveys the history of AI and its recent breakthroughs?",
+      "choices": [
+        "Artificial Intelligence: A Guide for Thinking Humans",
+        "The Overstory",
+        "Factfulness",
+        "The Little Book of Hygge"
+      ],
+      "answer": 0,
+      "section": "books",
+      "explanation": "Melanie Mitchell's AI guide covers AI history and breakthroughs."
+    }
+  ]
+}

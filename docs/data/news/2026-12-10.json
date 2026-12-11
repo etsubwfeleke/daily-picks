@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-11T05:50:02.851Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Today's headlines blend political upheavals with humanitarian concerns and a surge of AI scrutiny. From a new Israeli government and tense US funding debates to breakthroughs and warnings in artificial intelligence, the day reflects shifting power and tech anxieties.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+        "summary": "Gadi Eisenkot chaired his first cabinet meeting after ousting Netanyahu, promising to change Israel's direction; the move drew congratulations from Trump, signalling a potential shift in Israeli politics.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+        "summary": "Putin claimed Russia holds many more battlefield nuclear weapons than NATO and said its forces are advancing in Ukraine, underscoring heightened nuclear rhetoric amid the war.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+      },
+      {
+        "headline": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+        "summary": "GOP leaders clash over how to fund the U.S. government, each proposing different approaches as a deadline looms, while Israel prepares to swear in a new government.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel"
+      },
+      {
+        "headline": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+        "summary": "The UK Home Office banned all Eritreans from visiting Britain, citing Eritrea's refusal to repatriate criminals and rejected asylum seekers, marking an unprecedented travel restriction.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+      }
+    ],
+    "fun": [],
+    "ai": []
+  }
+}
