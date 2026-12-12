@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T10:09:35.882Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "What topics does Melanie Mitchell explore in \"Artificial Intelligence: A Guide for Thinking Humans\"?",
+      "choices": [
+        "A biography of AI pioneers",
+        "The history of AI and its current failures",
+        "The future of AI and ethical regulations",
+        "AI applications in medicine only"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "The book surveys AI history and where systems tend to fail."
+    },
+    {
+      "question": "What was the original purpose of quilling in 16‑century Europe?",
+      "choices": [
+        "To reinforce gilded book covers",
+        "To make children's toys",
+        "To create religious icons",
+        "To decorate wedding cakes"
+      ],
+      "answer": 0,
+      "section": "crafts",
+      "explanation": "Quilling began as a way to reinforce gilded book covers."
+    },
+    {
+      "question": "Which airline disclosed a data breach that affected about 575,000 passengers?",
+      "choices": [
+        "Ryanair",
+        "American Airlines",
+        "Jet2",
+        "Delta"
+      ],
+      "answer": 0,
+      "section": "news",
+      "explanation": "Ryanair reported a breach affecting roughly 575,000 passengers."
+    },
+    {
+      "question": "Which event occurred in 1964 according to the December 12 history list?",
+      "choices": [
+        "Final Delhi Durbar held",
+        "Jomo Kenyatta inaugurated as Kenya's president",
+        "North Korea launched its first satellite",
+        "Supreme Court ends Florida recount"
+      ],
+      "answer": 1,
+      "section": "history",
+      "explanation": "Jomo Kenyatta became Kenya's first president in 1964."
+    },
+    {
+      "question": "Which book explains the Danish lifestyle concept of \"hygge\"?",
+      "choices": [
+        "The Little Book of Hygge",
+        "Factfulness",
+        "A Christmas Carol",
+        "The Overstory"
+      ],
+      "answer": 0,
+      "section": "books",
+      "explanation": "The Little Book of Hygge describes the Danish concept of hygge."
+    }
+  ]
+}

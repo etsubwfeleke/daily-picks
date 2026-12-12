@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T10:09:35.882Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Today's headlines mix diplomatic overtures, security incidents and data breaches with uplifting human‑interest stories and debates over AI responsibility. The world sees both crisis management and hopeful developments while tech discussions focus on ethical AI and transparency.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+        "summary": "Putin and Zelensky each held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals, signaling potential de‑escalation in the Ukraine conflict.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+        "summary": "A targeted attack at a Milwaukee mosque left one dead; the 19‑year‑old suspect wore swastika‑adorned body armour and was fatally shot by an armed individual, highlighting hate‑motivated violence.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Senate passes funding bill to avert US government shutdown",
+        "summary": "The Senate voted for a spending bill to avert a U.S. government shutdown, sending the legislation to the President and keeping federal operations running.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "summary": "Ryanair and Jet2 reported data breaches affecting roughly 500,000 and 75,000 passengers respectively, raising concerns over airline data security and privacy.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+        "summary": "A massive explosion at an explosives factory near Belgrade caused fatalities, hundreds of injuries, property damage and evacuations, marking a major industrial disaster.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+      },
+      {
+        "headline": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+        "summary": "A UK minister described the deliberate use of starvation as a weapon in Sudan’s war as an affront to humanity, drawing attention to possible war crimes.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
+      },
+      {
+        "headline": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+        "summary": "The United States sent over half a billion dollars in cash to Venezuela after Maduro seized assets, reflecting ongoing geopolitical and economic maneuvering.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions"
+      }
+    ],
+    "fun": [
+      {
+        "headline": "Goodbye, Punch: The Orphaned Monkey Who Won the World’s Heart Leaves a Legacy of Kindness",
+        "summary": "Punch, an orphaned baby macaque who clung to a stuffed orangutan, died after winning worldwide affection and prompting large donations, inspiring kindness.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/goodbye-punch-the-orphaned-monkey-who-won-the-worlds-heart-leaves-a-legacy-of-kindness/"
+      },
+      {
+        "headline": "Rescuers Spend 3 Hours Pulling Bison Herd Out of Sinking Mud: ‘Animal Wellbeing is always priority’",
+        "summary": "Firefighters and foresters spent three hours pulling a herd of European bison out of deep mud, showcasing dedication to animal welfare.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/"
+      }
+    ],
+    "ai": []
+  }
+}

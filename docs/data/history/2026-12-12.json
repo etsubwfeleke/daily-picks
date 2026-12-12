@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-12",
+  "longDate": "12 December",
+  "generatedAt": "2026-12-12T10:09:35.882Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 2012,
+      "title": "North Korea launches first satellite",
+      "story": "North Korea placed Kwangmyŏngsŏng‑3 Unit 2 into orbit. It was the country's first successful satellite launch and served as an Earth‑observation platform.",
+      "whyItMatters": "It marked North Korea's entry into the group of nations with independent space‑launch capability.",
+      "url": "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2"
+    },
+    {
+      "year": 2000,
+      "title": "Supreme Court ends Florida recount",
+      "story": "The United States Supreme Court stopped the Florida ballot recount. The decision effectively confirmed George W. Bush as president over Al Gore.",
+      "whyItMatters": "It ended the contested 2000 election and set a precedent for judicial involvement in electoral disputes.",
+      "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States"
+    },
+    {
+      "year": 1964,
+      "title": "Jomo Kenyatta inaugurated as Kenya's president",
+      "story": "Jomo Kenyatta became Kenya's first president after the country became a republic. His leadership followed his role as prime minister from 1963.",
+      "whyItMatters": "His presidency began Kenya's post‑colonial era and shaped its early nationhood.",
+      "url": "https://en.wikipedia.org/wiki/Jomo_Kenyatta"
+    },
+    {
+      "year": 1911,
+      "title": "Final Delhi Durbar marks imperial ceremony",
+      "story": "The final Delhi Durbar was held at Coronation Park. It marked the succession of the British monarch as Emperor of India.",
+      "whyItMatters": "It was the last imperial mass assembly, symbolizing the end of British ceremonial rule in India.",
+      "url": "https://en.wikipedia.org/wiki/Delhi_Durbar"
+    },
+    {
+      "year": 1388,
+      "title": "Maria of Enghien sells Argos and Nauplia",
+      "story": "Maria of Enghien sold the lordship of Argos and Nauplia to Venice. She could not defend her possessions and transferred them.",
+      "whyItMatters": "The sale expanded Venetian influence in the eastern Mediterranean.",
+      "url": "https://en.wikipedia.org/wiki/Mary_of_Enghien"
+    }
+  ],
+  "births": [
+    {
+      "year": 1928,
+      "name": "Helen Frankenthaler, American painter and academic (died 2011)",
+      "note": "American painter known for abstract color field works.",
+      "url": "https://en.wikipedia.org/wiki/Helen_Frankenthaler"
+    },
+    {
+      "year": 1950,
+      "name": "Rajinikanth, Indian actor",
+      "note": "Indian actor celebrated for his charismatic screen presence.",
+      "url": "https://en.wikipedia.org/wiki/Rajinikanth"
+    },
+    {
+      "year": 1970,
+      "name": "Jennifer Connelly, American actress",
+      "note": "American actress who has starred in films such as A Beautiful Mind.",
+      "url": "https://en.wikipedia.org/wiki/Jennifer_Connelly"
+    },
+    {
+      "year": 1975,
+      "name": "Mayim Bialik, American actress, neuroscientist, and author",
+      "note": "American actress and neuroscientist, known for The Big Bang Theory.",
+      "url": "https://en.wikipedia.org/wiki/Mayim_Bialik"
+    }
+  ],
+  "funFact": {
+    "text": "At age 17, Gukesh became the youngest ever World Chess Champion, a record in chess history.",
+    "url": "https://en.wikipedia.org/wiki/Grandmaster_(chess)"
+  }
+}
