@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T08:00:04.549Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "Which book explains the Danish concept of cozy contentment?",
+      "choices": [
+        "A Christmas Carol",
+        "Artificial Intelligence: A Guide for Thinking Humans",
+        "The Overstory",
+        "The Little Book of Hygge"
+      ],
+      "answer": 3,
+      "section": "books",
+      "explanation": "The Little Book of Hygge is about hygge, the Danish sense of cozy contentment."
+    },
+    {
+      "question": "What was the original purpose of quilling in the 16th‑century?",
+      "choices": [
+        "To reinforce gilded book covers",
+        "To make coasters",
+        "To create greeting cards",
+        "To produce jewelry"
+      ],
+      "answer": 0,
+      "section": "crafts",
+      "explanation": "Quilling began as a way to reinforce gilded book covers."
+    },
+    {
+      "question": "Which incident involved volunteers delivering mattresses and food?",
+      "choices": [
+        "Massive explosion rips through Serbian sky",
+        "Home Office bans all Eritreans from visiting UK",
+        "Volunteers give mattresses and food to those displaced by Serbian blast",
+        "Will the UN enter the new year without a secretary‑general?"
+      ],
+      "answer": 2,
+      "section": "news",
+      "explanation": "Volunteers delivered mattresses and food to people displaced by the Serbian blast."
+    },
+    {
+      "question": "What major EU event occurred on 13 December 2007?",
+      "choices": [
+        "Founding of Dartmouth College",
+        "Signing of the Treaty of Lisbon",
+        "Battle of Fredericksburg",
+        "Premiere of Gershwin's An American in Paris"
+      ],
+      "answer": 1,
+      "section": "history",
+      "explanation": "EU member states signed the Treaty of Lisbon on that date."
+    },
+    {
+      "question": "Factfulness argues that the world is:",
+      "choices": [
+        "Getting worse",
+        "Stagnant",
+        "Improving in many respects",
+        "Unchanged"
+      ],
+      "answer": 2,
+      "section": "books",
+      "explanation": "The book contends that many global trends show improvement despite pessimistic headlines."
+    }
+  ]
+}

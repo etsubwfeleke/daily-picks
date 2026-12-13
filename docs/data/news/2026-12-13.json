@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T08:00:04.549Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "The headlines are dominated by a massive explosion in Serbia and its humanitarian fallout, alongside escalating conflict in Ukraine and diplomatic tensions. Smaller stories cover community aid, cultural discoveries and ongoing debates about AI safety and technology.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Volunteers give mattresses and food to those displaced by Serbian blast",
+        "summary": "Volunteers delivered mattresses and food to people displaced after the Serbian blast, aiming to support those evacuated from the Barič area. It highlights community response to the disaster.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Massive explosion rips through Serbian sky early Saturday morning",
+        "summary": "A massive explosion at a weapons manufacturing facility near Belgrade created a large blast, prompting extensive coverage and discussion about its impact. It underscores the severity of the incident.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning"
+      },
+      {
+        "headline": "Will the UN enter the new year without a secretary-general?",
+        "summary": "The article questions whether the UN Security Council will agree on a new Secretary-General before the new year, pointing to a potential leadership vacuum.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general"
+      },
+      {
+        "headline": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+        "summary": "The UK Home Office prohibited all Eritreans from visiting the UK after Eritrea refused to accept rejected asylum seekers, marking an unprecedented diplomatic move.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+      }
+    ],
+    "fun": [],
+    "ai": []
+  }
+}

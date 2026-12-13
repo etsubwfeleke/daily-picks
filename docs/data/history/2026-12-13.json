@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-13",
+  "longDate": "13 December",
+  "generatedAt": "2026-12-13T08:00:04.549Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 1769,
+      "title": "Dartmouth College founded by royal charter",
+      "story": "On 13 December 1769 Dartmouth College was created by a royal charter in Hanover, New Hampshire. It is now an Ivy League university known for its liberal arts education.",
+      "whyItMatters": "The college has shaped American higher education for over two centuries.",
+      "url": "https://en.wikipedia.org/wiki/Dartmouth_College"
+    },
+    {
+      "year": 1862,
+      "title": "Battle of Fredericksburg yields heavy Union loss",
+      "story": "Union troops under Ambrose Burnside attacked Confederate positions at Fredericksburg, Virginia on 13 December 1862. The assault resulted in severe Union casualties against well‑entrenched defenders.",
+      "whyItMatters": "The defeat highlighted the perils of frontal attacks in the Civil War.",
+      "url": "https://en.wikipedia.org/wiki/American_Civil_War"
+    },
+    {
+      "year": 1928,
+      "title": "Gershwin's Paris piece premieres at Carnegie Hall",
+      "story": "George Gershwin’s orchestral work An American in Paris premiered at Carnegie Hall on 13 December 1928. The composition blended jazz rhythms with symphonic form, reflecting modern American culture.",
+      "whyItMatters": "It opened new possibilities for integrating jazz into classical music.",
+      "url": "https://en.wikipedia.org/wiki/An_American_in_Paris"
+    },
+    {
+      "year": 2007,
+      "title": "EU signs Treaty of Lisbon",
+      "story": "EU member states signed the Treaty of Lisbon on 13 December 2007 to amend the Treaties of Rome and Maastricht. The treaty entered into force on 1 December 2009, reshaping EU institutions.",
+      "whyItMatters": "It streamlined EU decision‑making and expanded its global role.",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Lisbon"
+    },
+    {
+      "year": 2013,
+      "title": "Beyoncé drops surprise fifth album",
+      "story": "On 13 December 2013 Beyoncé released her fifth studio album without prior notice. The record sold 2.3 million copies by year‑end, underscoring the impact of surprise releases.",
+      "whyItMatters": "It demonstrated how artists can control distribution in the digital age.",
+      "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
+    }
+  ],
+  "births": [
+    {
+      "year": 1908,
+      "name": "Elizabeth Alexander, English geologist, academic, and physicist (died 1958)",
+      "note": "English geologist and physicist known for her work on mineralogy.",
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_Alexander_(scientist)"
+    },
+    {
+      "year": 1989,
+      "name": "Hellen Obiri, Kenyan runner",
+      "note": "Kenyan long‑distance runner, Olympic medalist and world champion.",
+      "url": "https://en.wikipedia.org/wiki/Hellen_Obiri"
+    },
+    {
+      "year": 1953,
+      "name": "Ben Bernanke, American economist",
+      "note": "American economist who served as Chairman of the Federal Reserve.",
+      "url": "https://en.wikipedia.org/wiki/Ben_Bernanke"
+    },
+    {
+      "year": 1995,
+      "name": "Emma Corrin, English actor",
+      "note": "English actor acclaimed for portraying Princess Diana on television.",
+      "url": "https://en.wikipedia.org/wiki/Emma_Corrin"
+    }
+  ],
+  "funFact": {
+    "text": "In 1294 Pope Celestine V stepped down after only five months, returning to a hermit's life—a rare papal resignation in history.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Celestine_V"
+  }
+}
