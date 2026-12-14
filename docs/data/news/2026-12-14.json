@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T08:38:18.345Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Today’s headlines are dominated by natural disasters and geopolitical tension, while lighter stories celebrate community generosity and curiosity. AI coverage highlights emerging risks and technical advances in mapping and media detection.",
+  "sections": {
+    "world": [
+      {
+        "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+        "summary": "Rescuers are searching for survivors in freezing weather after a strong quake in Gansu collapsed buildings and homes, leaving dozens trapped. The disaster highlights the challenges of rescue work in harsh conditions.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Burnham will call out Putin if he joins G20 via video",
+        "summary": "The British prime minister says he will demand an immediate ceasefire in Ukraine if Putin joins the G20 via video, signaling a tough stance on Russia at the summit.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+        "summary": "Nigeria is identified as the world's second-deadliest conflict nation after Ukraine, raising concerns ahead of the January 2027 presidential election.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Trump to host new Israeli PM in Florida next week",
+        "summary": "Former president Trump will host the new Israeli prime minister in Florida next week, marking the first meeting since the PM secured enough parliamentary support.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Smoke rises from site of Serbia blast as cause remains unclear",
+        "summary": "A blast in Barič, Serbia killed 13 people and injured almost 1,800, with officials warning against speculation as cause remains unclear and residents cannot return home.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital",
+        "summary": "Homemade bombings have shaken Rome's working‑class neighborhoods, sparking fears of a turf war among rival crime groups and exposing deeper social problems.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital"
+      }
+    ],
+    "fun": [
+      {
+        "headline": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
+        "summary": "An infant who was given weeks to live with aggressive brain cancer has made a full recovery after her case reached a hospital that could treat her.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/"
+      },
+      {
+        "headline": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
+        "summary": "Texas residents are farming land that isn’t theirs for free to raise money that helps send unrelated kids to college, showing community generosity.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/"
+      },
+      {
+        "headline": "Detectives Recover 13th Century Sculpture Stolen by Notorious ‘Gentleman Thief’ Erik the Belgian",
+        "summary": "Detectives solved a theft by the notorious ‘Gentleman Thief’ Erik the Belgian, recovering a 13th‑century carving of the Virgin Mary.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/detectives-recover-13th-century-sculpture-stolen-by-notorious-gentleman-thief-erik-the-belgian/"
+      }
+    ],
+    "ai": [
+      {
+        "headline": "Why dim software factories are the way forward",
+        "summary": "The article argues that “dim” software factories, reminiscent of 1980s car production, may be a better approach for modern development.",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+      },
+      {
+        "headline": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+        "summary": "A cryptography scare involving AI exposed a communication problem that isn’t going away, highlighting ongoing security concerns.",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+      },
+      {
+        "headline": "Researchers derailed AI cyberattacks with video games",
+        "summary": "Security firm Tracebit showed that video games can distract AI agents tasked with executing cyberattacks, suggesting a possible defensive tactic.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+      },
+      {
+        "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
+        "summary": "Google’s SynthID Detector can now spot C2PA metadata, helping to flag AI‑generated or edited media and provide background on its creation.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+      }
+    ]
+  }
+}

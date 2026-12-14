@@ -1,0 +1,61 @@
+{
+  "weekId": "2026-W51",
+  "weekStart": "2026-12-14",
+  "generatedAt": "2026-12-14T08:38:18.345Z",
+  "model": "openai/gpt-oss-120b",
+  "name": "Macramé",
+  "intro": "Macramé uses knots to make functional and decorative items. The tactile process and visible progress make it rewarding.",
+  "overview": "Macramé is a knot‑based craft that creates decorative ropework. Beginners can finish a small plant hanger in a few hours. The basic supplies cost under $30. You work with just cords and a few simple tools.",
+  "supplies": [
+    "3‑mm cotton cord (approx. 2 m x 3)",
+    "Scissors",
+    "Wooden dowel",
+    "Measuring tape",
+    "Clipboard or small board",
+    "Optional beads"
+  ],
+  "lessons": [
+    {
+      "day": "Monday",
+      "topic": "History and origins",
+      "title": "History",
+      "body": "Macramé is a knotting craft that dates back to 13th‑century Arab weavers. The word comes from Arabic “khumri”, meaning “twisted”. It spread to Europe through sailors who used it for decorative ship‑board items. By the Victorian era it appeared in lace and home décor. A revival in the 1970s made it popular for wall hangings."
+    },
+    {
+      "day": "Tuesday",
+      "topic": "Tools and materials",
+      "title": "Tools",
+      "body": "The only essential tool is a sturdy cord, typically cotton or hemp. You’ll also need a pair of scissors that cut cleanly. A wooden dowel or metal ring serves as a support for most projects. A measuring tape helps keep lengths consistent. Optional: a small clipboard to hold patterns."
+    },
+    {
+      "day": "Wednesday",
+      "topic": "Basic techniques",
+      "title": "Basic technique",
+      "body": "Start with two cords of equal length, fold them to form a loop and secure the loop to your work surface. Take the left cord over the right, then under and up through the center. Bring the right cord over the left, then under and up through the center. Pull both working ends evenly to tighten the knot. Repeat the sequence to create a row of square knots."
+    },
+    {
+      "day": "Thursday",
+      "topic": "Artists and traditions",
+      "title": "Artists and traditions",
+      "body": "Contemporary macramé artists often blend traditional knots with modern materials. Erika Knight is known for large‑scale wall pieces that use bright cotton cords. The British collective “Macramé Society” promotes community workshops and public installations. Many designers incorporate macramé into fashion accessories and furniture. The craft remains rooted in hand‑made culture while exploring new textures."
+    },
+    {
+      "day": "Friday",
+      "topic": "A beginner project",
+      "title": "Beginner project",
+      "body": "For your first piece, make a simple hanging planter using the square knot. Cut three lengths of 3‑mm cotton cord about 2 meters each. Fold them in half and attach the loop to a wooden dowel. Create a series of square knots down each cord, leaving space for the pot. Finish with a few decorative half‑hitches and trim the ends."
+    },
+    {
+      "day": "Saturday",
+      "topic": "Tips, mistakes, and fun facts",
+      "title": "Tips, mistakes, and fun facts",
+      "body": "Keep tension even while knotting to avoid uneven rows. Use a ruler to measure cord lengths before you start. If a knot slips, gently tighten it before moving on. Practice the square knot on a scrap piece first. Experiment with different cord colors for visual interest."
+    },
+    {
+      "day": "Sunday",
+      "topic": "Inspiration and modern trends",
+      "title": "Inspiration and modern trends",
+      "body": "Modern interiors often feature macramé as a textural accent. Instagram feeds showcase plant hangers, wall art, and even macramé‑wrapped furniture. Designers are pairing natural fibers with metal and glass for mixed‑media pieces. Look for local craft fairs to see how others adapt the technique. A simple knot can become a statement when repeated thoughtfully."
+    }
+  ]
+}

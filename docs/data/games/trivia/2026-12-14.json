@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T08:38:18.345Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "Which book explains the Danish concept of hygge?",
+      "choices": [
+        "Artificial Intelligence: A Guide for Thinking Humans",
+        "The Overstory",
+        "Factfulness: Ten Reasons We're Wrong About the World—and Why Things Are Better Than You Think",
+        "The Little Book of Hygge: The Danish Way to Live Well"
+      ],
+      "answer": 3,
+      "section": "books",
+      "explanation": "The hygge guide is the title that focuses on Danish comfort."
+    },
+    {
+      "question": "From which culture did macramé originate?",
+      "choices": [
+        "French tailors",
+        "Chinese artisans",
+        "Viking sailors",
+        "Arab weavers"
+      ],
+      "answer": 3,
+      "section": "crafts",
+      "explanation": "The craft traces back to 13th‑century Arab weavers."
+    },
+    {
+      "question": "Which country experienced an earthquake that killed 61 people?",
+      "choices": [
+        "Turkey",
+        "Japan",
+        "India",
+        "China"
+      ],
+      "answer": 3,
+      "section": "news",
+      "explanation": "The report mentions a deadly quake in Gansu, China."
+    },
+    {
+      "question": "What significant event occurred on 13 December 1769?",
+      "choices": [
+        "The Battle of Fredericksburg took place",
+        "The EU signed the Treaty of Lisbon",
+        "Gershwin’s An American in Paris premiered",
+        "Dartmouth College was founded by royal charter"
+      ],
+      "answer": 3,
+      "section": "history",
+      "explanation": "Dartmouth College received its charter on that date."
+    },
+    {
+      "question": "Who is the author of 'Artificial Intelligence: A Guide for Thinking Humans'?",
+      "choices": [
+        "Hans Rosling",
+        "Richard Powers",
+        "Meik Wiking",
+        "Melanie Mitchell"
+      ],
+      "answer": 3,
+      "section": "books",
+      "explanation": "Melanie Mitchell wrote the AI overview."
+    }
+  ]
+}
