@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-15",
+  "longDate": "15 December",
+  "generatedAt": "2026-12-15T10:00:36.530Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 1791,
+      "title": "United States ratifies Bill of Rights",
+      "story": "The first ten amendments to the United States Constitution were ratified on this day. They established fundamental protections for citizens.",
+      "whyItMatters": "It laid the foundation for American civil liberties.",
+      "url": "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States"
+    },
+    {
+      "year": 1906,
+      "title": "Piccadilly tube line opens in London",
+      "story": "The Great Northern, Piccadilly and Brompton Railway opened, linking Hammersmith and Finsbury Park. It added a deep‑level underground route to the city.",
+      "whyItMatters": "It expanded London’s public transport network.",
+      "url": "https://en.wikipedia.org/wiki/Great_Northern%2C_Piccadilly_and_Brompton_Railway"
+    },
+    {
+      "year": 1970,
+      "title": "First spacecraft lands on another planet",
+      "story": "Venera 7 touched down on the surface of Venus, achieving the first successful landing on another world. The probe transmitted data back to Earth despite the harsh conditions.",
+      "whyItMatters": "It demonstrated the feasibility of interplanetary landings.",
+      "url": "https://en.wikipedia.org/wiki/Venera_7"
+    },
+    {
+      "year": 1945,
+      "title": "Allied forces end state Shinto support",
+      "story": "The occupying authorities ordered the Japanese government to stop providing state support for Shinto. This was part of post‑war reforms under SCAP.",
+      "whyItMatters": "It separated religion from the Japanese state after WWII.",
+      "url": "https://en.wikipedia.org/wiki/Supreme_Commander_for_the_Allied_Powers"
+    },
+    {
+      "year": 2019,
+      "title": "Women block Delhi road over CAA",
+      "story": "Ten to fifteen local women blocked a major road in Delhi to protest the exclusion of Muslims from the amended Citizenship Act. The protest was part of wider demonstrations after the law’s enactment.",
+      "whyItMatters": "It highlighted concerns over religious discrimination in India.",
+      "url": "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests"
+    }
+  ],
+  "births": [
+    {
+      "year": 1832,
+      "name": "Gustave Eiffel, French architect and engineer, co-designed the Eiffel Tower (died 1923)",
+      "note": "French engineer who co‑designed the Eiffel Tower.",
+      "url": "https://en.wikipedia.org/wiki/Gustave_Eiffel"
+    },
+    {
+      "year": 1907,
+      "name": "Oscar Niemeyer, Brazilian architect, designed the United Nations Headquarters and the Cathedral of Brasília (died 2012)",
+      "note": "Brazilian architect who designed the UN Headquarters and Brasília’s cathedral.",
+      "url": "https://en.wikipedia.org/wiki/Oscar_Niemeyer"
+    },
+    {
+      "year": 1892,
+      "name": "J. Paul Getty, American-English businessman and art collector, founded Getty Oil (died 1976)",
+      "note": "American‑English businessman who founded Getty Oil and became a noted art collector.",
+      "url": "https://en.wikipedia.org/wiki/J._Paul_Getty"
+    },
+    {
+      "year": 1933,
+      "name": "Tim Conway, American comedian, actor, producer, and screenwriter (died 2019)",
+      "note": "American comedian and actor known for his work on The Carol Burnett Show.",
+      "url": "https://en.wikipedia.org/wiki/Tim_Conway"
+    },
+    {
+      "year": 1950,
+      "name": "Sylvester James Gates, American theoretical physicist and professor",
+      "note": "American theoretical physicist and professor of quantum field theory.",
+      "url": "https://en.wikipedia.org/wiki/Sylvester_James_Gates"
+    }
+  ],
+  "funFact": {
+    "text": "It was the first spacecraft to land on another planet and still send data back to Earth.",
+    "url": "https://en.wikipedia.org/wiki/Venera_7"
+  }
+}

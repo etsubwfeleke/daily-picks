@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T10:00:36.530Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "What does Factfulness argue about global trends?",
+      "choices": [
+        "The world is deteriorating rapidly",
+        "The world is improving in many respects",
+        "Only climate is improving",
+        "Data is unreliable"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "The book says the world is getting better despite doom headlines."
+    },
+    {
+      "question": "From which century did macramé originate among Arab weavers?",
+      "choices": [
+        "13th century",
+        "15th century",
+        "19th century",
+        "11th century"
+      ],
+      "answer": 0,
+      "section": "crafts",
+      "explanation": "Macramé dates back to 13th‑century Arab weavers."
+    },
+    {
+      "question": "What phrase did Trump use when discussing ending the war in Ukraine?",
+      "choices": [
+        "No more war",
+        "Peace through strength",
+        "It takes two to tango",
+        "Talk is cheap"
+      ],
+      "answer": 2,
+      "section": "news",
+      "explanation": "Trump said \"it takes two to tango\" to end the war."
+    },
+    {
+      "question": "Which set of amendments was ratified by the United States on December 15, 1791?",
+      "choices": [
+        "13th Amendment",
+        "Emancipation Proclamation",
+        "Bill of Rights",
+        "19th Amendment"
+      ],
+      "answer": 2,
+      "section": "history",
+      "explanation": "The first ten amendments, the Bill of Rights, were ratified that day."
+    },
+    {
+      "question": "In The Overstory, what natural element links the characters' lives?",
+      "choices": [
+        "Deserts",
+        "Rivers",
+        "Trees",
+        "Mountains"
+      ],
+      "answer": 2,
+      "section": "books",
+      "explanation": "The novel weaves the characters' stories around trees."
+    }
+  ]
+}

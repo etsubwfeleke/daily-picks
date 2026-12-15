@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T10:00:36.530Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Today's headlines are dominated by diplomatic and trade activity at the G20, alongside serious incidents from a mining disaster in India to a cyberattack in Australia. Meanwhile, uplifting human stories and AI research progress provide a contrast to the geopolitical tensions.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+        "summary": "Trump argued that ending the Ukraine war requires cooperation from both sides, pushing back against European criticism of Putin at the G20 summit. His comment highlighted the diplomatic tension surrounding the conflict.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "US signs trade deals with Vietnam and India at G20",
+        "summary": "The United States finalized trade agreements with Vietnam and India at the G20, aiming to cut tariffs on American exports and support sectors such as agriculture, defence and aerospace.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Hope and anguish as Indian miners remain trapped since Sunday",
+        "summary": "Over 50 miners are trapped after a coal mine explosion in West Bengal, with rescuers facing poisonous gas and depth challenges. The incident underscores ongoing safety concerns in Indian mining.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Ghana's controversial anti-LGBT bill heads to president for approval",
+        "summary": "Ghana's parliament is moving a strict anti‑LGBT bill to the president, a law that would criminalise promotion of homosexuality with severe penalties. The move draws international criticism over human rights.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+        "summary": "A cyberattack on Woolworths in Australia exposed customer data, disrupted logistics and left shelves empty in some stores, halting online shopping. The breach raises concerns about supply‑chain security.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store"
+      }
+    ],
+    "fun": [
+      {
+        "headline": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
+        "summary": "An infant diagnosed with aggressive brain cancer and given only weeks to live has fully recovered after treatment at a hospital. The case offers hope for similar pediatric patients.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/"
+      },
+      {
+        "headline": "Detectives Recover 13th Century Sculpture Stolen by Notorious ‘Gentleman Thief’ Erik the Belgian",
+        "summary": "Police have retrieved a 13th‑century Virgin Mary carving taken by the infamous thief Erik the Belgian. The recovery returns a valuable piece of medieval art to its rightful place.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/detectives-recover-13th-century-sculpture-stolen-by-notorious-gentleman-thief-erik-the-belgian/"
+      }
+    ],
+    "ai": [
+      {
+        "headline": "AI vultures devour remains of bankrupt companies and feast on employee data",
+        "summary": "Critics warn that companies buying bankrupt firms to harvest employee data are exploiting loopholes, potentially eroding privacy and labor rights. The practice underscores the need for stronger regulation of AI‑driven data acquisitions.",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
+      },
+      {
+        "headline": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+        "summary": "Google’s Gemini Notebook update reduces hallucinations by a reported 93%, improving answer accuracy for users. The improvement aims to make AI assistants more trustworthy for complex tasks.",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+      }
+    ]
+  }
+}
