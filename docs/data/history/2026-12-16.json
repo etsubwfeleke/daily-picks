@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-16",
+  "longDate": "16 December",
+  "generatedAt": "2026-12-16T21:00:09.851Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 2014,
+      "title": "Sydney Lindt Café hostage siege",
+      "story": "The attack unfolded on 15–16 December 2014. Gunman Man Haron Monis held ten customers hostage in a Lindt café. Police stormed the building, killing Monis and one hostage.",
+      "whyItMatters": "The siege highlighted Australia's challenges with domestic terrorism.",
+      "url": "https://en.wikipedia.org/wiki/Lindt_Cafe_siege"
+    },
+    {
+      "year": 1938,
+      "title": "Hitler creates Motherhood honor award",
+      "story": "In 1938 Hitler introduced the Cross of Honour of the German Mother. The award recognized mothers with at least four children. It was part of Nazi policies promoting large families.",
+      "whyItMatters": "The award reflected the regime's emphasis on demographic growth.",
+      "url": "https://en.wikipedia.org/wiki/Adolf_Hitler"
+    },
+    {
+      "year": 1914,
+      "title": "German navy bombards English ports",
+      "story": "During World War I the German navy attacked ports in northern England. The raids caused hundreds of civilian casualties. They were among the early naval actions of the war.",
+      "whyItMatters": "The attack demonstrated the war's impact on civilian populations.",
+      "url": "https://en.wikipedia.org/wiki/World_War_I"
+    },
+    {
+      "year": 1893,
+      "title": "Dvořák premieres New World Symphony",
+      "story": "Antonín Dvořák's New World Symphony debuted at Carnegie Hall in New York City. The premiere took place in 1893. The work quickly became a staple of the orchestral repertoire.",
+      "whyItMatters": "The symphony's premiere introduced a work that remains iconic worldwide.",
+      "url": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k"
+    },
+    {
+      "year": 1761,
+      "title": "Kolberg falls after lengthy siege",
+      "story": "In the Seven Years' War Russian forces captured Kolberg after a four‑month siege. Kolberg was the last major Prussian Baltic port. Its fall marked a setback for Prussia in the conflict.",
+      "whyItMatters": "Kolberg's capture signaled a shift in control of Baltic trade routes.",
+      "url": "https://en.wikipedia.org/wiki/Seven_Years'_War"
+    }
+  ],
+  "births": [
+    {
+      "year": 1955,
+      "name": "Xander Berkeley, American actor and producer",
+      "note": "American actor and producer.",
+      "url": "https://en.wikipedia.org/wiki/Xander_Berkeley"
+    },
+    {
+      "year": 1967,
+      "name": "Miranda Otto, Australian actress",
+      "note": "Australian actress known for film and stage roles.",
+      "url": "https://en.wikipedia.org/wiki/Miranda_Otto"
+    },
+    {
+      "year": 1928,
+      "name": "Philip K. Dick, American philosopher and author (died 1982)",
+      "note": "American author of influential science‑fiction novels.",
+      "url": "https://en.wikipedia.org/wiki/Philip_K._Dick"
+    },
+    {
+      "year": 1900,
+      "name": "Lucille Lortel, American actress and producer (died 1999)",
+      "note": "American actress and producer who championed off‑Broadway theatre.",
+      "url": "https://en.wikipedia.org/wiki/Lucille_Lortel"
+    },
+    {
+      "year": 1971,
+      "name": "Michael McCary, American R&B singer",
+      "note": "American R&B singer, member of Boyz II Men.",
+      "url": "https://en.wikipedia.org/wiki/Michael_McCary"
+    }
+  ],
+  "funFact": {
+    "text": "The broadcast caused seizures in hundreds of children, leading to the episode being pulled from reruns worldwide. It remains the most infamous case of animation‑related health issues.",
+    "url": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon"
+  }
+}

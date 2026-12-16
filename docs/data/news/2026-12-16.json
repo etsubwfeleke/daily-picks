@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T21:00:09.851Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Today's headlines blend conflict and diplomacy with human interest stories and AI developments. While wars and legal battles dominate the world news, lighter tales of rescue and generosity offer a counterpoint, alongside growing scrutiny of artificial intelligence.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "summary": "Four UN peacekeepers were killed by Israeli artillery in the Golan Heights. The incident raises concerns about civilian casualties and the safety of UN forces in the Syrian conflict.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "summary": "Over 2,000 prisoners of war were swapped between Ukraine and Russia in Belarus, the largest exchange since the war began. The swap demonstrates a rare moment of cooperation amid ongoing fighting.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+        "summary": "The US Supreme Court agreed to hear former President Trump's appeal in the E Jean Carroll defamation case. The decision could affect the outcome of a high‑profile lawsuit and set legal precedents.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+        "summary": "France's far‑right National Rally faced criticism for planning to attend a tribute to Auschwitz survivor Ginette Kolinka. The controversy highlights tensions over historical memory and party politics.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+        "summary": "Minnesota issued a nationwide arrest warrant for immigration agent Jesus Ochoa, charged with murder in the death of Alex Pretti. The case underscores scrutiny of law‑enforcement conduct.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+        "summary": "Cuba announced the release of more than 700 prisoners ahead of Christmas, though opposition groups say only a few have been freed. The move is presented as a humanitarian gesture but its scope is disputed.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "fun": [
+      {
+        "headline": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
+        "summary": "First responders rescued drivers trapped in a Nevada tunnel after a massive pile‑up, preventing a fireball disaster. Their quick action saved lives and averted a larger catastrophe.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/"
+      },
+      {
+        "headline": "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
+        "summary": "Food banks are receiving portions of MacKenzie Scott’s $1 billion donation to Feeding America, with many organizations already seeing new resources. The funding aims to strengthen hunger relief across the US.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/"
+      },
+      {
+        "headline": "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward",
+        "summary": "Fourteen‑year‑old cancer survivor Jude Baker used his Make‑A‑Wish grant to provide meals for unhoused people, inspiring others to give back. His act highlights youth activism and community compassion.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme/"
+      }
+    ],
+    "ai": []
+  }
+}

@@ -1,14 +1,5 @@
 {
-  "errors": {
-    "news": {
-      "message": "The briefing came back with too few world stories.",
-      "at": "2026-12-16T08:56:33.854Z"
-    },
-    "history": {
-      "message": "openai/gpt-oss-20b: HTTP 400 {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n",
-      "at": "2026-12-16T08:56:33.854Z"
-    }
-  },
+  "errors": {},
   "books": {
     "current": "2026-12",
     "archive": [
@@ -25,12 +16,12 @@
     "updatedAt": "2026-12-14T08:38:18.345Z"
   },
   "news": {
-    "current": "2026-12-15",
-    "updatedAt": "2026-12-15T10:00:36.530Z"
+    "current": "2026-12-16",
+    "updatedAt": "2026-12-16T21:00:09.851Z"
   },
   "history": {
-    "current": "2026-12-15",
-    "updatedAt": "2026-12-15T10:00:36.530Z"
+    "current": "2026-12-16",
+    "updatedAt": "2026-12-16T21:00:09.851Z"
   },
   "games": {
     "trivia": {
@@ -39,5 +30,5 @@
     }
   },
   "timezone": "America/Los_Angeles",
-  "generatedAt": "2026-12-16T08:56:33.854Z"
+  "generatedAt": "2026-12-16T21:00:09.851Z"
 }
