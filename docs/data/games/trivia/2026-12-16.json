@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T08:56:33.854Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "What does Melanie Mitchell question about current AI systems in her book?",
+      "choices": [
+        "Their intelligence level",
+        "Their cost",
+        "Their speed",
+        "Their popularity"
+      ],
+      "answer": 0,
+      "section": "books",
+      "explanation": "She asks how intelligent current systems really are."
+    },
+    {
+      "question": "From which culture did macramé originate in the 13th century?",
+      "choices": [
+        "Greek",
+        "Arab",
+        "Chinese",
+        "Indian"
+      ],
+      "answer": 1,
+      "section": "crafts",
+      "explanation": "Macramé dates back to 13th‑century Arab weavers."
+    },
+    {
+      "question": "What phrase did Trump use when commenting on ending the Ukraine war?",
+      "choices": [
+        "United we stand",
+        "Peace through strength",
+        "It takes two to tango",
+        "Talk is cheap"
+      ],
+      "answer": 2,
+      "section": "news",
+      "explanation": "He said \"it takes two to tango\" to end the war."
+    },
+    {
+      "question": "What significant event regarding U.S. constitutional amendments occurred on December 15, 1791?",
+      "choices": [
+        "Signing of the Declaration of Independence",
+        "Adoption of the 13th Amendment",
+        "Ratification of the Bill of Rights",
+        "End of the Civil War"
+      ],
+      "answer": 2,
+      "section": "history",
+      "explanation": "The first ten amendments, the Bill of Rights, were ratified."
+    },
+    {
+      "question": "What Danish concept does Meik Wiking describe in his book?",
+      "choices": [
+        "Lagom",
+        "Sisu",
+        "Hygge",
+        "Fika"
+      ],
+      "answer": 2,
+      "section": "books",
+      "explanation": "Hygge is the Danish way to live well."
+    }
+  ]
+}
