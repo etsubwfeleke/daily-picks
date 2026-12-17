@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-17",
+  "longDate": "17 December",
+  "generatedAt": "2026-12-17T17:53:57.215Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 2021,
+      "title": "Osaka psychiatric clinic fire kills 26",
+      "story": "On 17 December 2021 a fire broke out on the fourth floor of the Dojima Kita Building in Osaka, Japan, where a psychiatric clinic was located. The blaze killed 26 people.",
+      "whyItMatters": "The tragedy highlighted safety shortcomings in mental health facilities.",
+      "url": "https://en.wikipedia.org/wiki/2021_Osaka_building_fire"
+    },
+    {
+      "year": 2010,
+      "title": "Self-immolation sparks Tunisian revolution",
+      "story": "On 17 December 2010 Mohamed Bouazizi, a street vendor in Sidi Bouzid, set himself on fire in protest against police harassment. His act ignited the Tunisian revolution and became a catalyst for the Arab Spring.",
+      "whyItMatters": "Bouazizi's protest demonstrated how individual acts can trigger widespread political change.",
+      "url": "https://en.wikipedia.org/wiki/Arab_Spring"
+    },
+    {
+      "year": 1967,
+      "title": "Australian PM Harold Holt vanishes",
+      "story": "On 17 December 1967 Australian Prime Minister Harold Holt disappeared while swimming near Portsea, Victoria. His body was never recovered, and he was presumed dead.",
+      "whyItMatters": "Holt's disappearance remains one of Australia's most enduring political mysteries.",
+      "url": "https://en.wikipedia.org/wiki/Harold_Holt"
+    },
+    {
+      "year": 1948,
+      "title": "Finland creates Security Police",
+      "story": "On 17 December 1948 Finland established the Finnish Security Police. Its purpose was to remove communist leadership from the former State Police.",
+      "whyItMatters": "The new agency marked a shift in Finland's post‑war security policy.",
+      "url": "https://en.wikipedia.org/wiki/Finnish_Security_and_Intelligence_Service"
+    },
+    {
+      "year": 1790,
+      "title": "Aztec Sun Stone uncovered in Mexico City",
+      "story": "On 17 December 1790 workers uncovered the Aztec Sun Stone in the Zócalo, Mexico City's main square. The stone has become a modern symbol of Mexican culture.",
+      "whyItMatters": "The discovery linked contemporary Mexico to its pre‑colonial heritage.",
+      "url": "https://en.wikipedia.org/wiki/Aztec_sun_stone"
+    }
+  ],
+  "births": [
+    {
+      "year": 1951,
+      "name": "Ken Hitchcock, Canadian ice hockey player and coach",
+      "note": "Canadian ice hockey coach who won multiple Stanley Cups.",
+      "url": "https://en.wikipedia.org/wiki/Ken_Hitchcock"
+    },
+    {
+      "year": 1937,
+      "name": "John Kennedy Toole,  American novelist (died 1969)",
+      "note": "American novelist best known for 'A Confederacy of Dunces'.",
+      "url": "https://en.wikipedia.org/wiki/John_Kennedy_Toole"
+    },
+    {
+      "year": 1966,
+      "name": "Tracy Byrd, American singer-songwriter and guitarist",
+      "note": "American country singer known for the hit 'Holdin' Heaven'.",
+      "url": "https://en.wikipedia.org/wiki/Tracy_Byrd"
+    },
+    {
+      "year": 1930,
+      "name": "Bob Guccione, American photographer and publisher, founded Penthouse (died 2010)",
+      "note": "Founder of Penthouse magazine, noted photographer and publisher.",
+      "url": "https://en.wikipedia.org/wiki/Bob_Guccione"
+    },
+    {
+      "year": 1974,
+      "name": "Giovanni Ribisi, American actor",
+      "note": "American actor known for roles in 'Saving Private Ryan' and 'Avatar'.",
+      "url": "https://en.wikipedia.org/wiki/Giovanni_Ribisi"
+    }
+  ],
+  "funFact": {
+    "text": "The stone, discovered in the Zócalo, has become a national emblem and appears on Mexican coins.",
+    "url": "https://en.wikipedia.org/wiki/Aztec_sun_stone"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T17:53:57.215Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "What does Melanie Mitchell survey in Artificial Intelligence: A Guide for Thinking Humans?",
+      "choices": [
+        "the economics of tech",
+        "the philosophy of mind",
+        "the history of AI",
+        "the future of robotics"
+      ],
+      "answer": 2,
+      "section": "books",
+      "explanation": "The book surveys the history of artificial intelligence."
+    },
+    {
+      "question": "From which region did macramé originate in the 13th century?",
+      "choices": [
+        "French sailors",
+        "Italian merchants",
+        "Arab weavers",
+        "Chinese silk makers"
+      ],
+      "answer": 2,
+      "section": "crafts",
+      "explanation": "Macramé dates back to 13th‑century Arab weavers."
+    },
+    {
+      "question": "How much was the EU fine imposed on TikTok?",
+      "choices": [
+        "€1.9bn",
+        "£1.5bn",
+        "€500m",
+        "$2bn"
+      ],
+      "answer": 0,
+      "section": "news",
+      "explanation": "EU regulators fined TikTok €1.9 billion."
+    },
+    {
+      "question": "What event sparked the Tunisian revolution on 17 December 2010?",
+      "choices": [
+        "Military coup",
+        "Self‑immolation of Mohamed Bouazizi",
+        "Flood disaster",
+        "Election of a new president"
+      ],
+      "answer": 1,
+      "section": "history",
+      "explanation": "Bouazizi's self‑immolation ignited the revolution."
+    },
+    {
+      "question": "What Danish concept does Meik Wiking explain in The Little Book of Hygge?",
+      "choices": [
+        "hygge",
+        "friluftsliv",
+        "gezellig",
+        "lagom"
+      ],
+      "answer": 0,
+      "section": "books",
+      "explanation": "The book explains the concept of hygge."
+    }
+  ]
+}
