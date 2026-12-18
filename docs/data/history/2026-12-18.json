@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-18",
+  "longDate": "18 December",
+  "generatedAt": "2026-12-18T17:41:01.484Z",
+  "model": "openai/gpt-oss-20b",
+  "events": [
+    {
+      "year": 1792,
+      "title": "Paine Found Guilty for Seditious Libel",
+      "story": "Thomas Paine was tried for seditious libel after publishing \"Rights of Man\". The court found him guilty. The verdict sparked debate over free speech in the early republic.",
+      "whyItMatters": "It highlighted early tensions between government authority and dissent.",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Paine"
+    },
+    {
+      "year": 1939,
+      "title": "Luftwaffe Victory in Heligoland Bight",
+      "story": "The Luftwaffe struck the Royal Air Force during the Battle of Heligoland Bight. The raid was a rare early Luftwaffe victory. It altered tactics for both sides in the war.",
+      "whyItMatters": "It showed the Luftwaffe could threaten the British mainland.",
+      "url": "https://en.wikipedia.org/wiki/World_War_II"
+    },
+    {
+      "year": 1966,
+      "title": "Saturn's Epimetheus Discovered",
+      "story": "Saturn's moon Epimetheus was discovered in 1966. Initially mistaken for Janus, scientists later distinguished the two. The moons share a unique co-orbital relationship.",
+      "whyItMatters": "It revealed a rare planetary configuration.",
+      "url": "https://en.wikipedia.org/wiki/Epimetheus_(moon)"
+    },
+    {
+      "year": 1979,
+      "title": "Mofatteh Assassinated by Forqan Group",
+      "story": "Mohammad Mofatteh, an Iranian philosopher, was assassinated by the Forqan Group. His death shocked the Iranian intellectual community. It underscored the political violence of the era.",
+      "whyItMatters": "It marked a loss of a key thinker.",
+      "url": "https://en.wikipedia.org/wiki/Mohammad_Mofatteh"
+    },
+    {
+      "year": 2023,
+      "title": "Belgrade Mass Protests Begin",
+      "story": "On 18 December 2023, mass protests began in Belgrade. Citizens demanded electoral reforms. The demonstrations drew international attention.",
+      "whyItMatters": "It signaled civil unrest in Serbia.",
+      "url": "https://en.wikipedia.org/wiki/2023_Serbian_election_protests"
+    }
+  ],
+  "births": [
+    {
+      "year": 1946,
+      "name": "Steven Spielberg, American director, producer, and screenwriter, co-founded DreamWorks",
+      "note": "American film director, producer, and screenwriter.",
+      "url": "https://en.wikipedia.org/wiki/Steven_Spielberg"
+    },
+    {
+      "year": 1933,
+      "name": "Lonnie Brooks, American blues singer and guitarist (died 2017)",
+      "note": "American blues guitarist and singer.",
+      "url": "https://en.wikipedia.org/wiki/Lonnie_Brooks"
+    },
+    {
+      "year": 1947,
+      "name": "Judith Heumann, American disability rights activist",
+      "note": "American disability rights activist.",
+      "url": "https://en.wikipedia.org/wiki/Judith_Heumann"
+    },
+    {
+      "year": 1954,
+      "name": "Ray Liotta, American actor (died 2022)",
+      "note": "American actor known for \"Goodfellas\".",
+      "url": "https://en.wikipedia.org/wiki/Ray_Liotta"
+    },
+    {
+      "year": 1886,
+      "name": "Ty Cobb, American baseball player and manager (died 1961)",
+      "note": "American baseball player and manager.",
+      "url": "https://en.wikipedia.org/wiki/Ty_Cobb"
+    }
+  ],
+  "funFact": {
+    "text": "SCORE was the first communications satellite, launched on December 18, 1958, and it transmitted the first broadcast of a human voice into space.",
+    "url": "https://en.wikipedia.org/wiki/SCORE_(satellite)"
+  }
+}

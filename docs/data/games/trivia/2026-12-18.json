@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T17:41:01.484Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "Which book argues that the world is improving despite frequent doom headlines?",
+      "choices": [
+        "The Little Book of Hygge: The Danish Way to Live Well",
+        "Artificial Intelligence: A Guide for Thinking Humans",
+        "The Overstory",
+        "Factfulness: Ten Reasons We're Wrong About the World—and Why Things Are Better Than You Think"
+      ],
+      "answer": 3,
+      "section": "books",
+      "explanation": "Factfulness makes the case that many global trends are better than they seem."
+    },
+    {
+      "question": "From which century does macramé originally date?",
+      "choices": [
+        "9th century",
+        "19th century",
+        "13th century",
+        "15th century"
+      ],
+      "answer": 2,
+      "section": "crafts",
+      "explanation": "The craft traces back to 13th‑century Arab weavers."
+    },
+    {
+      "question": "What type of infrastructure did Ukraine strike according to the news item?",
+      "choices": [
+        "A power plant",
+        "A naval base",
+        "A bridge to Crimea",
+        "An airport"
+      ],
+      "answer": 2,
+      "section": "news",
+      "explanation": "The report says Ukraine hit a Russian bridge leading to Crimea."
+    },
+    {
+      "question": "What was Thomas Paine convicted of in 1792?",
+      "choices": [
+        "Espionage",
+        "Treason",
+        "Seditious libel",
+        "Tax evasion"
+      ],
+      "answer": 2,
+      "section": "history",
+      "explanation": "He was found guilty of seditious libel after publishing Rights of Man."
+    },
+    {
+      "question": "Which Danish concept is explained in Meik Wiking's book?",
+      "choices": [
+        "Lagom",
+        "Hygge",
+        "Koselig",
+        "Fika"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "The book describes hygge as a feeling of cozy contentment."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T17:41:01.484Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Today's briefing mixes geopolitical tension, policy shifts and humanitarian concerns with some uplifting scientific discoveries and AI industry analysis. It reflects ongoing conflicts, institutional reforms and the expanding impact of technology.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "summary": "Ukraine struck a Russian bridge to Crimea; Russia says train services were temporarily suspended and damage unclear. The attack highlights ongoing conflict and potential disruption of Russian logistics.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "German states back commission to assess possible ban on far-right AfD",
+        "summary": "Twelve German states backed a commission to examine a possible ban on the far‑right AfD under the constitution. The move signals growing scrutiny of extremist parties in Germany.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+        "summary": "At least 15 migrants died when a dinghy hit rocks off an Italian island, including women and children, with many rescued and others missing. The tragedy underscores the peril of Mediterranean crossings.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+        "summary": "Outgoing UN Secretary‑General António Guterres delivered a farewell speech expressing deep concern for the world’s state while noting his lingering faith. His departure marks the end of a turbulent tenure.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres"
+      },
+      {
+        "headline": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
+        "summary": "Chef José Andrés, after a rare visit to Gaza, said reconstruction cannot wait, emphasizing urgent need for aid. His remarks draw attention to the humanitarian crisis in the enclave.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account"
+      }
+    ],
+    "fun": [],
+    "ai": []
+  }
+}
