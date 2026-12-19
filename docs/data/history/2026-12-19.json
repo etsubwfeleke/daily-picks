@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-19",
+  "longDate": "19 December",
+  "generatedAt": "2026-12-19T22:14:48.542Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 1843,
+      "title": "Dickens' Christmas Carol Published",
+      "story": "Charles Dickens released his novella A Christmas Carol on this day. The story of Ebenezer Scrooge introduced a new holiday tradition of generosity.",
+      "whyItMatters": "It popularized Christmas storytelling and charitable customs.",
+      "url": "https://en.wikipedia.org/wiki/A_Christmas_Carol"
+    },
+    {
+      "year": 1828,
+      "title": "Calhoun Presents Nullification Protest",
+      "story": "Vice President John C. Calhoun submitted the South Carolina Exposition and Protest to the state legislature. It argued that states could nullify federal tariffs they deemed unconstitutional.",
+      "whyItMatters": "It heightened tensions that later led to the Civil War.",
+      "url": "https://en.wikipedia.org/wiki/Nullification_crisis"
+    },
+    {
+      "year": 2013,
+      "title": "ESA Launches Gaia Spacecraft",
+      "story": "The European Space Agency launched Gaia to map the Milky Way with unprecedented precision. Its catalogue will improve our understanding of stellar positions and motions.",
+      "whyItMatters": "Accurate star data underpins many areas of astronomy and navigation.",
+      "url": "https://en.wikipedia.org/wiki/European_Space_Agency"
+    },
+    {
+      "year": 1984,
+      "title": "Sino-British Joint Declaration Signed",
+      "story": "China and the United Kingdom agreed to hand over Hong Kong sovereignty to China on 1 July 1997. The treaty set the framework for the region’s future governance.",
+      "whyItMatters": "It shaped Hong Kong’s political status for decades.",
+      "url": "https://en.wikipedia.org/wiki/Sino-British_Joint_Declaration"
+    },
+    {
+      "year": 1997,
+      "title": "Titanic Film Debuts in US",
+      "story": "James Cameron’s Titanic opened in U.S. theaters, quickly becoming a box‑office phenomenon. The romance set against the historic sinking earned over $2.2 billion worldwide.",
+      "whyItMatters": "It demonstrated the commercial power of epic filmmaking.",
+      "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)"
+    }
+  ],
+  "births": [
+    {
+      "year": 1998,
+      "name": "King Princess, American singer-songwriter and musician",
+      "note": "American singer‑songwriter known for gender‑fluid pop music.",
+      "url": "https://en.wikipedia.org/wiki/King_Princess"
+    },
+    {
+      "year": 1982,
+      "name": "Mo Williams, American basketball player",
+      "note": "American NBA point guard who played for several teams.",
+      "url": "https://en.wikipedia.org/wiki/Mo_Williams"
+    }
+  ],
+  "funFact": null
+}
