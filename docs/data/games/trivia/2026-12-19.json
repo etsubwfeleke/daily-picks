@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T16:58:15.399Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "Which book surveys the history of AI and discusses where current systems tend to fail?",
+      "choices": [
+        "A Christmas Carol",
+        "The Little Book of Hygge",
+        "The Overstory",
+        "Artificial Intelligence: A Guide for Thinking Humans"
+      ],
+      "answer": 3,
+      "section": "books",
+      "explanation": "Melanie Mitchell’s AI guide examines AI history and its current shortcomings."
+    },
+    {
+      "question": "From which language does the word \"macramé\" originate?",
+      "choices": [
+        "Italian",
+        "Spanish",
+        "French",
+        "Arabic"
+      ],
+      "answer": 3,
+      "section": "crafts",
+      "explanation": "The term comes from Arabic \"khumri\" meaning \"twisted\"."
+    },
+    {
+      "question": "Which country accused Russia of attacking three cargo ships in NATO waters?",
+      "choices": [
+        "United States",
+        "Ukraine",
+        "Italy",
+        "Romania"
+      ],
+      "answer": 3,
+      "section": "news",
+      "explanation": "Romania made the accusation in the reported news item."
+    },
+    {
+      "question": "What was discovered in 1966 that was initially mistaken for another moon of Saturn?",
+      "choices": [
+        "Luftwaffe victory in the Heligoland Bight",
+        "Assassination of Mohammad Mofatteh",
+        "Saturn's moon Epimetheus",
+        "Thomas Paine was found guilty of seditious libel"
+      ],
+      "answer": 2,
+      "section": "history",
+      "explanation": "Epimetheus was identified in 1966 and first confused with Janus."
+    },
+    {
+      "question": "Which book gives practical tips for creating a cozy, Danish-style atmosphere at home?",
+      "choices": [
+        "Factfulness",
+        "Artificial Intelligence: A Guide for Thinking Humans",
+        "The Overstory",
+        "The Little Book of Hygge"
+      ],
+      "answer": 3,
+      "section": "books",
+      "explanation": "Meik Wiking’s guide explains hygge and how to achieve it."
+    }
+  ]
+}

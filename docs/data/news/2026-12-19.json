@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T16:58:15.399Z",
+  "model": "openai/gpt-oss-20b",
+  "overview": "Today's headlines focus on geopolitical tensions and humanitarian concerns. Several stories highlight conflict, refugees, and peace activism.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "summary": "Romania says Russian forces targeted three cargo vessels in NATO waters, raising alarm across Europe about Russia's actions against Ukraine supporters.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "summary": "Ukraine identifies a suspect in a car bomb that killed a senior general, but the suspect's name remains unannounced.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "summary": "Ukraine attacks a bridge linking Crimea, Russia says transport services were halted temporarily while damage remains unclear.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "US says thousands of Somali refugees could be deported",
+        "summary": "The U.S. State Department warns that thousands of Somali refugees may be deported, citing a persistent terrorist threat.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+        "summary": "Italian peace activists oppose rearmament, urging young men not to fight as Europe rears its military forces.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm"
+      },
+      {
+        "headline": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+        "summary": "UN Secretary-General António Guterres departs, expressing deep concern about the world's condition while maintaining faith in progress.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres"
+      },
+      {
+        "headline": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
+        "summary": "José Andrés notes that rebuilding Gaza cannot be delayed after a recent visit revealing the urgency for reconstruction.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account"
+      }
+    ],
+    "fun": [
+      {
+        "headline": "Good News in History, December 19",
+        "summary": "The day marks Thomas Paine's first essay under 'Common Sense', inspiring American colonists in early independence history.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/events061219/"
+      },
+      {
+        "headline": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
+        "summary": "Colombian authorities release 19 endangered crocodiles into the wild, reviving a species once nearly extinct.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/"
+      },
+      {
+        "headline": "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
+        "summary": "A New Jersey pest control business turned to Christmas light installations to keep employees working during the off‑season.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/"
+      },
+      {
+        "headline": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later",
+        "summary": "Dorothy Ridgeway, believed dying at nine, asked for Christmas cards and received over half a million, a wish that helped her live many more years.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/"
+      }
+    ],
+    "ai": [
+      {
+        "headline": "These 10 charts show what changed in AI in 2026",
+        "summary": "The article charts AI's growth, noting its use in cyberattacks, solving complex math problems, and other significant developments.",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+      },
+      {
+        "headline": "Bots have taken over the internet. The data confirms it",
+        "summary": "Data shows bots now outnumber humans online, indicating a shift in internet activity.",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+      },
+      {
+        "headline": "Modernizing enterprise infrastructure for AI",
+        "summary": "The piece discusses moving from cloud‑first models to new infrastructure approaches to support AI workloads.",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+      },
+      {
+        "headline": "Making data security an advantage in the AI era",
+        "summary": "It explores how AI can help enterprises secure data and extract new value, highlighting the importance of data protection.",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+      },
+      {
+        "headline": "AI taught robots to think. Now they need to learn to move.",
+        "summary": "Robots excel at planning but struggle to execute movements reliably, showing a gap between AI planning and physical action.",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+      }
+    ]
+  }
+}
