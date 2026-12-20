@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T19:23:42.735Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Protests dominate the global scene, with large demonstrations in the Middle East and Africa highlighting political tensions. Meanwhile AI research and its societal impacts continue to attract attention alongside quirky scientific discoveries.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "summary": "Hezbollah supporters gathered in central Beirut in a mass anti‑government protest, underscoring a deepening clash with the Lebanese state.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "summary": "Ukraine reported fresh attacks on the Crimean Bridge, halting rail traffic while officials inspect for damage, affecting regional logistics.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+        "summary": "After violent protests in Tel Aviv, Prime Minister Eisenkot pledged the government would not surrender, reflecting ongoing political unrest.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Serbia seeks international help to investigate factory explosion",
+        "summary": "Serbia asked for foreign assistance to investigate a factory explosion that killed 16, keeping all possible causes under review.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Jordan executes three men over deadly church shooting",
+        "summary": "Jordan carried out the execution of three men linked to a church shooting, part of its largest mass execution in a decade.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Rare reporting from inside Sudan's Darfur region amid civil war",
+        "summary": "A reporter provided rare on‑the‑ground coverage from Darfur, highlighting the continuing civil war in Sudan.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war"
+      },
+      {
+        "headline": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+        "summary": "The UN warned that Equatorial Guinea might return a deported Eritrean refugee to Eritrea, raising concerns over refugee protections.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
+      }
+    ],
+    "fun": [
+      {
+        "headline": "Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes",
+        "summary": "A study linked regular walnut consumption to lower cholesterol, reduced heart stress, and lower risks of Alzheimer’s and diabetes.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/"
+      },
+      {
+        "headline": "Hearing Test May Detect Deadly Diseases Like Cancer Before Other Symptoms Show",
+        "summary": "Researchers suggest a simple hearing test could detect cancers and other serious diseases before other symptoms appear.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/"
+      },
+      {
+        "headline": "Honeybee semen contains a secret weapon against a deadly parasite",
+        "summary": "Scientists discovered that honeybee semen fights a deadly fungal parasite, offering a potential new tool to protect bee colonies.",
+        "source": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+      },
+      {
+        "headline": "This australian frog has a hidden color-shifting superpower",
+        "summary": "An endangered Australian frog was found to shift its skin color between blue and green, a unique adaptation that may aid its survival.",
+        "source": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
+      }
+    ],
+    "ai": []
+  }
+}
