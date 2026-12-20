@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T17:16:44.152Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "Who wrote the popular‑science overview that surveys AI history and its recent breakthroughs?",
+      "choices": [
+        "Hans Rosling",
+        "Charles Dickens",
+        "Melanie Mitchell",
+        "Richard Powers"
+      ],
+      "answer": 2,
+      "section": "books",
+      "explanation": "Melanie Mitchell is the author of Artificial Intelligence: A Guide for Thinking Humans."
+    },
+    {
+      "question": "In which century did macramé originate among Arab weavers?",
+      "choices": [
+        "13th century",
+        "14th century",
+        "11th century",
+        "12th century"
+      ],
+      "answer": 0,
+      "section": "crafts",
+      "explanation": "Macramé dates back to the 13th‑century Arab weavers."
+    },
+    {
+      "question": "Which country accused Russia of attacking three cargo ships in NATO waters?",
+      "choices": [
+        "Romania",
+        "Italy",
+        "United States",
+        "Ukraine"
+      ],
+      "answer": 0,
+      "section": "news",
+      "explanation": "Romania made the accusation."
+    },
+    {
+      "question": "Where was the world’s first operating nuclear power plant located in 1951?",
+      "choices": [
+        "Los Alamos, New Mexico",
+        "Arco, Idaho",
+        "Hanford, Washington",
+        "Oak Ridge, Tennessee"
+      ],
+      "answer": 1,
+      "section": "history",
+      "explanation": "The Experimental Breeder Reactor I near Arco, Idaho was the first."
+    },
+    {
+      "question": "Which book argues that the world is improving despite frequent doom headlines?",
+      "choices": [
+        "Artificial Intelligence: A Guide for Thinking Humans",
+        "Factfulness",
+        "The Overstory",
+        "The Little Book of Hygge"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "Factfulness presents data‑driven optimism about global trends."
+    }
+  ]
+}

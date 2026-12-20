@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-20",
+  "longDate": "20 December",
+  "generatedAt": "2026-12-20T17:16:44.152Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 1334,
+      "title": "Pope Benedict XII elected",
+      "story": "Cardinal Jacques Fournier, a Cistercian monk, was elected Pope Benedict XII in 1334. He succeeded the previous pontiff, guiding the Church during the medieval era.",
+      "whyItMatters": "It marked a shift in papal leadership during a pivotal period of European history.",
+      "url": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
+    },
+    {
+      "year": 1951,
+      "title": "World's first nuclear power plant",
+      "story": "Experimental Breeder Reactor I near Arco, Idaho, became the world's first operating nuclear power plant in 1951. It generated enough electricity to light four 200‑watt bulbs.",
+      "whyItMatters": "It demonstrated the practical generation of electricity from nuclear energy.",
+      "url": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I"
+    },
+    {
+      "year": 1940,
+      "title": "Captain America debuts in comics",
+      "story": "The superhero Captain America made his first published appearance in Captain America Comics #1 in 1940. The character was created by Joe Simon and Jack Kirby.",
+      "whyItMatters": "The debut introduced a patriotic icon that would become a lasting symbol in American popular culture.",
+      "url": "https://en.wikipedia.org/wiki/Captain_America"
+    },
+    {
+      "year": 1999,
+      "title": "Macau handed over to China",
+      "story": "Portugal transferred sovereignty over Macau to China on 20 December 1999, ending centuries of Portuguese administration. The handover took place at midnight.",
+      "whyItMatters": "It marked the end of European colonial rule in Macau and its integration into the People's Republic of China.",
+      "url": "https://en.wikipedia.org/wiki/Handover_of_Macau"
+    },
+    {
+      "year": 2007,
+      "title": "Picasso portrait stolen, later recovered",
+      "story": "Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art in 2007. The painting was recovered about three weeks later.",
+      "whyItMatters": "The theft highlighted vulnerabilities in museum security and the high value of Picasso's works.",
+      "url": "https://en.wikipedia.org/wiki/Pablo_Picasso"
+    }
+  ],
+  "births": [
+    {
+      "year": 1942,
+      "name": "Bob Hayes, American sprinter and football player (died 2002)",
+      "note": "He won Olympic gold in sprinting and later played in the NFL.",
+      "url": "https://en.wikipedia.org/wiki/Bob_Hayes"
+    },
+    {
+      "year": 1954,
+      "name": "Sandra Cisneros, American author and poet",
+      "note": "She is best known for her novel The House on Mango Street.",
+      "url": "https://en.wikipedia.org/wiki/Sandra_Cisneros"
+    },
+    {
+      "year": 1926,
+      "name": "Geoffrey Howe, Welsh lawyer and politician, Deputy Prime Minister of the United Kingdom (died 2015)",
+      "note": "He served as Deputy Prime Minister of the United Kingdom under Margaret Thatcher.",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_Howe"
+    },
+    {
+      "year": 1978,
+      "name": "Yoon Kye-sang, South Korean singer",
+      "note": "He rose to fame as a singer in the South Korean boy band g.o.d.",
+      "url": "https://en.wikipedia.org/wiki/Yoon_Kye-sang"
+    }
+  ],
+  "funFact": {
+    "text": "The reactor generated just enough electricity to power four 200‑watt light bulbs, proving nuclear energy could produce usable power.",
+    "url": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I"
+  }
+}
