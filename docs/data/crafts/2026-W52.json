@@ -1,0 +1,62 @@
+{
+  "weekId": "2026-W52",
+  "weekStart": "2026-12-21",
+  "generatedAt": "2026-12-21T21:01:59.440Z",
+  "model": "openai/gpt-oss-120b",
+  "name": "Sashiko stitching",
+  "intro": "Sashiko is a Japanese hand‑stitching style that reinforces fabric and creates decorative patterns. The steady rhythm of the stitches feels rewarding.",
+  "overview": "You stitch a running stitch on a sturdy cotton or linen fabric to create geometric designs. A first small piece, like a tea towel, can be finished in a few evenings. Basic supplies cost under $40, and you can reuse the thread for many projects. The craft is quiet and can be done at a kitchen table.",
+  "supplies": [
+    "Even‑weave cotton or linen fabric",
+    "Embroidery floss (indigo or white)",
+    "Sashiko needle (blunt tip)",
+    "Small embroidery hoop",
+    "Sharp scissors",
+    "Pattern template or tracing paper",
+    "Fabric chalk or pencil"
+  ],
+  "lessons": [
+    {
+      "day": "Monday",
+      "topic": "History and origins",
+      "title": "History and origins",
+      "body": "Sashiko began in rural Japan as a way to reinforce work clothes. The stitches were also used to mend tears and add warmth. Over time the functional stitching became decorative. Patterns often draw from nature, geometry, and folk motifs. Today the style is practiced worldwide as a quiet, rhythmic craft."
+    },
+    {
+      "day": "Tuesday",
+      "topic": "Tools and materials",
+      "title": "Tools and materials",
+      "body": "You need a sturdy fabric such as cotton or linen. A simple embroidery needle with a blunt tip works best. Use thick, natural cotton floss in indigo or white. A small hoop keeps the fabric taut while you stitch. A pattern printed on paper or traced with chalk helps guide the design."
+    },
+    {
+      "day": "Wednesday",
+      "topic": "Basic techniques",
+      "title": "Basic techniques",
+      "body": "The core stitch is the running stitch, called \"basic sashiko\". Thread the needle and bring the knot to the back of the fabric. Insert the needle a few millimeters forward, pull the thread through, then repeat at even intervals. Keep the stitches uniform in length for a clean pattern. When you reach the end of a line, turn the fabric and continue back the other way."
+    },
+    {
+      "day": "Thursday",
+      "topic": "Artists and traditions",
+      "title": "Artists and traditions",
+      "body": "Traditional sashiko was taught by community elders and passed down through generations. Modern artists like Junko Mori reinterpret the stitch in sculptural forms. Some practitioners combine sashiko with other textile arts such as quilting. Regional styles vary in motif and color palette. The craft remains a symbol of resilience and modest beauty."
+    },
+    {
+      "day": "Friday",
+      "topic": "A beginner project",
+      "title": "Beginner project",
+      "body": "A simple project is a hand‑stitched tea towel. Choose a 12‑inch square of even‑weave fabric. Sketch a small geometric pattern, such as interlocking diamonds. Follow the running stitch to fill each shape, working slowly. When finished, wash the towel to set the stitches and trim any excess fabric."
+    },
+    {
+      "day": "Saturday",
+      "topic": "Tips, mistakes, and fun facts",
+      "title": "Tips, mistakes, and fun facts",
+      "body": "Keep your stitches even by counting each stitch as you go. If a thread tangles, cut it and start a new length; the fabric can handle many knots. Avoid pulling too tight, or the fabric will pucker. Historically, the indigo dye used in sashiko was made from fermented plants. Many stitchers find the rhythm calming and use it as a mindfulness practice."
+    },
+    {
+      "day": "Sunday",
+      "topic": "Inspiration and modern trends",
+      "title": "Inspiration and modern trends",
+      "body": "Contemporary designers incorporate sashiko into fashion, home décor, and accessories. Social media groups share pattern swaps and color experiments. Some artists use bright synthetic threads instead of traditional indigo. Workshops often blend sashiko with modern embroidery techniques. The craft continues to evolve while keeping its simple, purposeful roots."
+    }
+  ]
+}

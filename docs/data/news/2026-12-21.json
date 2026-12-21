@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T21:01:59.440Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "The world is marked by heightened conflict and humanitarian strain, while tech tensions rise around AI and chips. Meanwhile, inventive projects and uplifting stories offer lighter notes.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+        "summary": "Ukrainians in Zaporizhzhia face life upended by Russian strikes as the city sits close to the front line and attacks increase, underscoring civilian hardship in the war.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "China vows measures against US laws to restrict AI chip exports",
+        "summary": "China promises counter‑measures after U.S. moves to restrict AI chip exports, a fallout from a congressional grilling of Nvidia’s CEO, highlighting growing tech rivalry.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+        "summary": "Drones ferry heroin across the Pakistan‑India border into Punjab, sparking fear and addiction as families lose children, illustrating a new method of drug trafficking.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+        "summary": "An aid worker warns that hunger and child malnutrition are worsening in Haiti, making humanitarian delivery increasingly difficult and deepening the crisis.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
+      },
+      {
+        "headline": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+        "summary": "The Pope praises Cuba’s prisoner‑release move and a Ukraine ceasefire, lending religious endorsement to peace efforts during the holiday season.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+      },
+      {
+        "headline": "Hezbollah supporters stream into Beirut for anti-government protest",
+        "summary": "Thousands of Hezbollah supporters marched in Beirut in the largest anti‑government protest in weeks, reflecting mounting political tension in Lebanon.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+      }
+    ],
+    "fun": [],
+    "ai": []
+  }
+}

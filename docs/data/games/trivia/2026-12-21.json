@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T21:01:59.440Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "What does Melanie Mitchell’s book \"Artificial Intelligence: A Guide for Thinking Humans\" primarily examine?",
+      "choices": [
+        "A biography of AI pioneers",
+        "The history of AI and current system limitations",
+        "Fictional stories about robots",
+        "Step‑by‑step programming tutorials"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "It surveys AI history and asks how intelligent current systems really are."
+    },
+    {
+      "question": "What was the original practical purpose of Sashiko stitching in rural Japan?",
+      "choices": [
+        "To reinforce work clothes",
+        "To write poetry on fabric",
+        "To create decorative wall hangings",
+        "To produce ceremonial garments"
+      ],
+      "answer": 0,
+      "section": "crafts",
+      "explanation": "Sashiko began as a way to strengthen and mend work garments."
+    },
+    {
+      "question": "Which Ukrainian city is described as a \"tormented city\" because of intensified Russian strikes?",
+      "choices": [
+        "Zaporizhzhia",
+        "Kharkiv",
+        "Kyiv",
+        "Lviv"
+      ],
+      "answer": 0,
+      "section": "news",
+      "explanation": "Reports highlight civilian hardship in Zaporizhzhia near the front line."
+    },
+    {
+      "question": "In 1951, the Experimental Breeder Reactor I near Arco, Idaho, generated enough electricity to power how many 200‑watt bulbs?",
+      "choices": [
+        "One hundred",
+        "Four",
+        "Ten",
+        "Twenty"
+      ],
+      "answer": 1,
+      "section": "history",
+      "explanation": "The plant’s output was modest, lighting only four 200‑watt bulbs."
+    },
+    {
+      "question": "What central claim does Hans Rosling make in \"Factfulness\" about the state of the world?",
+      "choices": [
+        "The world is getting worse overall",
+        "The world is improving in many respects",
+        "Economic growth has stalled worldwide",
+        "Data is too unreliable to assess progress"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "The book argues that despite grim headlines, many global indicators are trending upward."
+    }
+  ]
+}
