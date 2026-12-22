@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T23:52:23.860Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Today's briefing mixes geopolitical tension, climate challenges, and tech disputes with uplifting human stories. Space achievements and AI developments sit alongside humanitarian crises and consumer protections.",
+  "sections": {
+    "world": [
+      {
+        "headline": "SpaceX makes historic double catch of Starship rocket",
+        "summary": "SpaceX made a historic double catch of the Starship rocket, recovering both stages for the first time and marking progress in reusable launch technology.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "What we know about Ukraine's new ballistic missile",
+        "summary": "Ukraine says its newly developed ballistic missile successfully hit a Russian target, signalling an advance in its domestic weapons capability.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "China and EU criticise US move to restrict AI chip exports",
+        "summary": "China and the EU criticize the United States' plan to restrict AI chip exports and warn of possible countermeasures, highlighting growing tech‑trade tensions.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "As famine looms, the people of the world's youngest nation are losing hope",
+        "summary": "In South Sudan, drought, conflict and aid cuts are driving a looming famine and eroding hope, underscoring a deepening humanitarian crisis.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan"
+      },
+      {
+        "headline": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+        "summary": "North Korea’s leader announced plans to further expand nuclear forces by 2027, indicating continued militarization.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
+      },
+      {
+        "headline": "Storm Diane batters Spain with 20-metre waves",
+        "summary": "Storm Diane struck Spain with 20‑metre waves and high winds, causing severe coastal damage.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods"
+      }
+    ],
+    "fun": [
+      {
+        "headline": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
+        "summary": "Ancient coastal forests now submerged have become peat reefs that teem with marine life, revealing an unexpected underwater ecosystem.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/"
+      }
+    ],
+    "ai": []
+  }
+}
