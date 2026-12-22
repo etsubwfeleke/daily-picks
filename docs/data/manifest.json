@@ -2,7 +2,7 @@
   "errors": {
     "news": {
       "message": "The briefing came back with too few world stories.",
-      "at": "2026-12-22T19:15:02.995Z"
+      "at": "2026-12-22T20:53:00.445Z"
     }
   },
   "books": {
@@ -36,5 +36,5 @@
     }
   },
   "timezone": "America/Los_Angeles",
-  "generatedAt": "2026-12-22T19:15:02.995Z"
+  "generatedAt": "2026-12-22T20:53:00.445Z"
 }
