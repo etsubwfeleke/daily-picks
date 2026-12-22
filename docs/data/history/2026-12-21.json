@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-21",
+  "longDate": "21 December",
+  "generatedAt": "2026-12-22T01:31:27.186Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 1872,
+      "title": "Challenger sets course for oceanography",
+      "story": "HMS Challenger left Portsmouth on a scientific expedition. The voyage gathered data that laid the foundations of modern oceanography.",
+      "whyItMatters": "",
+      "url": "https://en.wikipedia.org/wiki/HMS_Challenger_(1858)"
+    },
+    {
+      "year": 1844,
+      "title": "Rochdale store seeds co‑op movement",
+      "story": "The Rochdale Pioneers opened their store in Rochdale, England. Their model formed the basis for the modern cooperative movement.",
+      "whyItMatters": "",
+      "url": "https://en.wikipedia.org/wiki/Rochdale_Society_of_Equitable_Pioneers"
+    },
+    {
+      "year": 1919,
+      "title": "Emma Goldman expelled to Russia",
+      "story": "After serving two years in prison for anti‑conscription activism, anarchist Emma Goldman was deported from the United States to Russia.",
+      "whyItMatters": "",
+      "url": "https://en.wikipedia.org/wiki/Draft_evasion"
+    },
+    {
+      "year": 1937,
+      "title": "Snow White debuts as animated milestone",
+      "story": "Snow White and the Seven Dwarfs, the first full‑length cel‑animated feature, premiered at the Carthay Circle Theatre in Los Angeles. Its success proved feature‑length animation could succeed commercially and artistically.",
+      "whyItMatters": "",
+      "url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(film)"
+    },
+    {
+      "year": 1988,
+      "title": "Antonov An‑225 makes maiden flight",
+      "story": "The world's heaviest aircraft, the Antonov An‑225 Mriya, completed its first flight, demonstrating unprecedented cargo capacity. The aircraft set new standards for strategic airlift.",
+      "whyItMatters": "",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-225_Mriya"
+    }
+  ],
+  "births": [
+    {
+      "year": 1804,
+      "name": "Benjamin Disraeli, English lawyer and politician, Prime Minister of the United Kingdom (died 1881)",
+      "note": "English statesman who served twice as Prime Minister in the Victorian era.",
+      "url": "https://en.wikipedia.org/wiki/Benjamin_Disraeli"
+    },
+    {
+      "year": 1940,
+      "name": "Frank Zappa, American singer-songwriter, guitarist, composer and producer (died 1993)",
+      "note": "Innovative American musician known for avant‑garde rock compositions.",
+      "url": "https://en.wikipedia.org/wiki/Frank_Zappa"
+    },
+    {
+      "year": 1937,
+      "name": "Jane Fonda, American actress and activist",
+      "note": "Actress and activist with a long film career and political involvement.",
+      "url": "https://en.wikipedia.org/wiki/Jane_Fonda"
+    },
+    {
+      "year": 1965,
+      "name": "Andy Dick, American actor and comedian",
+      "note": "American comedian and actor known for TV and film roles.",
+      "url": "https://en.wikipedia.org/wiki/Andy_Dick"
+    }
+  ],
+  "funFact": null
+}

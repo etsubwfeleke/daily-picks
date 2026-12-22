@@ -1,10 +1,5 @@
 {
-  "errors": {
-    "history": {
-      "message": "openai/gpt-oss-20b: HTTP 400 {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n",
-      "at": "2026-12-21T22:40:18.305Z"
-    }
-  },
+  "errors": {},
   "books": {
     "current": "2026-12",
     "archive": [
@@ -26,8 +21,8 @@
     "updatedAt": "2026-12-21T21:01:59.440Z"
   },
   "history": {
-    "current": "2026-12-20",
-    "updatedAt": "2026-12-20T17:16:44.152Z"
+    "current": "2026-12-21",
+    "updatedAt": "2026-12-22T01:31:27.186Z"
   },
   "games": {
     "trivia": {
@@ -36,5 +31,5 @@
     }
   },
   "timezone": "America/Los_Angeles",
-  "generatedAt": "2026-12-21T22:40:18.305Z"
+  "generatedAt": "2026-12-22T01:31:27.186Z"
 }
