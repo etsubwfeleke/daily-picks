@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T19:15:02.995Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "Which December pick argues that global trends are better than most headlines suggest?",
+      "choices": [
+        "Factfulness",
+        "The Overstory",
+        "The Little Book of Hygge",
+        "Artificial Intelligence: A Guide for Thinking Humans"
+      ],
+      "answer": 0,
+      "section": "books",
+      "explanation": "Factfulness uses data to show the world is improving."
+    },
+    {
+      "question": "Where did the sashiko stitching technique originally develop?",
+      "choices": [
+        "China",
+        "Korea",
+        "Rural Japan",
+        "Urban Tokyo"
+      ],
+      "answer": 2,
+      "section": "crafts",
+      "explanation": "It began in rural Japan to reinforce work clothes."
+    },
+    {
+      "question": "Which Ukrainian city is described as a 'tormented city' due to Russian strikes?",
+      "choices": [
+        "Kharkiv",
+        "Lviv",
+        "Zaporizhzhia",
+        "Kyiv"
+      ],
+      "answer": 2,
+      "section": "news",
+      "explanation": "Zaporizhzhia sits close to the front line and faces increased attacks."
+    },
+    {
+      "question": "In what year did the Lincoln Tunnel open to traffic?",
+      "choices": [
+        "1937",
+        "1960",
+        "1945",
+        "1915"
+      ],
+      "answer": 0,
+      "section": "history",
+      "explanation": "The tunnel opened in 1937 linking Manhattan to New Jersey."
+    },
+    {
+      "question": "Who wrote the popular‑science book that surveys AI history and its recent breakthroughs?",
+      "choices": [
+        "Meik Wiking",
+        "Richard Powers",
+        "Melanie Mitchell",
+        "Hans Rosling"
+      ],
+      "answer": 2,
+      "section": "books",
+      "explanation": "Melanie Mitchell authored the AI guide for thinking humans."
+    }
+  ]
+}

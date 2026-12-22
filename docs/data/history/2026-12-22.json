@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-22",
+  "longDate": "22 December",
+  "generatedAt": "2026-12-22T19:15:02.995Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 1807,
+      "title": "U.S. Embargo Act Passed",
+      "story": "The United States Congress passed the Embargo Act to keep the nation out of the Napoleonic Wars. It forbade American ships from trading with foreign nations.",
+      "whyItMatters": "It marked a major shift to economic coercion in U.S. foreign policy.",
+      "url": "https://en.wikipedia.org/wiki/Napoleonic_Wars"
+    },
+    {
+      "year": 1885,
+      "title": "Itō Hirobumi Becomes Japan's First Prime Minister",
+      "story": "Itō Hirobumi, a samurai from Chōshū, was appointed as Japan's first prime minister. He served from 1885 to 1888, laying foundations for modern Japanese government.",
+      "whyItMatters": "His leadership began Japan's transition to constitutional governance.",
+      "url": "https://en.wikipedia.org/wiki/It%C5%8D_Hirobumi"
+    },
+    {
+      "year": 1937,
+      "title": "Lincoln Tunnel Opens in New York",
+      "story": "The Lincoln Tunnel, connecting New York City to Weehawken, New Jersey, opened to traffic. The 1.5‑mile tunnel provided a new river crossing under the Hudson.",
+      "whyItMatters": "It improved regional transportation and commuter flow.",
+      "url": "https://en.wikipedia.org/wiki/Lincoln_Tunnel"
+    },
+    {
+      "year": 2010,
+      "title": "Don't Ask, Don't Tell Repealed",
+      "story": "The United States repealed its \"don't ask, don't tell\" policy, ending the ban on gay, lesbian, and bisexual service members. The repeal was signed into law in December 2010.",
+      "whyItMatters": "It allowed open service for LGBTQ+ individuals in the U.S. military.",
+      "url": "https://en.wikipedia.org/wiki/Don't_Ask%2C_Don't_Tell_Repeal_Act_of_2010"
+    },
+    {
+      "year": 2018,
+      "title": "U.S. Federal Government Shutdown Begins",
+      "story": "The 2018–2019 United States federal government shutdown started on December 22, becoming the second‑longest in history. It lasted until January 25, 2019, affecting many federal services.",
+      "whyItMatters": "It highlighted deep partisan divisions over budget priorities.",
+      "url": "https://en.wikipedia.org/wiki/2018%E2%80%932019_United_States_federal_government_shutdown"
+    }
+  ],
+  "births": [
+    {
+      "year": 1853,
+      "name": "Teresa Carreño, Venezuelan-American singer-songwriter and pianist (died 1917)",
+      "note": "She was a Venezuelan‑American singer‑songwriter and pianist.",
+      "url": "https://en.wikipedia.org/wiki/Teresa_Carre%C3%B1o"
+    },
+    {
+      "year": 1883,
+      "name": "Edgard Varèse, French-American composer (died 1965)",
+      "note": "He was a French‑American composer known for avant‑garde music.",
+      "url": "https://en.wikipedia.org/wiki/Edgard_Var%C3%A8se"
+    },
+    {
+      "year": 1945,
+      "name": "Diane Sawyer, American journalist",
+      "note": "She is an American journalist and television news anchor.",
+      "url": "https://en.wikipedia.org/wiki/Diane_Sawyer"
+    },
+    {
+      "year": 1989,
+      "name": "Jordin Sparks, American singer-songwriter and actress",
+      "note": "She is an American singer‑songwriter and actress who won American Idol.",
+      "url": "https://en.wikipedia.org/wiki/Jordin_Sparks"
+    }
+  ],
+  "funFact": null
+}
