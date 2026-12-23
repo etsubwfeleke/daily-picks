@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T18:57:47.904Z",
+  "model": "openai/gpt-oss-20b",
+  "questions": [
+    {
+      "question": "Which book examines how current AI systems really are and where they tend to fail?",
+      "choices": [
+        "The Little Book of Hygge",
+        "Artificial Intelligence: A Guide for Thinking Humans",
+        "A Christmas Carol",
+        "The Overstory"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "It surveys AI history and recent breakthroughs."
+    },
+    {
+      "question": "What is the core stitch used in sashiko?",
+      "choices": [
+        "running stitch",
+        "back stitch",
+        "chain stitch",
+        "cross stitch"
+      ],
+      "answer": 0,
+      "section": "crafts",
+      "explanation": "The basic sashiko stitch is the running stitch."
+    },
+    {
+      "question": "Which country said its new ballistic missile hit a Russian target?",
+      "choices": [
+        "Ukraine",
+        "South Sudan",
+        "North Korea",
+        "China"
+      ],
+      "answer": 0,
+      "section": "news",
+      "explanation": "Ukraine announced the missile’s successful strike."
+    },
+    {
+      "question": "Which act removed most barriers preventing women from holding public office in Britain?",
+      "choices": [
+        "Married Women’s Property Act",
+        "Sex Disqualification (Removal) Act",
+        "Equal Pay Act",
+        "Representation of the People Act"
+      ],
+      "answer": 1,
+      "section": "history",
+      "explanation": "The 1919 act removed common‑law barriers for women."
+    },
+    {
+      "question": "Which book argues that the world is improving in many respects despite doom headlines?",
+      "choices": [
+        "The Little Book of Hygge",
+        "A Christmas Carol",
+        "Factfulness",
+        "The Overstory"
+      ],
+      "answer": 2,
+      "section": "books",
+      "explanation": "It presents data-driven optimism about global trends."
+    }
+  ]
+}

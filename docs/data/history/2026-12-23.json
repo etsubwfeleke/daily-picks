@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-23",
+  "longDate": "23 December",
+  "generatedAt": "2026-12-23T18:57:47.904Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 1919,
+      "title": "Women Gain Legal Equality in Britain",
+      "story": "In 1919 the British Parliament passed the Sex Disqualification (Removal) Act. The legislation removed most existing common-law barriers that prevented women from holding public office, practicing professions, and serving on juries. It marked a major step toward gender equality.",
+      "whyItMatters": "It opened the doors for women to participate fully in public and professional life.",
+      "url": "https://en.wikipedia.org/wiki/Sex_Disqualification_(Removal)_Act_1919"
+    },
+    {
+      "year": 1783,
+      "title": "Washington Resigns Military Command",
+      "story": "On December 23, 1783 George Washington stepped down as commander‑in‑chief of the Continental Army at the Maryland State House in Annapolis. His resignation demonstrated the principle of civilian control over the military and set a precedent for future leaders.",
+      "whyItMatters": "It reinforced the new nation's commitment to democratic governance.",
+      "url": "https://en.wikipedia.org/wiki/George_Washington"
+    },
+    {
+      "year": 1823,
+      "title": "First Publication of \"The Night Before Christmas\"",
+      "story": "The poem \"A Visit from St. Nicholas\" appeared anonymously in 1823. It introduced the modern image of Santa Claus and the phrase \"'Twas the night before Christmas\".",
+      "whyItMatters": "It shaped the enduring cultural image of Christmas.",
+      "url": "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas"
+    },
+    {
+      "year": 1958,
+      "title": "Tokyo Tower Opens as World's Tallest",
+      "story": "Tokyo Tower was inaugurated in 1958, becoming the tallest freestanding tower on Earth at that time. It serves as a communications and observation landmark in Shiba‑koen, Tokyo.",
+      "whyItMatters": "It symbolized Japan's post‑war recovery and technological ambition.",
+      "url": "https://en.wikipedia.org/wiki/Tokyo_Tower"
+    },
+    {
+      "year": 1888,
+      "title": "Van Gogh Cuts Off Part of Ear",
+      "story": "On this day in 1888 Dutch painter Vincent van Gogh, during a mental health crisis, severed part of his left ear. He later gave the piece to a woman in a brothel in Arles, France.",
+      "whyItMatters": "The incident highlighted the artist's troubled psyche and has become a famous anecdote in art history.",
+      "url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh"
+    }
+  ],
+  "births": [
+    {
+      "year": 1950,
+      "name": "Richard Dannatt, Baron Dannatt, English general",
+      "note": "British Army officer who later became Chief of the General Staff.",
+      "url": "https://en.wikipedia.org/wiki/Richard_Dannatt"
+    },
+    {
+      "year": 1955,
+      "name": "Grace Knight, English-Australian singer-songwriter",
+      "note": "English‑Australian singer‑songwriter known for jazz and pop.",
+      "url": "https://en.wikipedia.org/wiki/Grace_Knight"
+    },
+    {
+      "year": 1944,
+      "name": "Wesley Clark, American general",
+      "note": "U.S. Army general who led NATO forces in Kosovo.",
+      "url": "https://en.wikipedia.org/wiki/Wesley_Clark"
+    },
+    {
+      "year": 1946,
+      "name": "Susan Lucci, American actress",
+      "note": "Long‑running star of the soap opera \"All My Children\".",
+      "url": "https://en.wikipedia.org/wiki/Susan_Lucci"
+    },
+    {
+      "year": 1902,
+      "name": "Charan Singh, Indian lawyer and politician, 5th Prime Minister of India (died 1987)",
+      "note": "Indian lawyer and politician who served as the 5th Prime Minister of India (1979‑1980).",
+      "url": "https://en.wikipedia.org/wiki/Charan_Singh"
+    }
+  ],
+  "funFact": {
+    "text": "Van Gogh famously gave the severed ear to a prostitute, a bizarre gesture that has become a legend of his life.",
+    "url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh"
+  }
+}
