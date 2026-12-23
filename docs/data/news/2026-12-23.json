@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T20:45:22.991Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Today's headlines are dominated by conflict and security incidents around the world, alongside humanitarian crises and political tensions. In lighter news, individuals and renewable projects bring uplifting stories, while AI discussions focus on scientific impact, regulatory gaps, and safety concerns.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+        "summary": "Russian attacks in Ukraine killed at least 14 people, including a mother and two daughters, and cut power to thousands as a Christmas ceasefire looms. The incident underscores the ongoing violence ahead of the holiday pause.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+        "summary": "Protesters blocked roads to Beirut’s airport, intensifying demonstrations against plans to disarm Hezbollah. The disruption highlights rising political tension in Lebanon.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Finland says unmanned object shot down after crossing eastern border with Russia",
+        "summary": "Finland reported shooting down an unmanned aircraft or missile that crossed its eastern border near Russia, though officials did not confirm its origin. The event reflects heightened security concerns in the region.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "As famine looms, the people of the world's youngest nation are losing hope",
+        "summary": "South Sudan faces worsening drought, conflict and aid cuts, leaving many without food or healthcare. The humanitarian crisis threatens stability in the world’s youngest nation.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan"
+      },
+      {
+        "headline": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+        "summary": "Kim Jong-un urged expansion of North Korea’s nuclear arsenal for 2027 during a year‑end party meeting, signalling continued emphasis on military buildup. This raises concerns for regional security.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
+      },
+      {
+        "headline": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+        "summary": "Drone strikes on three oil tankers near Basra forced Iraq to stop oil exports, showing escalating threats to energy infrastructure. The disruption could affect global oil supply.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss"
+      }
+    ],
+    "fun": [],
+    "ai": []
+  }
+}
