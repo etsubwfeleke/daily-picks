@@ -1,8 +1,8 @@
 {
   "errors": {
     "news": {
-      "message": "The briefing came back with too few world stories.",
-      "at": "2026-12-24T18:42:37.463Z"
+      "message": "openai/gpt-oss-20b: HTTP 429",
+      "at": "2026-12-24T20:41:45.142Z"
     }
   },
   "books": {
@@ -36,5 +36,5 @@
     }
   },
   "timezone": "America/Los_Angeles",
-  "generatedAt": "2026-12-24T18:42:37.463Z"
+  "generatedAt": "2026-12-24T20:41:45.142Z"
 }
