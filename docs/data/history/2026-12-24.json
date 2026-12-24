@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-24",
+  "longDate": "24 December",
+  "generatedAt": "2026-12-24T18:42:37.463Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 2021,
+      "title": "Burmese forces massacre civilians in Kayah",
+      "story": "In December 2021, Burmese military forces killed at least 40 civilians in the Mo So massacre in Kayah State, Myanmar. The Tatmadaw, Myanmar’s combined armed forces, was responsible.",
+      "whyItMatters": "It highlights ongoing violence by the Myanmar military.",
+      "url": "https://en.wikipedia.org/wiki/Tatmadaw"
+    },
+    {
+      "year": 1979,
+      "title": "Soviet troops enter Afghanistan, 1979",
+      "story": "In December 1979 the Soviet government sent troops into Afghanistan, beginning the Soviet–Afghan War. The conflict lasted a decade and marked the start of the modern Afghan war.",
+      "whyItMatters": "It set the stage for a prolonged regional conflict.",
+      "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"
+    },
+    {
+      "year": 1968,
+      "title": "Apollo 8 orbits the Moon",
+      "story": "In December 1968 Apollo 8 carried Jim Lovell, William Anders and Frank Borman around the Moon. It was the first human spaceflight to leave Earth’s gravitational sphere and to view Earthrise.",
+      "whyItMatters": "It demonstrated humanity’s ability to travel beyond Earth orbit.",
+      "url": "https://en.wikipedia.org/wiki/Apollo_8"
+    },
+    {
+      "year": 1925,
+      "title": "Winnie‑the‑Pooh debut in newspaper",
+      "story": "On December 24, 1925, Winnie‑the‑Pooh appeared by name in a children’s story in the London Evening News. The character was created by A. A. Milne and illustrated by E. H. Shepard.",
+      "whyItMatters": "It introduced a beloved literary figure still popular today.",
+      "url": "https://en.wikipedia.org/wiki/Winnie-the-Pooh"
+    },
+    {
+      "year": 1818,
+      "title": "Silent Night first performed, 1818",
+      "story": "On December 24, 1818 the carol \"Silent Night\" by Joseph Mohr and Franz Gruber was performed for the first time in a church in Oberndorf bei Salzburg, Austria. It became a widely sung Christmas hymn.",
+      "whyItMatters": "It began one of the world’s most enduring Christmas songs.",
+      "url": "https://en.wikipedia.org/wiki/Christmas_carol"
+    }
+  ],
+  "births": [
+    {
+      "year": 1900,
+      "name": "Joey Smallwood, Canadian journalist and politician, 1st Premier of Newfoundland (died 1991)",
+      "note": "Canadian journalist and politician who became the first Premier of Newfoundland.",
+      "url": "https://en.wikipedia.org/wiki/Joey_Smallwood"
+    },
+    {
+      "year": 1943,
+      "name": "Tarja Halonen, Finnish lawyer and politician, 11th President of Finland",
+      "note": "Finnish lawyer who served as the 11th President of Finland.",
+      "url": "https://en.wikipedia.org/wiki/Tarja_Halonen"
+    },
+    {
+      "year": 1971,
+      "name": "Ricky Martin, Puerto Rican singer-songwriter and actor",
+      "note": "Puerto Rican singer‑songwriter and actor known for international pop hits.",
+      "url": "https://en.wikipedia.org/wiki/Ricky_Martin"
+    },
+    {
+      "year": 1798,
+      "name": "Adam Mickiewicz, Polish poet and playwright (died 1855)",
+      "note": "Polish poet and playwright, a major figure in Romantic literature.",
+      "url": "https://en.wikipedia.org/wiki/Adam_Mickiewicz"
+    }
+  ],
+  "funFact": {
+    "text": "The Santa tracking tradition started by accident when a typo sent children to the Continental Air Defense Command. The program has continued annually ever since.",
+    "url": "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa"
+  }
+}

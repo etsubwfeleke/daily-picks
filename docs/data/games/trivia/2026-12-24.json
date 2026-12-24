@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T18:42:37.463Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "Which book surveys the history of AI and asks how intelligent current systems really are?",
+      "choices": [
+        "The Overstory",
+        "Artificial Intelligence: A Guide for Thinking Humans",
+        "Factfulness",
+        "A Christmas Carol"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "The AI guide by Melanie Mitchell covers AI history and its limitations."
+    },
+    {
+      "question": "What was the original purpose of sashiko stitching in rural Japan?",
+      "choices": [
+        "To reinforce work clothes",
+        "To create decorative wall hangings",
+        "To mark seasonal festivals",
+        "To record family histories"
+      ],
+      "answer": 0,
+      "section": "crafts",
+      "explanation": "Sashiko began as a way to strengthen work garments."
+    },
+    {
+      "question": "Which country said it shot down an unmanned object after it crossed its eastern border near Russia?",
+      "choices": [
+        "South Sudan",
+        "Ukraine",
+        "Finland",
+        "North Korea"
+      ],
+      "answer": 2,
+      "section": "news",
+      "explanation": "Finland reported shooting down the object."
+    },
+    {
+      "question": "In what year did Apollo 8 become the first crewed spacecraft to orbit the Moon?",
+      "choices": [
+        "1972",
+        "1959",
+        "1968",
+        "1979"
+      ],
+      "answer": 2,
+      "section": "history",
+      "explanation": "Apollo 8 orbited the Moon in December 1968."
+    },
+    {
+      "question": "What Danish concept of cozy contentment is described in The Little Book of Hygge?",
+      "choices": [
+        "Lagom",
+        "Wabi‑sabi",
+        "Hygge",
+        "Gezellig"
+      ],
+      "answer": 2,
+      "section": "books",
+      "explanation": "The book explains the hygge lifestyle."
+    }
+  ]
+}
