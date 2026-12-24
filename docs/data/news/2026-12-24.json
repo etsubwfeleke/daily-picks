@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T23:31:57.119Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Today's news blends geopolitical tension with holiday disruptions and human stories of resilience. AI discussions highlight both societal impact and rapid technological shifts.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+        "summary": "Zelensky says the truce is largely holding and calm in most sectors, while Putin notes minor violations with no significant consequence. Both leaders urge an extension of the ceasefire.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "summary": "Troops near Sumy report they remain on constant combat alert and would act if Russian forces appear to be preparing an attack, despite the Christmas ceasefire.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
+        "summary": "A suicide bombing at a funeral in Pakistan's Khyber Pakhtunkhwa province killed at least 19 people, with local media warning the death toll could rise.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+        "summary": "Canadian banks address concerns over cash shortages after a cyber‑attack warning, urging customers to keep cash on hand in case of digital outages.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Belgium's king uses Christmas message to call for end to political crisis",
+        "summary": "King Philippe of Belgium calls for an end to the political crisis in his Christmas message, accusing partisan interests of overriding the common good after the prime minister's resignation.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+        "summary": "The Taliban decreed that only men may serve as polio vaccinators, ending the role of female vaccinators and prompting emotional reactions from affected women.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban"
+      }
+    ],
+    "fun": [
+      {
+        "headline": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
+        "summary": "A coder created an app that maps nearby ancient or quirky trees, encouraging users to detour and see these living landmarks.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/"
+      },
+      {
+        "headline": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+        "summary": "Eurasian otters have returned to Seoul's Han River after a 30‑year absence, marking a resurgence of the apex predator in the city.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/"
+      },
+      {
+        "headline": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+        "summary": "Three inmates on their way to work rescued a two‑year‑old, a four‑year‑old and their grandmother from a burning house, demonstrating unexpected heroism.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/"
+      }
+    ],
+    "ai": [
+      {
+        "headline": "AI is giving people an extreme case of future shock",
+        "summary": "The article discusses how AI can cause an extreme sense of future shock, illustrating personal experiences of disorientation with rapid technology change.",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+      },
+      {
+        "headline": "Why biologists sense an AI reckoning ahead",
+        "summary": "Biologists are warned of an upcoming AI reckoning, suggesting that AI will increasingly shape biological research and practice.",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+      }
+    ]
+  }
+}

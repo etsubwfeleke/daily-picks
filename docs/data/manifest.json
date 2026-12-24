@@ -1,10 +1,5 @@
 {
-  "errors": {
-    "news": {
-      "message": "openai/gpt-oss-20b: HTTP 429",
-      "at": "2026-12-24T20:41:45.142Z"
-    }
-  },
+  "errors": {},
   "books": {
     "current": "2026-12",
     "archive": [
@@ -22,8 +17,8 @@
     "updatedAt": "2026-12-21T21:01:59.440Z"
   },
   "news": {
-    "current": "2026-12-23",
-    "updatedAt": "2026-12-23T20:45:22.991Z"
+    "current": "2026-12-24",
+    "updatedAt": "2026-12-24T23:31:57.119Z"
   },
   "history": {
     "current": "2026-12-24",
@@ -36,5 +31,5 @@
     }
   },
   "timezone": "America/Los_Angeles",
-  "generatedAt": "2026-12-24T20:41:45.142Z"
+  "generatedAt": "2026-12-24T23:31:57.119Z"
 }
