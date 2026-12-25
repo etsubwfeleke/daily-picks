@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T18:41:39.156Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "Which book in today's picks explains the Danish concept of cozy contentment?",
+      "choices": [
+        "The Overstory",
+        "A Christmas Carol",
+        "The Little Book of Hygge",
+        "Artificial Intelligence: A Guide for Thinking Humans"
+      ],
+      "answer": 2,
+      "section": "books",
+      "explanation": "The Little Book of Hygge is about hygge, the Danish way to live well."
+    },
+    {
+      "question": "What was the original purpose of sashiko stitching in rural Japan?",
+      "choices": [
+        "Produce embroidered clothing for festivals",
+        "Reinforce work clothes and mend tears",
+        "Mark territorial boundaries",
+        "Create decorative wall hangings"
+      ],
+      "answer": 1,
+      "section": "crafts",
+      "explanation": "Sashiko began as functional stitching to strengthen garments and repair tears."
+    },
+    {
+      "question": "Which Ukrainian leader said the truce is largely holding?",
+      "choices": [
+        "Andriy Yermak",
+        "Vladimir Putin",
+        "Oleksiy Danilov",
+        "Volodymyr Zelensky"
+      ],
+      "answer": 3,
+      "section": "news",
+      "explanation": "Zelensky stated the ceasefire is largely holding in most sectors."
+    },
+    {
+      "question": "In what year did Tim Berners‑Lee unveil the first web browser?",
+      "choices": [
+        "1990",
+        "1991",
+        "1992",
+        "1989"
+      ],
+      "answer": 0,
+      "section": "history",
+      "explanation": "The WorldWideWeb browser debuted in 1990."
+    },
+    {
+      "question": "Which novel links several strangers’ lives to trees across different eras?",
+      "choices": [
+        "A Christmas Carol",
+        "Artificial Intelligence: A Guide for Thinking Humans",
+        "The Overstory",
+        "Factfulness"
+      ],
+      "answer": 2,
+      "section": "books",
+      "explanation": "The Overstory weaves together characters who encounter trees."
+    }
+  ]
+}

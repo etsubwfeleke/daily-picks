@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-25",
+  "longDate": "25 December",
+  "generatedAt": "2026-12-25T18:41:39.156Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 1991,
+      "title": "Gorbachev Resigns Soviet Presidency",
+      "story": "Mikhail Gorbachev announced his resignation as President of the Soviet Union during a nationally televised speech. The speech marked the end of the Soviet leadership.",
+      "whyItMatters": "His resignation paved the way for the dissolution of the USSR.",
+      "url": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev"
+    },
+    {
+      "year": 1990,
+      "title": "WorldWideWeb Browser Debuts Online",
+      "story": "Tim Berners-Lee unveiled WorldWideWeb, the first web browser that also served as a WYSIWYG HTML editor. This invention opened the modern Internet to public use.",
+      "whyItMatters": "It laid the foundation for the worldwide web we use today.",
+      "url": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+    },
+    {
+      "year": 1989,
+      "title": "Romanian Leaders Executed After Revolution",
+      "story": "During the Romanian Revolution, dictator Nicolae Ceaușescu and his wife Elena were condemned to death and executed. Their execution ended the communist regime.",
+      "whyItMatters": "It marked the abrupt fall of Romania's communist government.",
+      "url": "https://en.wikipedia.org/wiki/Romanian_revolution"
+    },
+    {
+      "year": 1809,
+      "title": "First Successful Ovarian Tumor Surgery",
+      "story": "Ephraim McDowell performed the world’s first successful removal of an ovarian tumor. The operation demonstrated that major abdominal surgery could be done safely.",
+      "whyItMatters": "It opened the field of modern abdominal surgery.",
+      "url": "https://en.wikipedia.org/wiki/Ephraim_McDowell"
+    },
+    {
+      "year": 1758,
+      "title": "Halley's Comet Observed as Predicted",
+      "story": "Johann Georg Palitzsch observed a comet in 1758 that matched Edmond Halley’s earlier prediction. The comet later became known as Halley’s Comet.",
+      "whyItMatters": "It confirmed the predictive power of astronomy.",
+      "url": "https://en.wikipedia.org/wiki/Edmond_Halley"
+    }
+  ],
+  "births": [
+    {
+      "year": 1642,
+      "name": "Isaac Newton, English physicist and mathematician (died 1727)",
+      "note": "English physicist and mathematician who formulated the laws of motion and universal gravitation.",
+      "url": "https://en.wikipedia.org/wiki/Isaac_Newton"
+    },
+    {
+      "year": 1942,
+      "name": "Enrique Morente, Spanish singer-songwriter (died 2010)",
+      "note": "Spanish singer‑songwriter known for flamenco innovations.",
+      "url": "https://en.wikipedia.org/wiki/Enrique_Morente"
+    },
+    {
+      "year": 1946,
+      "name": "Jimmy Buffett, American singer-songwriter, guitarist, producer, and actor (died 2023)",
+      "note": "American singer‑songwriter famous for tropical rock music.",
+      "url": "https://en.wikipedia.org/wiki/Jimmy_Buffett"
+    },
+    {
+      "year": 1924,
+      "name": "Atal Bihari Vajpayee, Indian poet and politician, 10th Prime Minister of India (died 2018)",
+      "note": "Indian poet and politician who served as the 10th Prime Minister of India.",
+      "url": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee"
+    },
+    {
+      "year": 1958,
+      "name": "Rickey Henderson, American baseball player and coach (died 2024)",
+      "note": "American baseball player celebrated for his record‑setting base‑stealing.",
+      "url": "https://en.wikipedia.org/wiki/Rickey_Henderson"
+    }
+  ],
+  "funFact": {
+    "text": "The comet Palitzsch saw was predicted 53 years earlier, showing early success of long‑term astronomical forecasting.",
+    "url": "https://en.wikipedia.org/wiki/Edmond_Halley"
+  }
+}

@@ -1,5 +1,10 @@
 {
-  "errors": {},
+  "errors": {
+    "news": {
+      "message": "The briefing came back with too few world stories.",
+      "at": "2026-12-25T18:41:39.156Z"
+    }
+  },
   "books": {
     "current": "2026-12",
     "archive": [
@@ -21,15 +26,15 @@
     "updatedAt": "2026-12-24T23:31:57.119Z"
   },
   "history": {
-    "current": "2026-12-24",
-    "updatedAt": "2026-12-24T18:42:37.463Z"
+    "current": "2026-12-25",
+    "updatedAt": "2026-12-25T18:41:39.156Z"
   },
   "games": {
     "trivia": {
-      "current": "2026-12-24",
-      "updatedAt": "2026-12-24T18:42:37.463Z"
+      "current": "2026-12-25",
+      "updatedAt": "2026-12-25T18:41:39.156Z"
     }
   },
   "timezone": "America/Los_Angeles",
-  "generatedAt": "2026-12-24T23:31:57.119Z"
+  "generatedAt": "2026-12-25T18:41:39.156Z"
 }
