@@ -17,19 +17,19 @@
     "updatedAt": "2026-12-21T21:01:59.440Z"
   },
   "news": {
-    "current": "2026-12-25",
-    "updatedAt": "2026-12-25T20:37:33.416Z"
+    "current": "2026-12-26",
+    "updatedAt": "2026-12-26T17:39:03.577Z"
   },
   "history": {
-    "current": "2026-12-25",
-    "updatedAt": "2026-12-25T18:41:39.156Z"
+    "current": "2026-12-26",
+    "updatedAt": "2026-12-26T17:39:03.577Z"
   },
   "games": {
     "trivia": {
-      "current": "2026-12-25",
-      "updatedAt": "2026-12-25T18:41:39.156Z"
+      "current": "2026-12-26",
+      "updatedAt": "2026-12-26T17:39:03.577Z"
     }
   },
   "timezone": "America/Los_Angeles",
-  "generatedAt": "2026-12-25T20:37:33.416Z"
+  "generatedAt": "2026-12-26T17:39:03.577Z"
 }

@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T17:39:03.577Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "Which book surveys the history of AI and asks how intelligent current systems really are?",
+      "choices": [
+        "The Overstory",
+        "Factfulness: Ten Reasons We're Wrong About the World—and Why Things Are Better Than You Think",
+        "Artificial Intelligence: A Guide for Thinking Humans",
+        "A Christmas Carol"
+      ],
+      "answer": 2,
+      "section": "books",
+      "explanation": "The description of Mitchell's book matches that summary."
+    },
+    {
+      "question": "What is the core stitch used in sashiko stitching?",
+      "choices": [
+        "French knot",
+        "Running stitch called \"basic sashiko\"",
+        "Backstitch",
+        "Cross stitch"
+      ],
+      "answer": 1,
+      "section": "crafts",
+      "explanation": "The material states the running stitch is the core stitch."
+    },
+    {
+      "question": "Which cultural item did UNESCO inscribe on the world heritage list?",
+      "choices": [
+        "Japanese tea ceremony",
+        "Indian Taj Mahal",
+        "Ka'ak al‑Quds, Jerusalem’s sesame bread",
+        "Mexican Day of the Dead altar"
+      ],
+      "answer": 2,
+      "section": "news",
+      "explanation": "UNESCO added Jerusalem’s iconic sesame bread, ka'ak al‑Quds."
+    },
+    {
+      "question": "Which nation became the first UN member to formally recognise Somaliland’s independence on 26 December 2025?",
+      "choices": [
+        "France",
+        "Israel",
+        "United States",
+        "United Kingdom"
+      ],
+      "answer": 1,
+      "section": "history",
+      "explanation": "The 2025 entry notes Israel made that recognition."
+    },
+    {
+      "question": "What overall argument does Factfulness make about global trends?",
+      "choices": [
+        "Population growth will soon reverse",
+        "The world is getting worse despite data",
+        "Data shows steady improvement in many areas",
+        "Technology is the sole driver of change"
+      ],
+      "answer": 2,
+      "section": "books",
+      "explanation": "Factfulness argues the world is improving in many respects."
+    }
+  ]
+}

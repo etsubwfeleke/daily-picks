@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-26",
+  "longDate": "26 December",
+  "generatedAt": "2026-12-26T17:39:03.577Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 2025,
+      "title": "Israel recognises Somaliland as state",
+      "story": "On 26 December 2025 Israel became the first UN member to formally recognise Somaliland's independence. The move marked a significant diplomatic shift for the self‑declared republic, which has sought international recognition since 1991.",
+      "whyItMatters": "It could encourage other nations to consider formal ties with Somaliland.",
+      "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations"
+    },
+    {
+      "year": 1898,
+      "title": "Radium discovered by Pierre and Marie",
+      "story": "At the French Academy of Sciences in 1898 Pierre and Marie Curie announced the discovery of a new element they named radium. Their work opened the field of radioactivity and led to medical and scientific advances.",
+      "whyItMatters": "Radium's discovery paved the way for modern nuclear science.",
+      "url": "https://en.wikipedia.org/wiki/French_Academy_of_Sciences"
+    },
+    {
+      "year": 1871,
+      "title": "Thespis premieres, first Gilbert and Sullivan opera",
+      "story": "Thespis opened at the Gaiety Theatre in London in 1871, marking the first collaboration between W. S. Gilbert and Arthur Sullivan. Though the opera itself is lost, it set the stage for their later famous works.",
+      "whyItMatters": "It launched the partnership that shaped English comic opera.",
+      "url": "https://en.wikipedia.org/wiki/Thespis_(opera)"
+    },
+    {
+      "year": 1946,
+      "title": "Bugsy Siegel opens Flamingo casino",
+      "story": "In 1946 Bugsy Siegel opened The Flamingo Hotel & Casino in Las Vegas. The venue became the oldest casino still operating on the Strip and helped establish Las Vegas as an entertainment hub.",
+      "whyItMatters": "The Flamingo demonstrated how organized crime could develop legitimate hospitality enterprises.",
+      "url": "https://en.wikipedia.org/wiki/Bugsy_Siegel"
+    },
+    {
+      "year": 1776,
+      "title": "Washington crosses Delaware for Trenton attack",
+      "story": "On the night of 25–26 December 1776 George Washington led his troops across the icy Delaware River. The surprise attack on Hessian forces at Trenton turned the Revolutionary War’s fortunes.",
+      "whyItMatters": "The victory boosted American morale and secured crucial support.",
+      "url": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
+    }
+  ],
+  "births": [
+    {
+      "year": 1940,
+      "name": "Edward C. Prescott, American economist and academic, Nobel Prize laureate (died 2022)",
+      "note": "American economist and Nobel laureate in economics.",
+      "url": "https://en.wikipedia.org/wiki/Edward_C._Prescott"
+    },
+    {
+      "year": 1904,
+      "name": "Alejo Carpentier, Swiss-Cuban musicologist and author (died 1980)",
+      "note": "Cuban novelist and musicologist known for magical realism.",
+      "url": "https://en.wikipedia.org/wiki/Alejo_Carpentier"
+    },
+    {
+      "year": 1891,
+      "name": "Henry Miller, American author and painter (died 1980)",
+      "note": "American author famous for controversial novels like Tropic of Cancer.",
+      "url": "https://en.wikipedia.org/wiki/Henry_Miller"
+    },
+    {
+      "year": 1954,
+      "name": "Ozzie Smith, American baseball player and sportscaster",
+      "note": "Hall of Fame baseball shortstop celebrated for defensive brilliance.",
+      "url": "https://en.wikipedia.org/wiki/Ozzie_Smith"
+    },
+    {
+      "year": 1979,
+      "name": "Chris Daughtry, American singer-songwriter and guitarist",
+      "note": "American singer‑songwriter who rose to fame on American Idol.",
+      "url": "https://en.wikipedia.org/wiki/Chris_Daughtry"
+    }
+  ],
+  "funFact": {
+    "text": "The earliest recorded staging of Shakespeare’s King Lear took place before King James I, showing the play was performed only a year after it was written.",
+    "url": "https://en.wikipedia.org/wiki/King_Lear"
+  }
+}
