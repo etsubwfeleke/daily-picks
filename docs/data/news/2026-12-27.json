@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T18:00:37.272Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Conflict and climate dominate the headlines, with violence in the Middle East and extreme weather events shaping the news. Meanwhile, discoveries, community acts and AI debates provide a mix of curiosity and concern.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Funeral held for Hezbollah commander killed in Israeli strike",
+        "summary": "Funeral held for Hezbollah commander killed in Israeli strike. It shows heightened Israeli‑Hezbollah tension after the prime minister's recent appointment.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+        "summary": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention. The comment hints at possible US military considerations toward Cuba.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "El Niño-linked heatwave in Bolivia kills 13, president says",
+        "summary": "El Niño‑linked heatwave in Bolivia kills 13, president says. Extreme temperatures underscore climate risks in the region.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+        "summary": "Record Himalayan snow and rain raises threat of avalanches and landslides. Experts link heavier precipitation to El Niño, raising disaster concerns.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+        "summary": "More than 20 killed in crush at Cameroon stadium before Tiakola concert. The tragedy highlights safety failures at large public events.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "fun": [],
+    "ai": []
+  }
+}

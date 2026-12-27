@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-27",
+  "longDate": "27 December",
+  "generatedAt": "2026-12-27T18:00:37.272Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 537,
+      "title": "Hagia Sophia inaugurated in Constantinople",
+      "story": "The rebuilt Hagia Sophia was inaugurated in Constantinople. It was originally constructed as a church. Later it served as a mosque and now a museum.",
+      "whyItMatters": "It reflects the city's layered religious history.",
+      "url": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+    },
+    {
+      "year": 1521,
+      "title": "Wittenberg unrest ends after Luther freed",
+      "story": "Unrest in Wittenberg followed the arrival of the Zwickau prophets. The disturbance was quelled after Martin Luther was released from custody. This event marked a turning point in the Reformation.",
+      "whyItMatters": "It shows how religious dissent was managed in early Reformation Germany.",
+      "url": "https://en.wikipedia.org/wiki/Wittenberg"
+    },
+    {
+      "year": 1831,
+      "title": "HMS Beagle sets sail for South America",
+      "story": "HMS Beagle left Plymouth for a voyage to South America. The journey later allowed Charles Darwin to develop his ideas as a naturalist. It became a cornerstone of evolutionary science.",
+      "whyItMatters": "It set the stage for Darwin’s theory of evolution.",
+      "url": "https://en.wikipedia.org/wiki/HMS_Beagle"
+    },
+    {
+      "year": 1932,
+      "title": "Radio City Music Hall opens grandly",
+      "story": "New York City's Radio City Music Hall opened with the world’s largest auditorium at the time. It quickly became a premier entertainment venue. Its design showcased Art Deco grandeur.",
+      "whyItMatters": "It marked a milestone in American cultural and architectural history.",
+      "url": "https://en.wikipedia.org/wiki/Radio_City_Music_Hall"
+    },
+    {
+      "year": 1979,
+      "title": "Soviet troops seize Tajbeg Palace",
+      "story": "Soviet troops stormed Tajbeg Palace outside Kabul, killing President Hafizullah Amin and about 200 others. This action marked the start of the Soviet–Afghan War. It signaled a new phase of Cold‑War conflict.",
+      "whyItMatters": "It sparked a decade‑long war that reshaped Afghan and global politics.",
+      "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"
+    }
+  ],
+  "births": [
+    {
+      "year": 1901,
+      "name": "Marlene Dietrich, German-American actress and singer (died 1992)",
+      "note": "German‑American actress and singer known for her glamorous screen presence.",
+      "url": "https://en.wikipedia.org/wiki/Marlene_Dietrich"
+    },
+    {
+      "year": 1948,
+      "name": "Gérard Depardieu, French-Russian actor",
+      "note": "French actor celebrated for a prolific film career.",
+      "url": "https://en.wikipedia.org/wiki/G%C3%A9rard_Depardieu"
+    },
+    {
+      "year": 1822,
+      "name": "Louis Pasteur, French chemist and microbiologist (died 1895)",
+      "note": "French chemist and microbiologist who pioneered vaccination.",
+      "url": "https://en.wikipedia.org/wiki/Louis_Pasteur"
+    },
+    {
+      "year": 1965,
+      "name": "Salman Khan, Indian film actor and producer",
+      "note": "Indian film actor and producer popular in Bollywood.",
+      "url": "https://en.wikipedia.org/wiki/Salman_Khan"
+    },
+    {
+      "year": 1941,
+      "name": "Nolan Richardson, American basketball player and coach",
+      "note": "American basketball coach who led Arkansas to a national championship.",
+      "url": "https://en.wikipedia.org/wiki/Nolan_Richardson"
+    }
+  ],
+  "funFact": {
+    "text": "Hōshō was the world’s first aircraft carrier built specifically for that purpose, a pioneering step in naval aviation.",
+    "url": "https://en.wikipedia.org/wiki/Imperial_Japanese_Navy"
+  }
+}

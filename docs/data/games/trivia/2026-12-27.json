@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T18:00:37.272Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "Which book in today’s picks explains the Danish concept of cozy contentment?",
+      "choices": [
+        "Factfulness",
+        "The Little Book of Hygge: The Danish Way to Live Well",
+        "Artificial Intelligence: A Guide for Thinking Humans",
+        "The Overstory"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "The hygge guide is The Little Book of Hygge."
+    },
+    {
+      "question": "What is the core stitch called in sashiko stitching?",
+      "choices": [
+        "running stitch",
+        "backstitch",
+        "cross stitch",
+        "satin stitch"
+      ],
+      "answer": 0,
+      "section": "crafts",
+      "explanation": "The basic sashiko stitch is the running stitch."
+    },
+    {
+      "question": "Which nation reported an El Niño‑linked heatwave that killed 13 people?",
+      "choices": [
+        "Bolivia",
+        "Cuba",
+        "Cameroon",
+        "Israel"
+      ],
+      "answer": 0,
+      "section": "news",
+      "explanation": "Bolivia’s president said the heatwave caused 13 deaths."
+    },
+    {
+      "question": "In which year was the Hagia Sophia inaugurated in Constantinople?",
+      "choices": [
+        "1932",
+        "537",
+        "1521",
+        "1979"
+      ],
+      "answer": 1,
+      "section": "history",
+      "explanation": "Hagia Sophia was inaugurated in 537."
+    },
+    {
+      "question": "Who wrote the AI overview that questions how intelligent current systems are?",
+      "choices": [
+        "Hans Rosling",
+        "Melanie Mitchell",
+        "Charles Dickens",
+        "Richard Powers"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "Melanie Mitchell authored Artificial Intelligence: A Guide for Thinking Humans."
+    }
+  ]
+}
