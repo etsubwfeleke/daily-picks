@@ -1,5 +1,10 @@
 {
-  "errors": {},
+  "errors": {
+    "news": {
+      "message": "openai/gpt-oss-20b: HTTP 400 {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n",
+      "at": "2026-12-28T22:22:25.782Z"
+    }
+  },
   "books": {
     "current": "2026-12",
     "archive": [
@@ -8,28 +13,29 @@
     "updatedAt": "2026-12-10T05:07:25.340Z"
   },
   "crafts": {
-    "current": "2026-W52",
+    "current": "2026-W53",
     "archive": [
+      "2026-W53",
       "2026-W52",
       "2026-W51",
       "2026-W50"
     ],
-    "updatedAt": "2026-12-21T21:01:59.440Z"
+    "updatedAt": "2026-12-28T22:22:25.782Z"
   },
   "news": {
     "current": "2026-12-27",
     "updatedAt": "2026-12-27T18:00:37.272Z"
   },
   "history": {
-    "current": "2026-12-27",
-    "updatedAt": "2026-12-27T18:00:37.272Z"
+    "current": "2026-12-28",
+    "updatedAt": "2026-12-28T22:22:25.782Z"
   },
   "games": {
     "trivia": {
-      "current": "2026-12-27",
-      "updatedAt": "2026-12-27T18:00:37.272Z"
+      "current": "2026-12-28",
+      "updatedAt": "2026-12-28T22:22:25.782Z"
     }
   },
   "timezone": "America/Los_Angeles",
-  "generatedAt": "2026-12-27T18:00:37.272Z"
+  "generatedAt": "2026-12-28T22:22:25.782Z"
 }

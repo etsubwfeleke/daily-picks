@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-28",
+  "longDate": "28 December",
+  "generatedAt": "2026-12-28T22:22:25.782Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 2018,
+      "title": "Netflix launches interactive film",
+      "story": "Netflix released 'Black Mirror: Bandersnatch', its first interactive content for adults. Viewers could choose the storyline, creating a new kind of viewing experience.",
+      "whyItMatters": "It showed how streaming platforms can innovate narrative formats.",
+      "url": "https://en.wikipedia.org/wiki/Netflix"
+    },
+    {
+      "year": 1967,
+      "title": "First woman NYSE seat holder",
+      "story": "Muriel Siebert became the first woman to own a seat on the New York Stock Exchange. Her breakthrough opened the doors for women in finance.",
+      "whyItMatters": "It marked a significant step toward gender equality in the financial sector.",
+      "url": "https://en.wikipedia.org/wiki/Muriel_Siebert"
+    },
+    {
+      "year": 1918,
+      "title": "First woman elected to UK Parliament",
+      "story": "Constance Markievicz was elected to the House of Commons in the 1918 Irish general election, becoming the first female MP. She chose not to take her seat, aligning with Sinn Féin's abstentionist policy.",
+      "whyItMatters": "Her election highlighted women's growing political participation after World War I.",
+      "url": "https://en.wikipedia.org/wiki/1918_United_Kingdom_general_election_in_Ireland"
+    },
+    {
+      "year": 1908,
+      "title": "Messina earthquake devastates Italy",
+      "story": "A magnitude 7.1 earthquake struck near Messina on 28 December 1908, followed by a tsunami. The disaster killed at least 75,000 people in southern Italy.",
+      "whyItMatters": "It remains one of the deadliest earthquakes in European history.",
+      "url": "https://en.wikipedia.org/wiki/1908_Messina_earthquake"
+    },
+    {
+      "year": 1907,
+      "title": "Last sighting of extinct huia",
+      "story": "The final confirmed observation of the huia, a unique New Zealand wattlebird, occurred in the Tararua Range. The species later became extinct, symbolizing the impact of habitat loss.",
+      "whyItMatters": "It serves as a reminder of the irreversible loss of biodiversity.",
+      "url": "https://en.wikipedia.org/wiki/Huia"
+    }
+  ],
+  "births": [
+    {
+      "year": 1903,
+      "name": "John von Neumann, Hungarian-American mathematician and physicist (died 1957)",
+      "note": "Hungarian‑American mathematician and physicist who contributed to computer science and game theory.",
+      "url": "https://en.wikipedia.org/wiki/John_von_Neumann"
+    },
+    {
+      "year": 1978,
+      "name": "John Legend, American singer-songwriter, pianist, and actor",
+      "note": "American singer‑songwriter, pianist and actor known for soulful R&B hits.",
+      "url": "https://en.wikipedia.org/wiki/John_Legend"
+    },
+    {
+      "year": 1954,
+      "name": "Denzel Washington, American actor, director, and producer",
+      "note": "Acclaimed American actor, director and producer with multiple Oscar awards.",
+      "url": "https://en.wikipedia.org/wiki/Denzel_Washington"
+    },
+    {
+      "year": 1934,
+      "name": "Maggie Smith, English actress (died 2024)",
+      "note": "Renowned English actress celebrated for stage, film and television roles.",
+      "url": "https://en.wikipedia.org/wiki/Maggie_Smith"
+    }
+  ],
+  "funFact": {
+    "text": "The huia was the only bird known to have a sexually dimorphic bill, with males and females having different shapes.",
+    "url": "https://en.wikipedia.org/wiki/Huia"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "weekId": "2026-W53",
+  "weekStart": "2026-12-28",
+  "generatedAt": "2026-12-28T22:22:25.782Z",
+  "model": "openai/gpt-oss-120b",
+  "name": "Air-dry Clay Modeling",
+  "intro": "Air-dry clay lets you shape objects that harden without a kiln. It feels satisfying to watch a soft lump become solid.",
+  "overview": "You press, roll, and sculpt the clay by hand. A simple coaster or small bowl can finish in a day. Starter kits cost around $20, and you only need a few basic tools. The finished piece can be painted and sealed.",
+  "supplies": [
+    "Air-dry clay (about 1 lb)",
+    "Rolling pin",
+    "Clay shaping tools or old toothbrush",
+    "Utility knife or craft blade",
+    "Smooth work surface (board or tile)",
+    "Acrylic paint set",
+    "Clear sealant (spray or brush-on)"
+  ],
+  "lessons": [
+    {
+      "day": "Monday",
+      "topic": "History and origins",
+      "title": "History and origins",
+      "body": "Air-dry clay traces its roots to ancient earthenware that hardened by drying. Modern commercial versions appeared in the mid-20th century for schools and hobbyists. The material is a mixture of natural clay and binders that cure at room temperature. It gave artists a low-tech way to model without firing. Today it is popular for home décor and simple sculptures."
+    },
+    {
+      "day": "Tuesday",
+      "topic": "Tools and materials",
+      "title": "Tools and materials",
+      "body": "The basic tool set includes a rolling pin, a small knife, and a set of shaping tools. A smooth, non-porous surface works best as a work board. You may also use a damp sponge to smooth edges. Optional sandpaper helps refine details after drying. Acrylic paint and a clear sealant finish the piece."
+    },
+    {
+      "day": "Wednesday",
+      "topic": "Basic techniques",
+      "title": "Basic techniques",
+      "body": "Start by kneading a small piece of clay until it is pliable. Roll it into a flat sheet about a quarter inch thick with the rolling pin. Cut a shape with the knife or use your fingers to form a bowl by pressing the center upward. Smooth seams with a wet fingertip. Let the piece dry flat for 24 hours before handling."
+    },
+    {
+      "day": "Thursday",
+      "topic": "Artists and traditions",
+      "title": "Artists and traditions",
+      "body": "Many craft educators use air-dry clay for classroom projects. Folk artists in some regions create ritual figurines with it. Contemporary makers blend the material with mixed-media installations. The craft has a small but active online community sharing patterns. Exhibitions occasionally feature large-scale air-dry clay sculptures."
+    },
+    {
+      "day": "Friday",
+      "topic": "A beginner project",
+      "title": "A beginner project",
+      "body": "Make a simple coaster set. Roll a slab, cut four circles about three inches in diameter, and press a small imprint with the back of a spoon. Smooth the edges and let dry overnight. Paint a base color, add a pattern, and seal with matte varnish. The set is ready to use after another few hours."
+    },
+    {
+      "day": "Saturday",
+      "topic": "Tips, mistakes, and fun facts",
+      "title": "Tips, mistakes, and fun facts",
+      "body": "Work in small batches; the clay can dry out in your hands. If cracks appear, lightly mist the surface and smooth with a sponge. Over-wetting can make the piece sag, so balance moisture. Air-dry clay was originally formulated for children’s art classes. Some brands claim they are non-toxic and biodegradable."
+    },
+    {
+      "day": "Sunday",
+      "topic": "Inspiration and modern trends",
+      "title": "Inspiration and modern trends",
+      "body": "Designers now combine air-dry clay with 3D-printed molds for intricate shapes. Instagram feeds showcase miniature food and botanical models made from the medium. DIY home décor like wall panels and lamp shades are gaining popularity. Workshops often focus on sustainable, locally sourced clay. Keep experimenting with texture and color to find your voice."
+    }
+  ]
+}

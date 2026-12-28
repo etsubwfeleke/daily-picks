@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T22:22:25.782Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "What does Melanie Mitchell explore regarding artificial intelligence in her book?",
+      "choices": [
+        "The history of computer hardware",
+        "How intelligent current systems really are and where they tend to fail",
+        "Future applications in space travel",
+        "How to build a humanoid robot"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "The book surveys AI history and questions the intelligence and limits of current systems."
+    },
+    {
+      "question": "When did modern commercial air‑dry clay become available for schools and hobbyists?",
+      "choices": [
+        "Early 21st century",
+        "Mid‑20th century",
+        "Ancient times",
+        "Late 19th century"
+      ],
+      "answer": 1,
+      "section": "crafts",
+      "explanation": "Commercial versions appeared in the mid‑20th century, offering a low‑tech modeling material."
+    },
+    {
+      "question": "Which recent event highlighted heightened Israeli‑Hezbollah tension?",
+      "choices": [
+        "Funeral for a Hezbollah commander killed in an Israeli strike",
+        "Record Himalayan snow and rain",
+        "El Niño‑linked heatwave in Bolivia",
+        "US ambassador’s remarks on Cuba’s regime"
+      ],
+      "answer": 0,
+      "section": "news",
+      "explanation": "The funeral underscored the rising tension after the Israeli strike."
+    },
+    {
+      "question": "Who became the first woman to own a seat on the New York Stock Exchange in 1967?",
+      "choices": [
+        "John von Neumann",
+        "Muriel Siebert",
+        "Maggie Smith",
+        "Constance Markievicz"
+      ],
+      "answer": 1,
+      "section": "history",
+      "explanation": "Muriel Siebert broke the gender barrier on the NYSE that year."
+    },
+    {
+      "question": "What central claim does \"Factfulness\" make about global trends?",
+      "choices": [
+        "Optimism is misplaced in modern discourse",
+        "The world is improving despite frequent doom headlines",
+        "Data on poverty is too unreliable to draw conclusions",
+        "The world is deteriorating faster than expected"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "Rosling argues that many indicators show progress, countering common pessimism."
+    }
+  ]
+}
