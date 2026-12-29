@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-29",
+  "longDate": "29 December",
+  "generatedAt": "2026-12-29T19:54:32.547Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 1860,
+      "title": "Royal Navy launches HMS Warrior",
+      "story": "The British Royal Navy launched HMS Warrior to counter France's ironclad Gloire. It was the world’s first iron‑hulled, armored warship, marking a revolution in naval design.",
+      "whyItMatters": "It ushered in the era of modern steel warships.",
+      "url": "https://en.wikipedia.org/wiki/French_Navy"
+    },
+    {
+      "year": 1913,
+      "title": "DeMille begins filming The Squaw Man",
+      "story": "Cecil B. DeMille started shooting The Squaw Man, Hollywood’s first feature-length film. The production introduced new storytelling techniques and helped establish Los Angeles as a film center.",
+      "whyItMatters": "It laid groundwork for the American feature film industry.",
+      "url": "https://en.wikipedia.org/wiki/Cecil_B._DeMille"
+    },
+    {
+      "year": 1940,
+      "title": "Luftwaffe launches London night bombing",
+      "story": "The Luftwaffe began a massive night raid on London, part of the Blitz. The attack caused widespread fires and civilian casualties, later called the Second Great Fire of London.",
+      "whyItMatters": "It intensified the British home front’s resolve during WWII.",
+      "url": "https://en.wikipedia.org/wiki/World_War_II"
+    },
+    {
+      "year": 1959,
+      "title": "Feynman proposes nanotech vision",
+      "story": "Richard Feynman delivered his talk “There’s Plenty of Room at the Bottom” at Caltech. He suggested manipulating matter atom by atom, foreshadowing the field of nanotechnology.",
+      "whyItMatters": "His ideas seeded a whole new scientific discipline.",
+      "url": "https://en.wikipedia.org/wiki/Richard_Feynman"
+    },
+    {
+      "year": 2023,
+      "title": "South Africa sues Israel at ICJ",
+      "story": "South Africa filed a genocide case against Israel at the International Court of Justice over actions in Gaza. The move highlighted the use of international law to address alleged mass atrocities.",
+      "whyItMatters": "It underscores the growing role of courts in global human‑rights disputes.",
+      "url": "https://en.wikipedia.org/wiki/South_Africa"
+    }
+  ],
+  "births": [
+    {
+      "year": 1809,
+      "name": "William Ewart Gladstone, English lawyer and politician, Prime Minister of the United Kingdom (died 1898)",
+      "note": "British statesman who served four times as Prime Minister.",
+      "url": "https://en.wikipedia.org/wiki/William_Ewart_Gladstone"
+    },
+    {
+      "year": 1844,
+      "name": "Womesh Chunder Bonnerjee, Indian barrister and first president of Indian National Congress (died 1906)",
+      "note": "Indian lawyer and first president of the Indian National Congress.",
+      "url": "https://en.wikipedia.org/wiki/Womesh_Chunder_Bonnerjee"
+    },
+    {
+      "year": 1911,
+      "name": "Klaus Fuchs, German physicist and spy (died 1988)",
+      "note": "German physicist who passed atomic secrets to the Soviet Union.",
+      "url": "https://en.wikipedia.org/wiki/Klaus_Fuchs"
+    },
+    {
+      "year": 1959,
+      "name": "Paula Poundstone, American comedian and author",
+      "note": "American stand‑up comedian and author known for her observational humor.",
+      "url": "https://en.wikipedia.org/wiki/Paula_Poundstone"
+    },
+    {
+      "year": 1967,
+      "name": "Lilly Wachowski, American director, screenwriter and producer",
+      "note": "American filmmaker who co‑directed The Matrix series.",
+      "url": "https://en.wikipedia.org/wiki/The_Wachowskis"
+    }
+  ],
+  "funFact": {
+    "text": "He imagined building machines at the atomic scale, a vision that later became nanotechnology.",
+    "url": "https://en.wikipedia.org/wiki/Richard_Feynman"
+  }
+}

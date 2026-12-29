@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T19:54:32.547Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "Which book discusses the Danish concept of hygge?",
+      "choices": [
+        "Artificial Intelligence: A Guide for Thinking Humans",
+        "The Little Book of Hygge: The Danish Way to Live Well",
+        "Factfulness: Ten Reasons We're Wrong About the World—and Why Things Are Better Than You Think",
+        "The Overstory"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "The hygge guide explains the Danish lifestyle."
+    },
+    {
+      "question": "Which item is not listed as a basic tool for air‑dry clay modeling?",
+      "choices": [
+        "Small knife",
+        "Rolling pin",
+        "Paintbrush",
+        "Sandpaper"
+      ],
+      "answer": 2,
+      "section": "crafts",
+      "explanation": "Paintbrush is used after drying, not part of the basic set."
+    },
+    {
+      "question": "Who said they would not sign the bill limiting AI chip exports?",
+      "choices": [
+        "Donald Trump",
+        "Joe Biden",
+        "Nancy Pelosi",
+        "Kamala Harris"
+      ],
+      "answer": 0,
+      "section": "news",
+      "explanation": "Trump stated the bill would harm US‑China relations."
+    },
+    {
+      "question": "Why was HMS Warrior launched by the Royal Navy in 1860?",
+      "choices": [
+        "To explore the Arctic",
+        "To counter France's ironclad Gloire",
+        "To serve as a hospital ship",
+        "To transport troops to India"
+      ],
+      "answer": 1,
+      "section": "history",
+      "explanation": "It was built to match France's new ironclad."
+    },
+    {
+      "question": "Which news headline mentions 'future shock' caused by AI?",
+      "choices": [
+        "The AI race to where?",
+        "US AI regulations, from principles to (a lack of) actions",
+        "AI is giving people an extreme case of future shock",
+        "The year AI broke our faith in the written world"
+      ],
+      "answer": 2,
+      "section": "news",
+      "explanation": "That headline directly references future shock."
+    }
+  ]
+}
