@@ -2,7 +2,7 @@
   "errors": {
     "news": {
       "message": "openai/gpt-oss-20b: HTTP 400 {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n",
-      "at": "2026-12-28T22:22:25.782Z"
+      "at": "2026-12-29T00:13:42.741Z"
     }
   },
   "books": {
@@ -37,5 +37,5 @@
     }
   },
   "timezone": "America/Los_Angeles",
-  "generatedAt": "2026-12-28T22:22:25.782Z"
+  "generatedAt": "2026-12-29T00:13:42.741Z"
 }
