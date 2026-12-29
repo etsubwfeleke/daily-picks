@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-29T02:29:18.016Z",
+  "model": "openai/gpt-oss-20b",
+  "overview": "The day is dominated by geopolitical tensions and tech concerns. A mix of safety incidents and AI reflections rounds out the headlines.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+        "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "summary": "Donald Trump said the bill would damage the US relationship with China, but he would still allow it to move forward without his signature.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+        "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
+        "summary": "Berlin is looking to prevent fireworks accidents by calling for a ban and launching a hospital program.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents"
+      },
+      {
+        "headline": "Cuba vows defiance after U.S. military strikes",
+        "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offense.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes"
+      },
+      {
+        "headline": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+        "summary": "UN chief warns of \"devastating consequences\" if Sudan, Ethiopia and regional powers fail to end hostilities.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+      }
+    ],
+    "fun": [
+      {
+        "headline": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
+        "summary": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient’s radiation.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/"
+      },
+      {
+        "headline": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+        "summary": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunte.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/"
+      },
+      {
+        "headline": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
+        "summary": "The motorist saved a woman and her dog from an impending coyote attack in a suburb.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/"
+      },
+      {
+        "headline": "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
+        "summary": "Ed Cerni, 99, just fulfilled a goal decades in the making, becoming UCF’s oldest graduate.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/"
+      }
+    ],
+    "ai": [
+      {
+        "headline": "AI is giving people an extreme case of future shock",
+        "summary": "The article discusses how AI is causing future shock in society.",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+      },
+      {
+        "headline": "The AI race to where?",
+        "summary": "The piece comments on the pace of the AI race and concerns about not keeping up.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+      },
+      {
+        "headline": "The year AI broke our faith in the written world",
+        "summary": "AI writing is everywhere, appearing on fanfiction sites and newspaper opinion pages.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+      },
+      {
+        "headline": "US AI regulations, from principles to (a lack of) actions",
+        "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
+      }
+    ]
+  }
+}
