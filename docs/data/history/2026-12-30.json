@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-30",
+  "longDate": "30 December",
+  "generatedAt": "2026-12-30T21:27:44.248Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 999,
+      "title": "Irish forces crush rebellion",
+      "story": "Combined forces of Munster and Meath confronted Leinster and Dublin rebels on 30 December 999. The battle ended with a decisive defeat of the rebellion.",
+      "whyItMatters": "It reinforced central authority in early medieval Ireland.",
+      "url": "https://en.wikipedia.org/wiki/AD_999"
+    },
+    {
+      "year": 1702,
+      "title": "British abandon St. Augustine siege",
+      "story": "During Queen Anne's War, British colonial troops withdrew from a siege of the Spanish fort at St. Augustine. They fell back to Charles Town in Carolina, ending the campaign.",
+      "whyItMatters": "The retreat highlighted the limits of British power in the southern colonies.",
+      "url": "https://en.wikipedia.org/wiki/Queen_Anne's_War"
+    },
+    {
+      "year": 1903,
+      "title": "Iroquois Theatre fire kills hundreds",
+      "story": "A fire broke out at Chicago’s Iroquois Theatre on 30 December 1903, spreading rapidly through the crowded auditorium. More than 600 people lost their lives, making it one of the worst U.S. theater disasters.",
+      "whyItMatters": "The tragedy led to stricter fire safety regulations for public venues.",
+      "url": "https://en.wikipedia.org/wiki/Iroquois_Theatre_fire"
+    },
+    {
+      "year": 1940,
+      "title": "Arroyo Seco Parkway dedicated",
+      "story": "The Pasadena Freeway was officially dedicated on 30 December 1940, linking downtown Los Angeles with Pasadena. It became one of the nation’s first limited‑access highways and set design standards for future freeways.",
+      "whyItMatters": "Its design influenced the development of the modern American interstate system.",
+      "url": "https://en.wikipedia.org/wiki/Arroyo_Seco_Parkway"
+    },
+    {
+      "year": 2009,
+      "title": "Diesel spill reaches Yellow River",
+      "story": "A rupture in the Lanzhou–Zhengzhou–Changsha pipeline released about 150,000 liters of diesel into Shaanxi’s Wei River. The oil traveled downstream and entered the Yellow River six days later, causing environmental concerns.",
+      "whyItMatters": "The incident highlighted the vulnerability of China’s oil transport network.",
+      "url": "https://en.wikipedia.org/wiki/Lanzhou%E2%80%93Zhengzhou%E2%80%93Changsha_pipeline"
+    }
+  ],
+  "births": [
+    {
+      "year": 1990,
+      "name": "Joe Root, English cricketer",
+      "note": "English cricketer and former Test captain.",
+      "url": "https://en.wikipedia.org/wiki/Joe_Root"
+    },
+    {
+      "year": 1935,
+      "name": "Sandy Koufax, American baseball player and sportscaster",
+      "note": "Hall of Fame left‑handed pitcher for the Los Angeles Dodgers.",
+      "url": "https://en.wikipedia.org/wiki/Sandy_Koufax"
+    },
+    {
+      "year": 1938,
+      "name": "Ron Wolf, American Football Hall of Fame General Manager",
+      "note": "NFL executive who built the Green Bay Packers into a championship team.",
+      "url": "https://en.wikipedia.org/wiki/Ron_Wolf"
+    },
+    {
+      "year": 1946,
+      "name": "Patti Smith, American singer-songwriter and poet",
+      "note": "Influential singer‑songwriter and poet of the punk movement.",
+      "url": "https://en.wikipedia.org/wiki/Patti_Smith"
+    },
+    {
+      "year": 1944,
+      "name": "William J. Fallon, American admiral",
+      "note": "Four‑star U.S. Navy admiral who commanded forces in the Middle East.",
+      "url": "https://en.wikipedia.org/wiki/William_J._Fallon"
+    }
+  ],
+  "funFact": {
+    "text": "It was among the earliest limited‑access highways in the United States, linking Los Angeles with Pasadena and shaping future freeway design.",
+    "url": "https://en.wikipedia.org/wiki/Arroyo_Seco_Parkway"
+  }
+}
