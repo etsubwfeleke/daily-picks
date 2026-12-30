@@ -6,7 +6,7 @@ import { resolvePick } from '../lib/match.mjs';
 import { STYLE } from '../lib/model.mjs';
 
 export const GROUPS = ['world', 'fun', 'ai'];
-const LIMITS = { world: [3, 7], fun: [2, 4], ai: [2, 5] };
+const LIMITS = { world: [5, 5], fun: [3, 3], ai: [3, 3] };
 
 export function prompt({ day, headlines }) {
   const list = (group) =>
@@ -89,7 +89,9 @@ export async function updateNews({ day, config, store, ask, manifest, force }) {
       sections[group].push({ headline: item.title, summary: String(pick.summary).trim(), source: item.source, url: item.url });
     }
   }
-  if (sections.world.length < LIMITS.world[0]) throw new Error('The briefing came back with too few world stories.');
+  for (const group of GROUPS) {
+    if (sections[group].length < LIMITS[group][0]) throw new Error(`The briefing came back with too few ${group} stories.`);
+  }
 
   await store.write(`news/${day.date}.json`, {
     date: day.date,
