@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T19:27:31.215Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Today's news blends geopolitical tension, climate challenges, and notable humanitarian and AI developments.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+        "summary": "Cuban president denounced US attack and vowed defiance, highlighting rising tensions.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+        "summary": "Russia and Ukraine launched deadly strikes just before a planned New Year ceasefire, threatening the fragile truce.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Bishop says more than 30 Christians beheaded in Mozambique",
+        "summary": "A bishop said more than 30 Christians were beheaded in Mozambique, drawing worldwide condemnation.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "California reels from another winter storm as New Year's parade faces uncertainty",
+        "summary": "A winter storm hit California, putting the New Year's parade at risk and prompting flood warnings.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Greetings from Iraq's central marshes, where water is returning after drought",
+        "summary": "Water is returning to Iraq's central marshes after five years of drought, restoring habitats and local livelihoods.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought"
+      }
+    ],
+    "fun": [
+      {
+        "headline": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
+        "summary": "A runner is set to complete a half marathon every day through New Year's Eve, raising money for a hospice.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/"
+      },
+      {
+        "headline": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+        "summary": "Conservationists released two rare caracals into a Saudi reserve, reviving a species absent for decades.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/"
+      },
+      {
+        "headline": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
+        "summary": "Brazil logged its lowest deforestation levels in the Amazon and Cerrado, marking a record slowdown.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/"
+      }
+    ],
+    "ai": [
+      {
+        "headline": "AI is giving people an extreme case of future shock",
+        "summary": "Experts say AI is inducing a profound sense of future shock, reshaping how people view technology.",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+      },
+      {
+        "headline": "These 10 charts show what changed in AI in 2026",
+        "summary": "Data charts reveal how AI in 2026 spurred cyberattacks, mathematical advances, and broader societal impacts.",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+      },
+      {
+        "headline": "2026 was the year that AI changed security forever",
+        "summary": "In 2026 AI fundamentally altered security practices, reshaping defense strategies worldwide.",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+      }
+    ]
+  }
+}

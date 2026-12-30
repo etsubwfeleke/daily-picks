@@ -1,5 +1,10 @@
 {
-  "errors": {},
+  "errors": {
+    "history": {
+      "message": "Today in history came back with too few events.",
+      "at": "2026-12-30T19:27:31.215Z"
+    }
+  },
   "books": {
     "current": "2026-12",
     "archive": [
@@ -18,8 +23,8 @@
     "updatedAt": "2026-12-28T22:22:25.782Z"
   },
   "news": {
-    "current": "2026-12-29",
-    "updatedAt": "2026-12-30T00:46:31.467Z"
+    "current": "2026-12-30",
+    "updatedAt": "2026-12-30T19:27:31.215Z"
   },
   "history": {
     "current": "2026-12-29",
@@ -27,10 +32,10 @@
   },
   "games": {
     "trivia": {
-      "current": "2026-12-29",
-      "updatedAt": "2026-12-29T19:54:32.547Z"
+      "current": "2026-12-30",
+      "updatedAt": "2026-12-30T19:27:31.215Z"
     }
   },
   "timezone": "America/Los_Angeles",
-  "generatedAt": "2026-12-30T00:46:31.467Z"
+  "generatedAt": "2026-12-30T19:27:31.215Z"
 }

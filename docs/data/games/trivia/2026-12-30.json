@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T19:27:31.215Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "What does Melanie Mitchell survey in \"Artificial Intelligence: A Guide for Thinking Humans\"?",
+      "choices": [
+        "personal memoirs",
+        "history of AI and recent breakthroughs",
+        "future predictions of AI",
+        "fictional stories"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "The book reviews AI history and recent breakthroughs."
+    },
+    {
+      "question": "Which of the following is NOT listed as a basic tool for air‑dry clay modeling?",
+      "choices": [
+        "paintbrush",
+        "rolling pin",
+        "small knife",
+        "shaping tools"
+      ],
+      "answer": 0,
+      "section": "crafts",
+      "explanation": "Paintbrushes are mentioned only for finishing, not as a basic tool."
+    },
+    {
+      "question": "Which nation's president declared they will not kneel before the empire?",
+      "choices": [
+        "Cuba",
+        "Iran",
+        "Russia",
+        "Mexico"
+      ],
+      "answer": 0,
+      "section": "news",
+      "explanation": "Cuban President Díaz‑Canel made that statement."
+    },
+    {
+      "question": "Why was HMS Warrior launched by the Royal Navy in 1860?",
+      "choices": [
+        "to transport troops to India",
+        "to counter France's ironclad Gloire",
+        "to explore Antarctica",
+        "to serve as a passenger liner"
+      ],
+      "answer": 1,
+      "section": "history",
+      "explanation": "It was built to counter France's ironclad Gloire."
+    },
+    {
+      "question": "What Danish concept does Meik Wiking describe in \"The Little Book of Hygge\"?",
+      "choices": [
+        "lagom",
+        "hygge",
+        "ikigai",
+        "gezellig"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "The book explains the hygge lifestyle."
+    }
+  ]
+}
