@@ -6,9 +6,9 @@ import { resolvePick } from '../lib/match.mjs';
 import { STYLE } from '../lib/model.mjs';
 
 export const GROUPS = ['world', 'fun', 'ai'];
-const LIMITS = { world: [3, 7], fun: [2, 4], ai: [2, 5] };
+const LIMITS = { world: [5, 5], fun: [3, 3], ai: [3, 3] };
 
-function prompt({ day, headlines }) {
+export function prompt({ day, headlines }) {
   const list = (group) =>
     headlines
       .map((item, index) => ({ ...item, index }))
@@ -16,23 +16,24 @@ function prompt({ day, headlines }) {
       .map((item) => `${item.index}. [${item.source}] ${item.title}${item.summary ? ` - ${item.summary.slice(0, 160)}` : ''}`)
       .join('\n');
 
-  return `Write today's news briefing (${day.weekdayName}, ${day.longDate}) from the headlines below. You only know what these headlines and blurbs say: summarize from them, and never add facts, numbers, or names they do not contain.
+  return `Write today's concise news briefing (${day.weekdayName}, ${day.longDate}) from the headlines below. You only know what these headlines and blurbs say: summarize from them, and never add facts, numbers, or names they do not contain.
 
 Return only JSON:
 {
-  "overview": "two sentences on the shape of today's news",
-  "world": [{"index": 0, "headline": "the first six words of that headline, copied exactly", "summary": "1 to 2 sentences"}],
-  "fun": [{"index": 0, "headline": "...", "summary": "1 to 2 sentences"}],
-  "ai": [{"index": 0, "headline": "...", "summary": "1 to 2 sentences"}]
+  "overview": "one concise sentence on the shape of today's news",
+  "world": [{"index": 0, "headline": "the first six words of that headline, copied exactly", "summary": "one concise sentence"}],
+  "fun": [{"index": 0, "headline": "...", "summary": "one concise sentence"}],
+  "ai": [{"index": 0, "headline": "...", "summary": "one concise sentence"}]
 }
 
 "index" is the number shown before the headline below, not the position in your answer.
 
 Rules:
-- "world": 5 to 7 of the most significant stories, from the World list only, never two about the same event.
-- "fun": 3 or 4 from the Interesting and fun list: curious, surprising, or uplifting.
-- "ai": 3 to 5 from the AI list. Substance over product launches and funding rounds; skip anything not about AI.
+- "world": exactly 5 of the most significant stories, from the World list only, never two about the same event.
+- "fun": exactly 3 from the Interesting and fun list: curious, surprising, or uplifting.
+- "ai": exactly 3 from the AI list. Substance over product launches and funding rounds; skip anything not about AI.
 - Use only index numbers from the matching list. Each summary says what happened and why it matters.
+- Keep each summary concise and to one sentence.
 
 World:
 ${list('world')}
@@ -88,7 +89,9 @@ export async function updateNews({ day, config, store, ask, manifest, force }) {
       sections[group].push({ headline: item.title, summary: String(pick.summary).trim(), source: item.source, url: item.url });
     }
   }
-  if (sections.world.length < LIMITS.world[0]) throw new Error('The briefing came back with too few world stories.');
+  for (const group of GROUPS) {
+    if (sections[group].length < LIMITS[group][0]) throw new Error(`The briefing came back with too few ${group} stories.`);
+  }
 
   await store.write(`news/${day.date}.json`, {
     date: day.date,
