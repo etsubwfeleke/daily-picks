@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-30T00:46:31.467Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Geopolitical tension dominates the news as the US defends its Cuba strike amid international criticism, while human‑interest stories and AI developments provide a broader context. The day also features notable cultural, safety and technological updates worldwide.",
+  "sections": {
+    "world": [
+      {
+        "headline": "One dead and five injured after California Sikh temple shooting",
+        "summary": "A shooting at a Sikh temple in California left one dead and five injured, and police say it appears isolated with no evidence of targeted hate. The incident raises concerns about gun violence and community safety.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+        "summary": "An eleven‑year‑old was recognized as Mongolia’s new top Buddhist leader, continuing the Bogd lineage. The appointment underscores the role of religious tradition in Mongolia’s cultural identity.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "8,000-year-old cave art under threat from mining boom in Turkey",
+        "summary": "Open‑cast mining in western Turkey threatens 8,000‑year‑old cave paintings and local health, putting prehistoric art at risk. The situation draws attention to the clash between economic development and heritage preservation.",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art"
+      },
+      {
+        "headline": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+        "summary": "At least 21 people died in a crush at a stadium in Yaoundé before a concert by a French rapper, highlighting crowd‑control failures. The tragedy raises questions about safety standards at large events in Cameroon.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+      }
+    ],
+    "fun": [
+      {
+        "headline": "Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards",
+        "summary": "A son of a Vietnam War veteran is trying to locate the Vietnamese schoolgirls who sent his father Christmas cards in 1966, seeking to thank them. The effort reflects a personal quest to acknowledge unexpected wartime kindness.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/"
+      },
+      {
+        "headline": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
+        "summary": "A portable, low‑cost incubator design has been deployed in dozens of countries, saving thousands of premature infants. The innovation shows how affordable technology can improve newborn survival worldwide.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/"
+      }
+    ],
+    "ai": []
+  }
+}
