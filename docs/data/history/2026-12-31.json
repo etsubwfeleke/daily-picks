@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-31",
+  "longDate": "31 December",
+  "generatedAt": "2026-12-31T19:47:54.304Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 1759,
+      "title": "Guinness signs 9,000-year brewery lease",
+      "story": "In 1759 Arthur Guinness signed a 9,000‑year lease for the St. James's Gate Brewery in Dublin. The agreement let him begin brewing the stout that would become Guinness.",
+      "whyItMatters": "The lease created one of the world’s most enduring beer brands.",
+      "url": "https://en.wikipedia.org/wiki/Arthur_Guinness"
+    },
+    {
+      "year": 1775,
+      "title": "Battle of Quebec halts American advance",
+      "story": "On December 31, 1775 British forces repelled the Continental Army’s attempt to take Quebec City. The defeat kept Canada under British control.",
+      "whyItMatters": "It shaped the future of North American borders.",
+      "url": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
+    },
+    {
+      "year": 1909,
+      "title": "Manhattan Bridge opens to traffic",
+      "story": "The Manhattan Bridge opened to traffic in 1909, linking Lower Manhattan with Downtown Brooklyn. Its design foreshadowed modern suspension bridges.",
+      "whyItMatters": "It improved New York’s transportation network.",
+      "url": "https://en.wikipedia.org/wiki/Manhattan_Bridge"
+    },
+    {
+      "year": 1999,
+      "title": "Putin assumes presidency after Yeltsin",
+      "story": "In 1999 Vladimir Putin became acting president after Boris Yeltsin unexpectedly resigned. He stepped in as Russia’s leader during a political transition.",
+      "whyItMatters": "His rise marked the start of a long tenure in Russian politics.",
+      "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+    },
+    {
+      "year": 2020,
+      "title": "WHO authorizes first COVID‑19 vaccine",
+      "story": "In 2020 the WHO issued its first emergency use validation for a COVID‑19 vaccine. This allowed the vaccine to be deployed globally.",
+      "whyItMatters": "It accelerated worldwide efforts to control the pandemic.",
+      "url": "https://en.wikipedia.org/wiki/COVID-19_vaccine"
+    }
+  ],
+  "births": [
+    {
+      "year": 1918,
+      "name": "Ray Graves, American football player and coach (died 2015)",
+      "note": "He was an American football player and later a coach.",
+      "url": "https://en.wikipedia.org/wiki/Ray_Graves"
+    },
+    {
+      "year": 1947,
+      "name": "Rita Lee, Brazilian musician and author (died 2023)",
+      "note": "Brazilian singer, songwriter and author.",
+      "url": "https://en.wikipedia.org/wiki/Rita_Lee"
+    },
+    {
+      "year": 1738,
+      "name": "Charles Cornwallis, 1st Marquess Cornwallis, English general and politician, 3rd Governor-General of India (died 1805)",
+      "note": "British general and colonial administrator, known for his role in the American Revolution.",
+      "url": "https://en.wikipedia.org/wiki/Charles_Cornwallis%2C_1st_Marquess_Cornwallis"
+    },
+    {
+      "year": 1880,
+      "name": "George Marshall, American general and politician, 50th United States Secretary of State (died 1959)",
+      "note": "U.S. general and statesman who later became Secretary of State.",
+      "url": "https://en.wikipedia.org/wiki/George_C._Marshall"
+    }
+  ],
+  "funFact": {
+    "text": "A lease lasting nine millennia is unheard of for a business, guaranteeing the brewery’s location for generations.",
+    "url": "https://en.wikipedia.org/wiki/Arthur_Guinness"
+  }
+}

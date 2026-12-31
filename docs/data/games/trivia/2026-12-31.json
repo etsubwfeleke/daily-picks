@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T19:47:54.304Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "Which book in today's picks explains the Danish concept of cozy contentment?",
+      "choices": [
+        "A Christmas Carol",
+        "The Little Book of Hygge",
+        "The Overstory",
+        "Artificial Intelligence: A Guide for Thinking Humans"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "The Little Book of Hygge introduces hygge."
+    },
+    {
+      "question": "When rolling air‑dry clay for a basic bowl, how thick should the sheet be?",
+      "choices": [
+        "1/2 inch",
+        "1 inch",
+        "1/4 inch",
+        "1/8 inch"
+      ],
+      "answer": 2,
+      "section": "crafts",
+      "explanation": "The guide recommends about a quarter inch thickness."
+    },
+    {
+      "question": "Which nation launched a rewilding program that released two rare caracals into a desert reserve?",
+      "choices": [
+        "Mozambique",
+        "Saudi Arabia",
+        "Russia",
+        "Brazil"
+      ],
+      "answer": 1,
+      "section": "news",
+      "explanation": "The program was in Saudi Arabia."
+    },
+    {
+      "question": "What significant event involving the Continental Army occurred on December 31, 1775?",
+      "choices": [
+        "Guinness signed 9,000‑year lease",
+        "Putin became acting president",
+        "Manhattan Bridge opened",
+        "Battle of Quebec halted American advance"
+      ],
+      "answer": 3,
+      "section": "history",
+      "explanation": "The Battle of Quebec stopped the American advance."
+    },
+    {
+      "question": "Who authored the popular‑science book that surveys AI history and its recent breakthroughs?",
+      "choices": [
+        "Hans Rosling",
+        "Melanie Mitchell",
+        "Meik Wiking",
+        "Richard Powers"
+      ],
+      "answer": 1,
+      "section": "books",
+      "explanation": "Melanie Mitchell wrote Artificial Intelligence: A Guide for Thinking Humans."
+    }
+  ]
+}
