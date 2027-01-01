@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T19:46:56.928Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "What design principle does Stuart Russell propose to keep AI safe?",
+      "choices": [
+        "Machines uncertain about human preferences",
+        "Machines self‑regulate",
+        "Machines maximize human happiness",
+        "Machines obey explicit commands"
+      ],
+      "answer": 0,
+      "section": "books",
+      "explanation": "Russell suggests making machines uncertain about human preferences so they cannot dominate us."
+    },
+    {
+      "question": "When rolling air‑dry clay for a simple bowl, how thick should the sheet be?",
+      "choices": [
+        "Half inch",
+        "Quarter inch",
+        "Two centimeters",
+        "One inch"
+      ],
+      "answer": 1,
+      "section": "crafts",
+      "explanation": "The basic technique calls for a sheet about a quarter inch thick."
+    },
+    {
+      "question": "Which country's shipyard was targeted by a U.S. strike?",
+      "choices": [
+        "Iran",
+        "Cuba",
+        "Venezuela",
+        "North Korea"
+      ],
+      "answer": 1,
+      "section": "news",
+      "explanation": "The strike destroyed the Havana shipyard in Cuba."
+    },
+    {
+      "question": "In what year did the Manhattan Bridge open to traffic?",
+      "choices": [
+        "1909",
+        "1915",
+        "1925",
+        "1899"
+      ],
+      "answer": 0,
+      "section": "history",
+      "explanation": "The bridge opened in 1909, linking Manhattan and Brooklyn."
+    },
+    {
+      "question": "According to James Clear, what is the effect of tiny daily habit changes?",
+      "choices": [
+        "They have no impact",
+        "They are only useful for athletes",
+        "They add up to noticeable results over time",
+        "They cause immediate transformation"
+      ],
+      "answer": 2,
+      "section": "books",
+      "explanation": "Clear argues that small, consistent changes accumulate into significant outcomes."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T19:46:56.928Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Today's news is marked by conflict, humanitarian crises, and notable developments in AI.",
+  "sections": {
+    "world": [
+      {
+        "headline": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "summary": "Israeli attacks killed 18 Palestinians in Gaza, highlighting ongoing violence and civilian toll.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Inside Havana shipyard targeted by US strikes",
+        "summary": "A US strike destroyed the Havana shipyard, raising tensions and impacting Cuba's military capacity.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+        "summary": "Avalanches in Indian‑administered Kashmir killed 72 people, underscoring severe weather risks and rescue challenges.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss"
+      },
+      {
+        "headline": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+        "summary": "DR Congo and rebel groups agreed a one‑month humanitarian ceasefire to ease civilian suffering and aid Ebola response.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+      },
+      {
+        "headline": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+        "summary": "Tens of thousands of minority Arabs fled Niger ahead of a mass expulsion order, creating a refugee crisis and human‑rights concerns.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+      }
+    ],
+    "fun": [
+      {
+        "headline": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+        "summary": "European wildcats bred in England for the first time in a century, a hopeful sign for wildlife restoration.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/"
+      },
+      {
+        "headline": "Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ",
+        "summary": "A 16‑year‑old teen restored a 136‑year‑old church organ, reviving music for a Tennessee congregation.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/"
+      },
+      {
+        "headline": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
+        "summary": "Private landowners in South Africa’s “Flower Kingdom” volunteered land for conservation, bolstering biodiversity protection.",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/"
+      }
+    ],
+    "ai": [
+      {
+        "headline": "AI in science: 5 existential questions, answered",
+        "summary": "MIT Tech Review examined five existential questions about AI in science, highlighting profound implications of autonomous research.",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+      },
+      {
+        "headline": "These 10 charts show what changed in AI in 2026",
+        "summary": "MIT Tech Review showed ten charts of AI changes in 2026, illustrating rapid growth and emerging challenges.",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+      },
+      {
+        "headline": "2026 was the year that AI changed security forever",
+        "summary": "Ars Technica reported AI transformed security in 2026, emphasizing its far‑reaching impact on defense and cyber protection.",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+      }
+    ]
+  }
+}

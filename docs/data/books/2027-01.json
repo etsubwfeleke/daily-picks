@@ -1,0 +1,64 @@
+{
+  "month": "2027-01",
+  "label": "January Picks",
+  "year": 2027,
+  "generatedAt": "2027-01-01T19:46:56.928Z",
+  "model": "openai/gpt-oss-120b",
+  "books": [
+    {
+      "id": "OL20492448W",
+      "year": 2019,
+      "pages": 349,
+      "url": "https://openlibrary.org/works/OL20492448W",
+      "cover": "https://covers.openlibrary.org/b/id/11264186-M.jpg",
+      "title": "Human Compatible",
+      "author": "Stuart Russell",
+      "genre": "Artificial intelligence",
+      "description": "Stuart Russell asks what it would take to keep superhuman AI safe for humanity. He first explains how we think about intelligence in people and machines, then surveys the near‑term benefits we can expect, like smarter assistants and faster scientific work. The book also points out current misuses, from autonomous weapons to AI‑driven sabotage. Finally Russell proposes a new design principle that makes machines uncertain about human preferences, so they cannot dominate us."
+    },
+    {
+      "id": "OL17930368W",
+      "year": 2016,
+      "pages": 322,
+      "url": "https://openlibrary.org/works/OL17930368W",
+      "cover": "https://covers.openlibrary.org/b/id/12539702-M.jpg",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "genre": "Self-help",
+      "description": "James Clear lays out a simple framework for building better habits and breaking the bad ones. He shows how tiny changes in daily behavior can add up to noticeable results over time. The advice is practical and grounded in research, with clear examples you can try right away. It reads like a guide you can refer to whenever you need a small boost."
+    },
+    {
+      "id": "OL20883297W",
+      "year": 2019,
+      "pages": 330,
+      "url": "https://openlibrary.org/works/OL20883297W",
+      "cover": "https://covers.openlibrary.org/b/id/10648686-M.jpg",
+      "title": "Klara and the Sun",
+      "author": "Kazuo Ishiguro",
+      "genre": "Literary fiction",
+      "description": "Klara is an Artificial Friend who watches the world from a shop window, hoping a customer will choose her. Through her observant eyes the novel looks at how technology reshapes human connections. Ishiguro asks quietly what love means when it is filtered through a machine’s perspective. The tone is gentle and reflective, offering a subtle critique of our reliance on artificial companions."
+    },
+    {
+      "id": "OL17192141W",
+      "year": 2015,
+      "pages": 506,
+      "url": "https://openlibrary.org/works/OL17192141W",
+      "cover": "https://covers.openlibrary.org/b/id/7363640-M.jpg",
+      "title": "Automate the Boring Stuff with Python",
+      "author": "Al Sweigart",
+      "genre": "Programming",
+      "description": "Al Sweigart teaches you how to write Python scripts that replace repetitive computer tasks. The book starts with basic programming concepts and quickly moves to real‑world projects like renaming files, editing spreadsheets, and scraping web pages. Each chapter includes step‑by‑step instructions and exercises that let you practice the techniques. It is aimed at beginners who want to get useful automation results without prior coding experience."
+    },
+    {
+      "id": "OL20161789W",
+      "year": 2019,
+      "pages": 256,
+      "url": "https://openlibrary.org/works/OL20161789W",
+      "cover": "https://covers.openlibrary.org/b/id/8807577-M.jpg",
+      "title": "The Art of Noticing",
+      "author": "Rob Walker",
+      "genre": "Creativity",
+      "description": "Rob Walker offers a collection of short meditations and exercises designed to sharpen everyday attention. The 131 prompts, such as “Look Slowly” or “Make It Art,” encourage readers to find curiosity in ordinary surroundings. Drawing on interviews with creators and his own teaching, Walker shows how noticing can spark creativity and personal satisfaction. The book is visually appealing and works as a pocket guide for anyone who wants to break the habit of constant distraction."
+    }
+  ]
+}
