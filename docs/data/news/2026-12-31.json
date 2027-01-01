@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2027-01-01T00:45:41.572Z",
+  "model": "openai/gpt-oss-120b",
+  "overview": "Trade tensions rise, humanitarian crises unfold, and AI sparks both scientific hope and security worries",
+  "sections": {
+    "world": [
+      {
+        "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "summary": "Trump raises US auto tariffs on Canada, escalating trade tensions that could affect North America's auto sector",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "summary": "An avalanche buries a Kashmir village, killing at least 31 and leaving many missing, prompting rescue efforts",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "summary": "Iran warns it is 'locked and loaded' as the US considers major strikes, raising the risk of regional conflict",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+        "summary": "Russia and Ukraine swap more prisoners under a new year ceasefire, indicating tentative stability despite violation claims",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "headline": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+        "summary": "Tens of thousands of minority Arabs flee Niger ahead of a mass expulsion order, highlighting a humanitarian crisis",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+      }
+    ],
+    "fun": [
+      {
+        "headline": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
+        "summary": "Private landowners in South Africa’s Flower Kingdom volunteer lands to create new protected areas, boosting conservation",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/"
+      },
+      {
+        "headline": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
+        "summary": "Trees now absorb 25% more carbon than a century ago, showing increased photosynthetic efficiency that aids climate mitigation",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/"
+      },
+      {
+        "headline": "Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman’s Beloved Dog Home",
+        "summary": "A lost dog’s trail of hotdogs in the Adirondacks led rescuers back home, a quirky rescue that captured public interest",
+        "source": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/"
+      }
+    ],
+    "ai": [
+      {
+        "headline": "AI in science: 5 existential questions, answered",
+        "summary": "AI is being applied to scientific research, raising five existential questions about its role and impact",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+      },
+      {
+        "headline": "2026’s biggest power play",
+        "summary": "Meta’s new AI data center in Louisiana is set to consume triple the electricity of a typical city, sparking concerns over energy use",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+      },
+      {
+        "headline": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "summary": "The FBI is probing a breach that stole code from Google’s Gemini AI models, underscoring security risks in AI development",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      }
+    ]
+  }
+}

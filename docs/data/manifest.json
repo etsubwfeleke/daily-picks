@@ -1,10 +1,5 @@
 {
-  "errors": {
-    "news": {
-      "message": "The briefing came back with too few fun stories.",
-      "at": "2026-12-31T21:26:37.904Z"
-    }
-  },
+  "errors": {},
   "books": {
     "current": "2026-12",
     "archive": [
@@ -23,8 +18,8 @@
     "updatedAt": "2026-12-28T22:22:25.782Z"
   },
   "news": {
-    "current": "2026-12-30",
-    "updatedAt": "2026-12-30T19:27:31.215Z"
+    "current": "2026-12-31",
+    "updatedAt": "2027-01-01T00:45:41.572Z"
   },
   "history": {
     "current": "2026-12-31",
@@ -37,5 +32,5 @@
     }
   },
   "timezone": "America/Los_Angeles",
-  "generatedAt": "2026-12-31T21:26:37.904Z"
+  "generatedAt": "2027-01-01T00:45:41.572Z"
 }
