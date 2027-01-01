@@ -1,0 +1,64 @@
+{
+  "date": "2027-01-01",
+  "longDate": "1 January",
+  "generatedAt": "2027-01-01T21:43:19.004Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 2019,
+      "title": "New Horizons reaches distant object",
+      "story": "On 1 January 2019 the New Horizons probe flew past the Kuiper Belt object Arrokoth. It became the farthest object ever visited by a spacecraft. The encounter provided the first close‑up images of a primordial world.",
+      "whyItMatters": "It expanded humanity’s knowledge of the outer Solar System.",
+      "url": "https://en.wikipedia.org/wiki/NASA"
+    },
+    {
+      "year": 1995,
+      "title": "World Trade Organization begins operation",
+      "story": "The WTO officially started on 1 January 1995, succeeding the General Agreement on Tariffs and Trade. It set up a global framework to regulate and liberalize international commerce. Member nations began using its dispute‑settlement system.",
+      "whyItMatters": "It created a single institution for overseeing world trade rules.",
+      "url": "https://en.wikipedia.org/wiki/World_Trade_Organization"
+    },
+    {
+      "year": 1926,
+      "title": "Ireland’s first public radio station launches",
+      "story": "2RN began broadcasting on New Year’s Day 1926, becoming the Irish Free State’s inaugural radio service. Programs included news, music and cultural content. The station operated until 1933, laying the foundation for Irish broadcasting.",
+      "whyItMatters": "It marked the start of mass radio communication in Ireland.",
+      "url": "https://en.wikipedia.org/wiki/2RN"
+    },
+    {
+      "year": 1914,
+      "title": "First scheduled fixed‑wing airline starts",
+      "story": "On 1 January 1914 the St. Petersburg–Tampa Airboat Line began regular flights between Florida cities. It was the world’s first scheduled airline using a winged aircraft. The service demonstrated the commercial potential of aviation.",
+      "whyItMatters": "It paved the way for modern airline travel.",
+      "url": "https://en.wikipedia.org/wiki/St._Petersburg%E2%80%93Tampa_Airboat_Line"
+    },
+    {
+      "year": 1892,
+      "title": "Ellis Island opens to immigrants",
+      "story": "Ellis Island opened as a federal immigration station on 1 January 1892. Over the next decades it processed nearly 12 million newcomers to the United States. The facility became a symbol of the American immigration experience.",
+      "whyItMatters": "It shaped the demographic and cultural makeup of the United States.",
+      "url": "https://en.wikipedia.org/wiki/Ellis_Island"
+    }
+  ],
+  "births": [
+    {
+      "year": 1752,
+      "name": "Betsy Ross, American seamstress, sewed flags for the Pennsylvania Navy during the Revolutionary War (died 1836)",
+      "note": "She is credited with sewing the first American flag.",
+      "url": "https://en.wikipedia.org/wiki/Betsy_Ross"
+    },
+    {
+      "year": 1449,
+      "name": "Lorenzo de' Medici, Italian politician (died 1492)",
+      "note": "Renaissance statesman and patron of the arts in Florence.",
+      "url": "https://en.wikipedia.org/wiki/Lorenzo_de'_Medici"
+    },
+    {
+      "year": 1900,
+      "name": "Xavier Cugat, Spanish-American singer-songwriter and actor (died 1990)",
+      "note": "Spanish‑American bandleader who popularized Latin music in the U.S.",
+      "url": "https://en.wikipedia.org/wiki/Xavier_Cugat"
+    }
+  ],
+  "funFact": null
+}
