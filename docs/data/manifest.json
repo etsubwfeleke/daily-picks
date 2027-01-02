@@ -1,5 +1,10 @@
 {
-  "errors": {},
+  "errors": {
+    "news": {
+      "message": "The briefing came back with too few fun stories.",
+      "at": "2027-01-02T18:18:34.089Z"
+    }
+  },
   "books": {
     "current": "2027-01",
     "archive": [
@@ -23,15 +28,15 @@
     "updatedAt": "2027-01-01T19:46:56.928Z"
   },
   "history": {
-    "current": "2027-01-01",
-    "updatedAt": "2027-01-01T21:43:19.004Z"
+    "current": "2027-01-02",
+    "updatedAt": "2027-01-02T18:18:34.089Z"
   },
   "games": {
     "trivia": {
-      "current": "2027-01-01",
-      "updatedAt": "2027-01-01T19:46:56.928Z"
+      "current": "2027-01-02",
+      "updatedAt": "2027-01-02T18:18:34.089Z"
     }
   },
   "timezone": "America/Los_Angeles",
-  "generatedAt": "2027-01-01T21:43:19.004Z"
+  "generatedAt": "2027-01-02T18:18:34.089Z"
 }

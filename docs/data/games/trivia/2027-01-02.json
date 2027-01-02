@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T18:18:34.089Z",
+  "model": "openai/gpt-oss-120b",
+  "questions": [
+    {
+      "question": "What design principle does Stuart Russell propose to keep superhuman AI safe?",
+      "choices": [
+        "Machines avoid learning",
+        "Machines maximize profit",
+        "Machines mimic human emotions",
+        "Machines uncertain about human preferences"
+      ],
+      "answer": 3,
+      "section": "books",
+      "explanation": "He suggests making machines uncertain about human preferences so they cannot dominate."
+    },
+    {
+      "question": "Air‑dry clay traces its roots to which ancient material?",
+      "choices": [
+        "Modern polymer resin",
+        "Glass",
+        "Metal alloys",
+        "Ancient earthenware"
+      ],
+      "answer": 3,
+      "section": "crafts",
+      "explanation": "The material originated from earthenware that hardened by drying."
+    },
+    {
+      "question": "How many people were killed in the avalanches in Indian‑administered Kashmir?",
+      "choices": [
+        "18",
+        "50",
+        "100",
+        "72"
+      ],
+      "answer": 3,
+      "section": "news",
+      "explanation": "Reports state 72 people died in the two avalanches."
+    },
+    {
+      "question": "What happened on 2 January 1777 during the American Revolutionary War?",
+      "choices": [
+        "Stardust probe collected comet samples",
+        "Reagan sworn in as California governor",
+        "Vulcan planet announced",
+        "Washington repelled the British at Assunpink Creek"
+      ],
+      "answer": 3,
+      "section": "history",
+      "explanation": "Washington’s troops halted the British advance at Assunpink Creek."
+    },
+    {
+      "question": "Which book provides 131 short meditations and exercises to sharpen everyday attention?",
+      "choices": [
+        "Atomic Habits",
+        "Human Compatible",
+        "Automate the Boring Stuff with Python",
+        "The Art of Noticing"
+      ],
+      "answer": 3,
+      "section": "books",
+      "explanation": "Rob Walker’s The Art of Noticing contains the 131 prompts."
+    }
+  ]
+}

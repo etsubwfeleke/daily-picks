@@ -1,0 +1,79 @@
+{
+  "date": "2027-01-02",
+  "longDate": "2 January",
+  "generatedAt": "2027-01-02T18:18:34.089Z",
+  "model": "openai/gpt-oss-120b",
+  "events": [
+    {
+      "year": 1860,
+      "title": "Proposed planet Vulcan announced in Paris",
+      "story": "In 1860 French astronomers announced they had found a new planet between Mercury and the Sun, naming it Vulcan. The claim was based on irregularities in Mercury’s orbit. Later observations disproved its existence, but the episode spurred advances in astrophysics.",
+      "whyItMatters": "It highlighted the challenges of planetary discovery before modern telescopes.",
+      "url": "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)"
+    },
+    {
+      "year": 1777,
+      "title": "Washington repels British at Assunpink Creek",
+      "story": "On 2 January 1777 Washington’s troops halted a British advance at Assunpink Creek near Trenton. The defensive stand bought time for the Continental Army to regroup. The victory helped maintain American morale during a critical phase of the war.",
+      "whyItMatters": "It demonstrated effective use of terrain in early American warfare.",
+      "url": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
+    },
+    {
+      "year": 1967,
+      "title": "Ronald Reagan sworn in as California governor",
+      "story": "Ronald Reagan was inaugurated as California’s 33rd governor on this day in 1967. His election marked the rise of a charismatic conservative figure in state politics. Reagan’s governorship served as a springboard to the presidency.",
+      "whyItMatters": "It began the political career of a future U.S. president.",
+      "url": "https://en.wikipedia.org/wiki/Ronald_Reagan"
+    },
+    {
+      "year": 2004,
+      "title": "Stardust probe collects comet Wild 2 samples",
+      "story": "The Stardust probe flew past comet Wild 2 on 2 January 2004, capturing dust particles from its coma. The collected material was returned to Earth for analysis. The mission provided unprecedented insight into the composition of primitive solar system bodies.",
+      "whyItMatters": "It expanded knowledge of cometary chemistry and the early solar system.",
+      "url": "https://en.wikipedia.org/wiki/Stardust_(spacecraft)"
+    },
+    {
+      "year": 1991,
+      "title": "Sharon Pratt Dixon becomes D.C. mayor",
+      "story": "Sharon Pratt Dixon took office as Washington, D.C.’s mayor on 2 January 1991. She became the first African‑American woman to lead the capital city. Her administration focused on fiscal reform and community development.",
+      "whyItMatters": "It marked a historic breakthrough for representation in U.S. municipal leadership.",
+      "url": "https://en.wikipedia.org/wiki/Sharon_Pratt"
+    }
+  ],
+  "births": [
+    {
+      "year": 1642,
+      "name": "Mehmed IV, Ottoman sultan (died 1693)",
+      "note": "Ottoman sultan who ruled from 1648 to 1687.",
+      "url": "https://en.wikipedia.org/wiki/Mehmed_IV"
+    },
+    {
+      "year": 1901,
+      "name": "Bob Marshall, American activist, co-founded The Wilderness Society (died 1939)",
+      "note": "American wilderness advocate who co‑founded The Wilderness Society.",
+      "url": "https://en.wikipedia.org/wiki/Bob_Marshall_(wilderness_activist)"
+    },
+    {
+      "year": 1964,
+      "name": "Pernell Whitaker, American boxer (died 2019)",
+      "note": "Renowned boxer celebrated for his defensive skill.",
+      "url": "https://en.wikipedia.org/wiki/Pernell_Whitaker"
+    },
+    {
+      "year": 1969,
+      "name": "Tommy Morrison, American boxer and actor (died 2013)",
+      "note": "Heavyweight boxer and actor known for \"Rocky V\".",
+      "url": "https://en.wikipedia.org/wiki/Tommy_Morrison"
+    },
+    {
+      "year": 1993,
+      "name": "Bryson Tiller, American singer and rapper",
+      "note": "R&B singer‑rapper who broke through with \"Trapsoul\".",
+      "url": "https://en.wikipedia.org/wiki/Bryson_Tiller"
+    }
+  ],
+  "funFact": {
+    "text": "It passed the Moon without landing, becoming the first human‑made object to enter heliocentric orbit.",
+    "url": "https://en.wikipedia.org/wiki/Luna_1"
+  }
+}
